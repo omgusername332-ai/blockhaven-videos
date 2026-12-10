@@ -27,6 +27,13 @@ Read this first, then read the Hive Notes vault (the project's memory) before do
 - `build_page.py` + `queue_page.html`: the private queue page (Claude artifact "Blockhaven Shorts queue", https://claude.ai/artifact/JqmaDFhovqMfF2NjJFsztR).
 - `meta.json`: titles, descriptions, hashtags per story number.
 
+## v3 long stories (owner request: 90-150 s, multi-act, ~2 s cuts)
+- Write stories as Python in `pipeline/story_src/NNN.py` using `pipeline/sb.py` (Story, A actor, P prop, CR crowd, H HUD badge with `{n}` counters, CARD title cards, FX overlays, cam). Run `python3 story_src/NNN.py` to write `stories/NNN-slug.json` + meta.json, then `python3 tts.py NNN-slug`, `node preview.js NNN-slug` (contact sheet in out/), `node dbg.js NNN-slug t1,t2,...` (frames at exact times -> scratchpad dbg.jpg, prints camera).
+- Common mistakes: P(type, x, y, z) (y is height!); positional actors/props must come before keyword args; camera inside walls/props (the auto close-up checks actors and room walls, not props); actor y is the feet, heads are ~4.75 above.
+- Rendering: append story numbers to `pipeline/pending.txt`; `pipeline/daemon.sh` renders them in order (after the first queue). `worker2.sh NNN...` renders in parallel (no throughput gain, CPU bound ~4.4 fps total).
+- Review: `python3 review.py NNN-slug` -> out/NNN/review.jpg + loudness; `python3 sheets.py out.jpg A B` stacks sheets.
+- Queue page: `python3 build_page.py` (keeps already-published entries via /home/user/youtube/queue/published.json), `./pagecopy.sh NNN...` makes <14 MB 720p page copies in the scratchpad pub/ folder, then publish queue_page.html to the artifact with those files (page files max 15 MB each). Masters (1080p) stay in /home/user/youtube/queue and out/.
+
 ## Posting (only when the owner says "post")
 Commit the mp4 to this public repo, then Windsor.ai `upload_video` on account 176921 with video_url
 `https://raw.githubusercontent.com/omgusername332-ai/blockhaven-videos/main/NNN.mp4`, made_for_kids false, privacy public, category 1.

@@ -1,0 +1,1829 @@
+{
+ "title": "The Mirror Delay",
+ "mood": "spooky",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "room",
+   "text": "Grandpa Gus found the mirror at a yard sale. Gold frame. One dollar. He gave it to Pia for her *birthday.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -2.6,
+      0,
+      1.2
+     ],
+     "anim": "talk",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2.4,
+      0,
+      1.4
+     ],
+     "anim": "cheer",
+     "ry": -0.6,
+     "face": {
+      "expr": "star"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      3.6,
+      0,
+      -1.6
+     ],
+     "lines": [
+      "$1"
+     ],
+     "w": 0.9,
+     "h": 0.6,
+     "lift": 1.4,
+     "bg": "#fff6dc",
+     "ink": "#d9364a"
+    },
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     12
+    ],
+    "look": [
+     0,
+     4,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5,
+     9.5
+    ]
+   },
+   "vo": 6.568,
+   "dur": 6.89
+  },
+  {
+   "set": "room",
+   "text": "That night, Pia waved at her reflection. And her reflection waved back. One second *later.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "smile"
+     },
+     "animAt": [
+      [
+       1.2,
+       "wave",
+       {
+        "expr": "happy"
+       }
+      ],
+      [
+       3.6,
+       "idle",
+       {
+        "expr": "worried"
+       }
+      ]
+     ],
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "refl",
+     "animAt": [
+      [
+       2.2,
+       "wave",
+       {
+        "expr": "happy"
+       }
+      ],
+      [
+       4.6,
+       "idle",
+       {
+        "expr": "smile"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "MONDAY",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "cam": {
+    "from": [
+     4.2,
+     5.6,
+     6.4
+    ],
+    "look": [
+     -0.4,
+     4.6,
+     -5.4
+    ],
+    "fov": 40,
+    "to": [
+     3.8,
+     5.4,
+     5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "{n} SEC",
+     "from": 0,
+     "to": 1,
+     "count": 0.4,
+     "delay": 2.2,
+     "slot": 0
+    }
+   ],
+   "vo": 5.164,
+   "dur": 5.48
+  },
+  {
+   "set": "room",
+   "text": "She blinked. It blinked... after. She jumped. It jumped... *after.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "smile"
+     },
+     "animAt": [
+      [
+       0.8,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ],
+      [
+       2,
+       "idle",
+       {
+        "expr": "worried"
+       }
+      ]
+     ],
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "refl",
+     "animAt": [
+      [
+       1.8,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ],
+      [
+       3,
+       "idle",
+       {
+        "expr": "smile"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       4.2,
+       5.6,
+       6.4
+      ],
+      "look": [
+       -0.4,
+       4.6,
+       -5.4
+      ],
+      "fov": 40,
+      "to": [
+       3.8,
+       5.4,
+       5.6
+      ]
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       0,
+       5,
+       0.6
+      ],
+      "look": [
+       0,
+       4.8,
+       -5.4
+      ],
+      "fov": 38,
+      "to": [
+       0,
+       5,
+       -0.2
+      ]
+     }
+    }
+   ],
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "1 SEC",
+     "count": 0.4,
+     "delay": 2.2,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.39,
+   "dur": 3.71
+  },
+  {
+   "set": "room",
+   "text": "Tuesday, two seconds. Wednesday, *four.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "smile"
+     },
+     "animAt": [
+      [
+       0.4,
+       "wave",
+       {
+        "expr": "scared"
+       }
+      ]
+     ],
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "refl",
+     "animAt": [
+      [
+       2.4,
+       "wave",
+       {
+        "expr": "smile"
+       }
+      ],
+      [
+       4,
+       "idle",
+       {
+        "expr": "smug"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "TUESDAY",
+     "at": 0,
+     "dur": 1.1
+    },
+    {
+     "text": "WEDNESDAY",
+     "at": 1.5,
+     "dur": 1.2
+    }
+   ],
+   "cam": {
+    "from": [
+     4.2,
+     5.6,
+     6.4
+    ],
+    "look": [
+     -0.4,
+     4.6,
+     -5.4
+    ],
+    "fov": 40,
+    "to": [
+     3.8,
+     5.4,
+     5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "{n} SEC",
+     "from": 1,
+     "to": 4,
+     "count": 2.4,
+     "delay": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 2.324,
+   "dur": 2.64
+  },
+  {
+   "set": "room",
+   "text": "She showed Milo. But when Milo looked, the mirror was perfectly *normal.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      1.6,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 2.8400000000000003,
+     "face": {
+      "expr": "neutral"
+     },
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "anim": "point",
+     "ry": 3.14,
+     "face": {
+      "expr": "worried"
+     },
+     "noClose": true
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.6,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "neutral"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -6.0
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "refl"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.55,
+     "dur": 2.4,
+     "pos": [
+      1.6,
+      6.6,
+      1.2
+     ],
+     "text": "LOOKS NORMAL TO ME."
+    }
+   ],
+   "cam": {
+    "from": [
+     5,
+     5.6,
+     7
+    ],
+    "look": [
+     -0.6,
+     4.4,
+     -5
+    ],
+    "fov": 44,
+    "to": [
+     4.6,
+     5.4,
+     6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "4 SEC",
+     "count": 2.4,
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.147,
+   "dur": 4.47
+  },
+  {
+   "set": "room",
+   "text": "It only did it when she was *alone.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "scared"
+     },
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "refl"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "glitch",
+     "at": 0.6,
+     "dur": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     0.6
+    ],
+    "look": [
+     0,
+     4.8,
+     -5.4
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     5,
+     -0.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "4 SEC",
+     "count": 2.4,
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 1.667,
+   "dur": 1.99
+  },
+  {
+   "set": "room",
+   "text": "Thursday, Pia stood in front of the mirror and waved. And her reflection... didn't move at *all.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "smile"
+     },
+     "animAt": [
+      [
+       0.6,
+       "wave",
+       {
+        "expr": "worried"
+       }
+      ],
+      [
+       3.4,
+       "scared",
+       {
+        "expr": "scared"
+       }
+      ]
+     ],
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "refl"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "THURSDAY",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "cam": {
+    "from": [
+     4.2,
+     5.6,
+     6.4
+    ],
+    "look": [
+     -0.4,
+     4.6,
+     -5.4
+    ],
+    "fov": 40,
+    "to": [
+     3.8,
+     5.4,
+     5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0
+    }
+   ],
+   "vo": 4.987,
+   "dur": 5.31
+  },
+  {
+   "set": "room",
+   "text": "It just stared at her. Then, slowly... it *smiled.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -5.6000000000000005
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "refl",
+     "animAt": [
+      [
+       2.4,
+       "idle",
+       {
+        "expr": "creepy"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "flash",
+     "at": 0.62,
+     "dur": 0.2,
+     "color": "#ff0030"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     0.6
+    ],
+    "look": [
+     0,
+     4.8,
+     -5.4
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     5,
+     -0.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.755,
+   "dur": 3.07
+  },
+  {
+   "set": "room",
+   "text": "Pia threw a blanket over the mirror. But all night long, she heard it. *Tap.* *Tap.* *Tap.* From the inside.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      5,
+      1.55,
+      -2
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.6,
+      -2.2
+     ],
+     "w": 4.2,
+     "h": 6.8,
+     "d": 0.5,
+     "color": "#ff5fa2"
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.55,
+     "dur": 0.8,
+     "pos": [
+      0,
+      5,
+      -2.2
+     ],
+     "text": "tap."
+    },
+    {
+     "type": "bubble",
+     "at": 0.7,
+     "dur": 0.8,
+     "pos": [
+      0.6,
+      4.4,
+      -2.2
+     ],
+     "text": "tap."
+    },
+    {
+     "type": "bubble",
+     "at": 0.85,
+     "pos": [
+      -0.4,
+      3.6,
+      -2.2
+     ],
+     "text": "TAP."
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     3,
+     6,
+     6
+    ],
+    "look": [
+     1,
+     3.6,
+     -2.2
+    ],
+    "fov": 42,
+    "to": [
+     2.6,
+     5.6,
+     5
+    ]
+   },
+   "autoShots": false,
+   "shake": 0,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.843,
+   "dur": 6.16
+  },
+  {
+   "set": "park",
+   "text": "Friday, she ran to Grandpa Gus. Where did that mirror *come* *from?*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.4,
+      0.2,
+      -2.4
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.8,
+      0,
+      -1.4
+     ],
+     "anim": "talk",
+     "ry": -0.6,
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -1.4,
+      0,
+      -2.9
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "FRIDAY",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.529,
+   "dur": 3.85
+  },
+  {
+   "set": "park",
+   "text": "Gus went pale. The lady at the sale said it belonged to a girl. A girl who went missing fifty years ago. And she was *never* *found.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.4,
+      0.2,
+      -2.4
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "scared"
+     },
+     "talk": [
+      0,
+      6
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.8,
+      0,
+      -1.4
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -1.4,
+      0,
+      -2.9
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.4
+    },
+    {
+     "type": "tint",
+     "at": 0.6,
+     "color": "#3a2aff",
+     "s": 0.15
+    }
+   ],
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 7.687,
+   "dur": 8.01
+  },
+  {
+   "set": "room",
+   "text": "Pia ran home to get rid of it. But when she pulled off the blanket... the reflection was standing *closer.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "scared",
+     "ry": 3.14,
+     "face": {
+      "expr": "scared"
+     },
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "creepy"
+     },
+     "id": "refl"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.6,
+      0.3,
+      0.4
+     ],
+     "w": 4.2,
+     "h": 0.4,
+     "d": 2,
+     "color": "#ff5fa2"
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.7,
+     "dur": 1
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     4.2,
+     5.6,
+     6.4
+    ],
+    "look": [
+     -0.4,
+     4.6,
+     -5.4
+    ],
+    "fov": 40,
+    "to": [
+     3.8,
+     5.4,
+     5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.641,
+   "dur": 5.96
+  },
+  {
+   "set": "room",
+   "text": "And it put its hand on the glass. From the *other* *side.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -3.2
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "creepy"
+     },
+     "id": "refl"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 0.4,
+     "dur": 0.8
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     0.6
+    ],
+    "look": [
+     0,
+     4.8,
+     -5.4
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     5,
+     -0.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.715,
+   "dur": 3.04
+  },
+  {
+   "set": "room",
+   "text": "Then the lights went out.",
+   "actors": [],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true,
+    "bare": true
+   },
+   "fx": [
+    {
+     "type": "fade",
+     "at": 0.1,
+     "dur": 1.2,
+     "out": true
+    },
+    {
+     "type": "flash",
+     "at": 0,
+     "dur": 0.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     0.6
+    ],
+    "look": [
+     0,
+     4.8,
+     -5.4
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     5,
+     -0.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "\u221e",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 1.172,
+   "dur": 1.49
+  },
+  {
+   "set": "room",
+   "text": "Saturday morning, Pia came down for breakfast. Smiling. Humming. Perfectly *normal.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -1.8,
+      0,
+      0.8
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames"
+    ],
+    "counterZ": -3.6,
+    "wall": "#fff1c9"
+   },
+   "cards": [
+    {
+     "text": "SATURDAY",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "0.0 SEC",
+     "slot": 0
+    }
+   ],
+   "vo": 5.021,
+   "dur": 5.34
+  },
+  {
+   "set": "room",
+   "text": "Want pancakes, sweetie? Yes please, Pia said. One second *before* Mom asked.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1.2
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "pia2"
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -1.8,
+      0,
+      0.8
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "animAt": [
+      [
+       2.6,
+       "idle",
+       {
+        "expr": "shock"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames"
+    ],
+    "counterZ": -3.6,
+    "wall": "#fff1c9"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.08,
+     "dur": 1.4,
+     "on": "pia2",
+     "text": "YES PLEASE."
+    },
+    {
+     "type": "bubble",
+     "at": 0.3,
+     "dur": 1.4,
+     "on": "mom",
+     "text": "WANT PANCAKES?"
+    }
+   ],
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "{n} SEC",
+     "from": 0,
+     "to": -1,
+     "delay": 2.4,
+     "count": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 4.685,
+   "dur": 5.01
+  },
+  {
+   "set": "room",
+   "text": "Mom laughed it off. But upstairs, in the bedroom, behind the glass of an old gold mirror...",
+   "actors": [],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     11
+    ],
+    "look": [
+     0,
+     4,
+     -2.2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.8,
+     8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "-1 SEC",
+     "delay": 2.4,
+     "count": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.109,
+   "dur": 5.43
+  },
+  {
+   "set": "room",
+   "text": "the *real* Pia was pounding on the glass. Screaming. And nobody could *hear* her.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -3.2
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "refl"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.3,
+     "pos": [
+      0,
+      6.4,
+      -2.2
+     ],
+     "text": "LET ME OUT!!",
+     "color": "#d9364a",
+     "size": 44
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     0.6
+    ],
+    "look": [
+     0,
+     4.8,
+     -5.4
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     5,
+     -0.2
+    ]
+   },
+   "autoShots": false,
+   "shake": 99,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "-1 SEC",
+     "delay": 2.4,
+     "count": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.422,
+   "dur": 4.74
+  },
+  {
+   "set": "room",
+   "text": "Gus still has one question. How many girls are in that mirror now? Comment your *guess.*",
+   "actors": [],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "plant"
+    ],
+    "blanket": "#ff5fa2",
+    "wall": "#e0d0f5",
+    "bedX": 5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "mirror",
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    },
+    {
+     "type": "sparkles",
+     "pos": [
+      0,
+      1,
+      -3.2
+     ],
+     "r": 1.8,
+     "color": "#cfe8ff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "glitch",
+     "at": 0.7,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     7
+    ],
+    "look": [
+     0,
+     4.4,
+     -2.2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.8,
+     3.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MIRROR DELAY:",
+     "at": 0,
+     "bg": "#5a4a8a",
+     "val": "???",
+     "slot": 0
+    }
+   ],
+   "vo": 4.638,
+   "dur": 4.96
+  }
+ ]
+}

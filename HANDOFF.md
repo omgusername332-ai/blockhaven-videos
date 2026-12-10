@@ -46,3 +46,17 @@ Already posted once: https://www.youtube.com/watch?v=1wASU-SZUuk (old version of
 - Owner (2026-12-10): make MORE SUPERNATURAL videos; owner will post them later. Do not post unless asked again.
 - Posted: 002 https://www.youtube.com/watch?v=NL1A_lBJiJQ (2026-12-10). 001 remake not posted (old 001 already up).
 - New approved videos: copy master to repo root as NNN.mp4, commit, append NNN to `queue`.
+
+## Owner style feedback (2026-12-10) — APPLY TO ALL NEW STORIES
+Owner shared two viral references (millions of views): an epic "golden scarf scholars" story (great storytelling + animation) and a comedy "town where everyone is named Adrian" story. Owner: "stories should have good animation, attention to detail and good character development."
+What made them work (from frame study):
+- FIRST-PERSON narrator ("I"), a protagonist with a distinctive look that never changes, and a small named cast with distinct designs (rival/mentor, best friend, parent).
+- Character arc: a flaw or habit is set up early (e.g. studying alone at night) and pays off in the climax; the rival shows his true colors; the ending changes how the world treats the hero.
+- One strong premise with a RUNNING VISUAL GAG in almost every shot (name tags, labels, signs, doghouse with the name) and a twist ending that flips the premise.
+- Characters DO things in every shot (carry, throw, build, hide, hug), not just stand and talk; reaction close-ups with big expressions; over-the-shoulder conversation shots.
+- Mood lighting: warm candles/torches at night, glowing accessories, sparkles on magic moments; busy detailed sets with readable signs.
+Engine v4 additions (2026-12-10), use them for detail/character identity:
+- look: hairType 'messy'|'ponytail'|'bob' (plus spiky/buns/bald/short/bun/long); hat 'bucket'|'beanie'|'wizard'|'crown'|'police'|'top' (+hatColor, hatBand); robe:'#color' (long coat); scarf:'#color' + scarfGlow:0..1; tag:'NAME' (HELLO my name is sticker on chest).
+- actor hold={'type':'book', ...prop opts, 'off':[x,y,z], 'rot':[..], 'hand':'left'} attaches a prop to the hand.
+- anims: carry, think, hug, throw, dance, cry, hold, sneak (plus idle talk walk run wave shock scared cheer sad frozen sit sleep fly point facepalm laugh).
+- props: candle (flickering point light), torch (flickering, big light), nametag (text=...).

@@ -1,0 +1,8 @@
+{
+  "note": "Daily YouTube posting queue. Windsor.ai free plan = 1 upload/day (resets midnight Pacific). Post the first item of 'queue' whose mp4 exists at repo root, then move it to 'posted'.",
+  "queue": ["003","011","012","013","014","015","016","017","018","019","020","021","023","024"],
+  "posted": [
+    {"n":"001-old","id":"1wASU-SZUuk","date":"2026-12-10"},
+    {"n":"002","id":"NL1A_lBJiJQ","date":"2026-12-10"}
+  ]
+}

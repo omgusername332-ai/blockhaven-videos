@@ -38,3 +38,10 @@ Read this first, then read the Hive Notes vault (the project's memory) before do
 Commit the mp4 to this public repo, then Windsor.ai `upload_video` on account 176921 with video_url
 `https://raw.githubusercontent.com/omgusername332-ai/blockhaven-videos/main/NNN.mp4`, made_for_kids false, privacy public, category 1.
 Already posted once: https://www.youtube.com/watch?v=1wASU-SZUuk (old version of story 1, no voice).
+
+
+## Posting (owner said "post" on 2026-12-10)
+- Windsor.ai free plan allows only **1 YouTube upload per day** (resets midnight Pacific). Paid Basic plan = 100/day.
+- Queue + log: `pipeline/posting.json`. A daily scheduled task posts the next queued video and commits the log.
+- Posted: 002 https://www.youtube.com/watch?v=NL1A_lBJiJQ (2026-12-10). 001 remake not posted (old 001 already up).
+- New approved videos: copy master to repo root as NNN.mp4, commit, append NNN to `queue`.

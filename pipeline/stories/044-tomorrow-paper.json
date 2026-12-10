@@ -1,0 +1,1522 @@
+{
+ "title": "Tomorrow's Newspaper",
+ "mood": "mystery",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Every morning at six, a newspaper landed on Milo's porch. *Thwack.* Which was weird... because nobody in Blockhaven *delivers* *newspapers* *anymore.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0.8,
+      0.15,
+      3.2
+     ],
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 1.6,
+     "dur": 1.2,
+     "x": 0.56,
+     "y": 0.78,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cards": [
+    {
+     "text": "6:00 AM",
+     "at": 0.2,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0 \u2713",
+     "slot": 0
+    }
+   ],
+   "vo": 9.23,
+   "dur": 9.55
+  },
+  {
+   "set": "room",
+   "text": "He unrolled it at breakfast. The Blockhaven Times. And the date at the top said... *tomorrow.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#e8d8a8"
+   },
+   "fx": [
+    {
+     "type": "paper",
+     "at": 1.2,
+     "dur": 3.2,
+     "title": "THE TIMES \u2014 TOMORROW",
+     "lines": [
+      "BAKERY BURNS 300 MUFFINS",
+      "SURPRISE HAIL AT 3 PM"
+     ],
+     "size": 30
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0 \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.139,
+   "dur": 5.46
+  },
+  {
+   "set": "room",
+   "text": "Probably a prank, Dad said, buttering his toast. Muffins don't just *burn.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.8,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock"
+    ],
+    "cakes": false,
+    "wall": "#e8d8a8"
+   },
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0 \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.283,
+   "dur": 4.6
+  },
+  {
+   "set": "street",
+   "text": "The next morning, the bakery was full of smoke. Three hundred black, crispy *muffins.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      -1.4,
+      0,
+      1.4
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "cap": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.6,
+      0.5,
+      2
+     ],
+     "w": 2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#2a1a12"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,60,60,.25)"
+    },
+    {
+     "type": "bubble",
+     "at": 1,
+     "pos": [
+      -1.4,
+      6.6,
+      1.4
+     ],
+     "text": "MY MUFFINS!",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "1 \u2713",
+     "slot": 0
+    }
+   ],
+   "vo": 4.633,
+   "dur": 4.95
+  },
+  {
+   "set": "street",
+   "text": "And at three o'clock exactly... *hail.* Tiny ice balls. From a sky that had been perfectly *blue.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      1.6
+     ],
+     "anim": "scared",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "n": 120
+    },
+    {
+     "type": "flash",
+     "at": 0.2,
+     "dur": 0.2
+    }
+   ],
+   "cards": [
+    {
+     "text": "3:00 PM",
+     "at": 0,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "2 \u2713",
+     "slot": 0
+    }
+   ],
+   "vo": 5.544,
+   "dur": 5.86
+  },
+  {
+   "set": "street",
+   "text": "Every day, a new paper. Every headline came *true.* Lost cat found in mailbox. Mayor sneezes on live TV. Ice cream shop runs out of *vanilla.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "paper",
+     "at": 0.4,
+     "dur": 4.6,
+     "title": "THE TIMES \u2014 WEDNESDAY",
+     "lines": [
+      "CAT FOUND IN MAILBOX",
+      "MAYOR SNEEZES ON TV",
+      "NO MORE VANILLA"
+     ],
+     "size": 30
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "{n} \u2713",
+     "from": 2,
+     "to": 9,
+     "delay": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 9.571,
+   "dur": 9.89
+  },
+  {
+   "set": "room",
+   "text": "Milo started using it. He knew the pop quiz answers. He knew when to bring an umbrella. He was basically a *wizard.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "desks",
+     "board",
+     "clock"
+    ],
+    "wall": "#bfe0ff"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 1.4,
+     "x": 0.5,
+     "y": 0.4,
+     "r": 150
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "9 \u2713",
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "QUIZ SCORE:",
+     "at": 1.4,
+     "bg": "#3ecf6e",
+     "val": "100%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.74,
+   "dur": 7.06
+  },
+  {
+   "set": "street",
+   "text": "Then Thursday morning, he opened the paper... and his breakfast went *cold.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0.8,
+      0.15,
+      3.2
+     ],
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.6
+    },
+    {
+     "type": "zoom",
+     "at": 1.6,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "9 \u2713",
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.995,
+   "dur": 4.32
+  },
+  {
+   "set": "park",
+   "text": "FERRIS WHEEL STUCK. TWENTY PEOPLE TRAPPED. At the spring festival. Tomorrow at *four* *o'clock.*",
+   "actors": [],
+   "setOpts": {
+    "time": "afternoon",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "r": 7,
+     "spin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "paper",
+     "at": 0,
+     "dur": 3.2,
+     "title": "THE TIMES \u2014 FRIDAY",
+     "lines": [
+      "FERRIS WHEEL STUCK!",
+      "20 TRAPPED AT FESTIVAL",
+      "FRIDAY 4:00 PM"
+     ],
+     "size": 30,
+     "bg": "#ffe6e6"
+    },
+    {
+     "type": "lightning",
+     "at": 3.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     12
+    ],
+    "look": [
+     0,
+     8,
+     -12
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     5.6,
+     9.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "9 \u2713",
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.324,
+   "dur": 5.64
+  },
+  {
+   "set": "park",
+   "text": "He told the festival manager. The manager laughed. Kid, this wheel was inspected *yesterday.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "ry": 0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#ff4f6d",
+      "cap": "#ffcd1f"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.8,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "r": 7
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "9 \u2713",
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.418,
+   "dur": 5.74
+  },
+  {
+   "set": "street",
+   "text": "He told Pia. Pia said, Milo... the paper has been right *nine* *times.* She grabbed her bike. Let's *go.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": -0.4,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "pia"
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.8,
+     "pos": "pia",
+     "text": "LET'S GO!",
+     "size": 44
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "9 \u2713",
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.881,
+   "dur": 6.2
+  },
+  {
+   "set": "park",
+   "text": "Friday. Three fifty. The festival was packed. And the wheel was full of *people.*",
+   "actors": [],
+   "setOpts": {
+    "time": "golden",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "r": 7,
+     "spin": 0.2
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -12,
+     12,
+     2,
+     10
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "happy",
+     "joy"
+    ],
+    "ry": 3.14
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     20
+    ],
+    "look": [
+     0,
+     7,
+     -12
+    ],
+    "fov": 48,
+    "to": [
+     0,
+     6.4,
+     17
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "3:5{n} PM",
+     "from": 0,
+     "to": 4,
+     "delay": 0.6,
+     "slot": 0
+    },
+    {
+     "text": "PEOPLE ON WHEEL:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "20",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.414,
+   "dur": 4.73
+  },
+  {
+   "set": "park",
+   "text": "Milo ran under the wheel. And there it was. A bolt. Wobbling. Unscrewing itself. One turn at a *time.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 3.14,
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      0,
+      0,
+      -4
+     ],
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "golden",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "r": 7,
+     "spin": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2,
+     "dur": 1.6,
+     "dir": "v"
+    },
+    {
+     "type": "ring",
+     "at": 2.6,
+     "dur": 1.4,
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ff3b3b"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "3:54 PM",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PEOPLE ON WHEEL:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "20",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.478,
+   "dur": 6.8
+  },
+  {
+   "set": "park",
+   "text": "STOP THE WHEEL! Pia slammed the big red button. The wheel groaned... and stopped. Everyone at the *bottom.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "golden",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "r": 7,
+     "spin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.2,
+     "pos": "pia",
+     "text": "STOP!!",
+     "size": 52
+    },
+    {
+     "type": "flash",
+     "at": 1.4,
+     "dur": 0.2
+    },
+    {
+     "type": "zoom",
+     "at": 1.4,
+     "dur": 0.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "PEOPLE ON WHEEL:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "20",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "3:59 PM",
+     "slot": 0
+    }
+   ],
+   "vo": 5.876,
+   "dur": 6.2
+  },
+  {
+   "set": "park",
+   "text": "The bolt dropped out. *Clink.* Right into Milo's hand. Four o'clock. Nobody was *trapped.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "golden",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "props": [
+    {
+     "type": "key",
+     "pos": [
+      0,
+      4.2,
+      1.8
+     ],
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 120
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4:00 PM",
+     "slot": 0
+    },
+    {
+     "text": "PEOPLE TRAPPED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0 \u2713",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.12,
+   "dur": 5.44
+  },
+  {
+   "set": "park",
+   "text": "The crowd went *wild.* The manager went very, very *pale.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "theme": "festival",
+    "clear": [
+     0,
+     -8,
+     14
+    ],
+    "lamps": false,
+    "benches": false
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     2,
+     10
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "joy"
+    ],
+    "lookAt": "milo"
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.2
+    },
+    {
+     "type": "burst",
+     "at": 0.6,
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4:00 PM",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PEOPLE TRAPPED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0 \u2713",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.432,
+   "dur": 3.75
+  },
+  {
+   "set": "street",
+   "text": "Saturday morning. *Thwack.* One more paper. LOCAL KIDS SAVE FESTIVAL. With a photo of Milo and Pia... *on* *the* *front* *page.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0.8,
+      0.15,
+      3.2
+     ],
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "paper",
+     "at": 1.6,
+     "dur": 3.2,
+     "title": "THE TIMES \u2014 SATURDAY",
+     "lines": [
+      "LOCAL KIDS SAVE FESTIVAL!",
+      "(PHOTO: MILO & PIA)"
+     ],
+     "size": 30,
+     "bg": "#fffbe0"
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10 \u2713",
+     "slot": 0
+    }
+   ],
+   "vo": 7.434,
+   "dur": 7.75
+  },
+  {
+   "set": "street",
+   "text": "But that afternoon, Milo hid behind the bushes at five fifty-nine... to finally see who was *delivering* *them.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "ry": 0.8,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "flowers",
+     "pos": [
+      -3,
+      0,
+      2.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10 \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.539,
+   "dur": 6.86
+  },
+  {
+   "set": "street",
+   "text": "Six A.M. Nobody came. No bike. No footsteps. The paper just *appeared.* And this time, it was *blank.*",
+   "actors": [],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0.8,
+      0.15,
+      3.2
+     ],
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.3,
+     "color": "#ffffff"
+    },
+    {
+     "type": "sparkle",
+     "at": 0.8,
+     "x": 0.5,
+     "y": 0.7,
+     "r": 110
+    }
+   ],
+   "cam": {
+    "from": [
+     1.6,
+     3.2,
+     7
+    ],
+    "look": [
+     0.8,
+     0.4,
+     3.2
+    ],
+    "fov": 40,
+    "to": [
+     1.2,
+     2.6,
+     5.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10 \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.316,
+   "dur": 6.64
+  },
+  {
+   "set": "room",
+   "text": "Except for one line at the bottom. In handwriting Milo knew *really* well. Because it was *his.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "lamp",
+     "desk",
+     "poster"
+    ],
+    "blanket": "#7a4cff"
+   },
+   "fx": [
+    {
+     "type": "paper",
+     "at": 0.6,
+     "dur": 4.4,
+     "title": "THE TIMES \u2014 ???",
+     "lines": [
+      "",
+      "Your turn. Write tomorrow.",
+      "\u2014 Milo (age 40)"
+     ],
+     "size": 30,
+     "bg": "#ffffff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     7.4
+    ],
+    "look": [
+     0,
+     4.4,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     6.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10 \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.594,
+   "dur": 5.91
+  },
+  {
+   "set": "room",
+   "text": "On his desk sat a brand-new pen. And a stack of blank newspapers. Every one of them... dated *tomorrow.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "desk",
+     "lamp",
+     "poster",
+     "bed"
+    ],
+    "blanket": "#7a4cff",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      1.4,
+      4.1,
+      -4.4
+     ],
+     "scale": 1.2
+    },
+    {
+     "type": "letter",
+     "pos": [
+      1.6,
+      4.2,
+      -4.4
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "glitch",
+     "at": 3,
+     "dur": 0.5
+    }
+   ],
+   "cards": [
+    {
+     "text": "TO BE CONTINUED",
+     "at": 3.4,
+     "dur": 2,
+     "sub": "TOMORROW",
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "HEADLINES TRUE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10 \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.183,
+   "dur": 6.5
+  }
+ ]
+}

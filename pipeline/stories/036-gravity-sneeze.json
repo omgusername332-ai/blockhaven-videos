@@ -1,0 +1,2187 @@
+{
+ "title": "The Gravity Sneeze",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Pia had the weirdest superpower in Blockhaven. Every time she sneezed... gravity *flipped.* For ten seconds.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pia",
+     "animAt": [
+      [
+       3,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ]
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -4,
+      6.5,
+      -1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      -4,
+      12,
+      -1
+     ],
+     "look": {
+      "shirt": "#3aa7c9"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      4,
+      6.5,
+      -0.6
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      4,
+      12,
+      -0.6
+     ],
+     "look": {
+      "shirt": "#ffcd1f"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -7,
+      6.5,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      -7,
+      12,
+      1
+     ],
+     "look": {
+      "shirt": "#3ecf6e"
+     },
+     "rz": 3.14
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.48,
+     "dur": 1.2,
+     "on": "pia",
+     "text": "ACHOO!",
+     "size": 46
+    },
+    {
+     "type": "flash",
+     "at": 0.48,
+     "dur": 0.25
+    },
+    {
+     "type": "zoom",
+     "at": 0.48,
+     "dur": 0.8
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     17
+    ],
+    "look": [
+     0,
+     6,
+     0
+    ],
+    "fov": 48,
+    "to": [
+     0,
+     5.6,
+     15
+    ]
+   },
+   "cam2": {
+    "from": [
+     0,
+     6,
+     17
+    ],
+    "look": [
+     0,
+     6,
+     0
+    ],
+    "fov": 48
+   },
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "NORMAL",
+     "slot": 0
+    },
+    {
+     "text": "GRAVITY:",
+     "at": 0.5,
+     "bg": "#d9364a",
+     "val": "UPSIDE DOWN",
+     "slot": 0
+    }
+   ],
+   "vo": 6.642,
+   "dur": 6.96
+  },
+  {
+   "set": "room",
+   "text": "The first time, she sneezed in math class. Twenty desks. Twenty kids. One teacher. All stuck to the *ceiling.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      7,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      -4.5,
+      8.6,
+      1
+     ],
+     "look": {
+      "shirt": "#3ecf6e"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      7,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "laughcry"
+     },
+     "to": [
+      0,
+      8.6,
+      1
+     ],
+     "look": {
+      "shirt": "#ff9ec1"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4.5,
+      7,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "dizzy"
+     },
+     "to": [
+      4.5,
+      8.6,
+      1
+     ],
+     "look": {
+      "shirt": "#ffcd1f"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.2,
+      7,
+      4
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      -2.2,
+      8.6,
+      4
+     ],
+     "look": {
+      "shirt": "#7fd4ff"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      3,
+      7,
+      -3
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      3,
+      8.4,
+      -3
+     ],
+     "rz": 3.14
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      3.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant",
+     "frames"
+    ],
+    "boardText": "ALLERGY SEASON!",
+    "wall": "#fff1c9"
+   },
+   "cam": {
+    "from": [
+     0,
+     4,
+     12
+    ],
+    "look": [
+     0,
+     5.6,
+     0
+    ],
+    "fov": 50,
+    "to": [
+     0,
+     4.2,
+     10
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "UPSIDE DOWN",
+     "slot": 0
+    },
+    {
+     "text": "SNEEZES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "pos": "top2",
+     "delay": 0.4,
+     "slot": 1
+    }
+   ],
+   "vo": 6.412,
+   "dur": 6.73
+  },
+  {
+   "set": "street",
+   "text": "Then came allergy season. Pollen everywhere. Sneeze after *sneeze.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "morning"
+   },
+   "props": [
+    {
+     "type": "sparkles",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "r": 6,
+     "color": "#ffe066",
+     "n": 60
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0,
+     "color": "#ffe066"
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "UPSIDE DOWN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SNEEZES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 1,
+     "to": 37,
+     "pos": "top2",
+     "count": 3,
+     "delay": 0.4,
+     "slot": 1
+    },
+    {
+     "text": "POLLEN:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "EXTREME",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 4.068,
+   "dur": 4.39
+  },
+  {
+   "set": "street",
+   "text": "Cakes on the bakery ceiling. Mail floating down Maple Street. Grandpa Gus's birds flying *upside* *down.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -3,
+      6.5,
+      0.8
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "dizzy"
+     },
+     "to": [
+      -3,
+      11,
+      0.8
+     ],
+     "rz": 3.14
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      -6.0,
+      2.0,
+      1
+     ],
+     "to": [
+      -6.0,
+      12,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -4.4,
+      2.6,
+      0
+     ],
+     "to": [
+      -4.4,
+      13,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -2.8,
+      3.2,
+      1
+     ],
+     "to": [
+      -2.8,
+      14,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -1.1999999999999993,
+      3.8,
+      0
+     ],
+     "to": [
+      -1.1999999999999993,
+      15,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.40000000000000036,
+      4.4,
+      1
+     ],
+     "to": [
+      0.40000000000000036,
+      16,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      2.0,
+      5.0,
+      0
+     ],
+     "to": [
+      2.0,
+      17,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      3.6000000000000014,
+      5.6,
+      1
+     ],
+     "to": [
+      3.6000000000000014,
+      18,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "letter",
+     "pos": [
+      5.200000000000001,
+      6.2,
+      0
+     ],
+     "to": [
+      5.200000000000001,
+      19,
+      0
+     ],
+     "spin": 3
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2,
+      8,
+      -3
+     ],
+     "rot": [
+      3.14,
+      0,
+      0
+     ],
+     "color": "#4aa3ff",
+     "bob": 0.4
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0,
+      8,
+      -3
+     ],
+     "rot": [
+      3.14,
+      0,
+      0
+     ],
+     "color": "#4aa3ff",
+     "bob": 0.4
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2,
+      8,
+      -3
+     ],
+     "rot": [
+      3.14,
+      0,
+      0
+     ],
+     "color": "#4aa3ff",
+     "bob": 0.4
+    },
+    {
+     "type": "bird",
+     "pos": [
+      4,
+      8,
+      -3
+     ],
+     "rot": [
+      3.14,
+      0,
+      0
+     ],
+     "color": "#4aa3ff",
+     "bob": 0.4
+    },
+    {
+     "type": "cake",
+     "pos": [
+      3,
+      4,
+      1
+     ],
+     "to": [
+      3,
+      11,
+      1
+     ],
+     "rot": [
+      3.14,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "v",
+     "rev": true,
+     "n": 20
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     7,
+     17
+    ],
+    "look": [
+     0,
+     7.5,
+     -1
+    ],
+    "fov": 50,
+    "to": [
+     0,
+     7,
+     15
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "UPSIDE DOWN",
+     "slot": 0
+    },
+    {
+     "text": "SNEEZES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 37,
+     "to": 37,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.575,
+   "dur": 6.9
+  },
+  {
+   "set": "street",
+   "text": "The town held a meeting. The vote was ninety-nine to one. No Pia at the summer festival. Not until allergy season was *over.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "neutral"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 16,
+    "area": [
+     -12,
+     12,
+     1,
+     5
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "exprs": [
+     "angry"
+    ]
+   },
+   "cards": [
+    {
+     "text": "BANNED",
+     "at": 0.75,
+     "dur": 1.6,
+     "color": "#ff3b3b",
+     "tilt": -0.1
+    }
+   ],
+   "hud": [
+    {
+     "text": "BAN VOTE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "99 - 1",
+     "slot": 0
+    }
+   ],
+   "vo": 7.877,
+   "dur": 8.2
+  },
+  {
+   "set": "room",
+   "text": "So on festival night, Pia watched from her window. Lights. Music. The giant Ferris wheel. *Everyone* was there.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "ry": 3.14,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "poster"
+    ],
+    "blanket": "#ff5fa2"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      3.5,
+      5.2,
+      -5.2
+     ],
+     "r": 0.8,
+     "color": "#ff9ec1",
+     "i": 10
+    }
+   ],
+   "cam": {
+    "from": [
+     2.2,
+     5,
+     -3.6
+    ],
+    "look": [
+     0,
+     4.6,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     2,
+     5,
+     -3
+    ]
+   },
+   "autoShots": false,
+   "vo": 6.636,
+   "dur": 6.96
+  },
+  {
+   "set": "park",
+   "text": "At the very top of the Ferris wheel sat Theo. Waving. Having the best night of his *life.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      14.4,
+      -0.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "scale": 0.6,
+     "noClose": true
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      2,
+      0,
+      -10
+     ],
+     "r": 7
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -1,
+     6
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "happy",
+     "joy"
+    ],
+    "clearW": 3
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     2,
+     10,
+     20
+    ],
+    "look": [
+     2,
+     9,
+     -10
+    ],
+    "fov": 42,
+    "to": [
+     2,
+     10,
+     17
+    ]
+   },
+   "autoShots": false,
+   "vo": 4.981,
+   "dur": 5.3
+  },
+  {
+   "set": "park",
+   "text": "Then... *CRACK.* The wheel jerked. And Theo's cart snapped *loose.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      2,
+      0,
+      -10
+     ],
+     "r": 7,
+     "wspin": 0
+    },
+    {
+     "type": "box",
+     "pos": [
+      2,
+      15,
+      -9
+     ],
+     "w": 1.4,
+     "h": 1.2,
+     "d": 1.4,
+     "color": "#ffcd1f",
+     "to": [
+      3.4,
+      13.4,
+      -8
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "rotTo": [
+      0,
+      0,
+      0.8
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -1,
+     6
+    ],
+    "anim": "scared",
+    "exprs": [
+     "scared",
+     "shock"
+    ],
+    "lookAt": [
+     2,
+     -10
+    ],
+    "clearW": 3
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.25,
+     "dur": 0.2
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     10,
+     8
+    ],
+    "look": [
+     2,
+     14,
+     -9
+    ],
+    "fov": 42,
+    "to": [
+     4,
+     10.4,
+     6
+    ]
+   },
+   "shake": 99,
+   "autoShots": false,
+   "vo": 3.423,
+   "dur": 3.74
+  },
+  {
+   "set": "park",
+   "text": "Theo was hanging by one hand. Forty feet up. Nobody could *reach* him.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      12,
+      0
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      17.6,
+      0
+     ],
+     "w": 1.4,
+     "h": 1.2,
+     "d": 1.4,
+     "color": "#ffcd1f"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     14,
+     12
+    ],
+    "look": [
+     0,
+     15.6,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     14.4,
+     10.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HEIGHT:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "40 FT",
+     "slot": 0
+    }
+   ],
+   "vo": 4.202,
+   "dur": 4.52
+  },
+  {
+   "set": "street",
+   "text": "Pia ran out of the house. But it was night. No pollen. No sneeze. Her power... *wouldn't* *come.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -6,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      4,
+      0,
+      1
+     ],
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     -6,
+     4.6,
+     13
+    ],
+    "look": [
+     -6,
+     3.4,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     4,
+     4.4,
+     12
+    ],
+    "lookTo": [
+     4,
+     3.4,
+     1
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "POLLEN:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "ZERO",
+     "slot": 0
+    }
+   ],
+   "vo": 5.121,
+   "dur": 5.44
+  },
+  {
+   "set": "park",
+   "text": "Then she saw it. Grandpa Gus's food stand. A giant shaker of black *pepper.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "pia"
+    },
+    {
+     "char": "gus",
+     "pos": [
+      2.6,
+      0,
+      0.2
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      2.6,
+      0,
+      -1.6
+     ],
+     "sign": "HOT DOGS",
+     "price": "$2",
+     "color": "#ffcd1f"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.8,
+      3.2,
+      1.6
+     ],
+     "w": 0.4,
+     "h": 0.8,
+     "d": 0.4,
+     "color": "#1d1630"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.6,
+     "dur": 1.4,
+     "on": "pia",
+     "dy": 4
+    }
+   ],
+   "hud": [
+    {
+     "text": "POLLEN:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "ZERO",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.716,
+   "dur": 5.04
+  },
+  {
+   "set": "park",
+   "text": "She took one huge sniff. *ACHOO!*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.45,
+     "dur": 1.2,
+     "on": "pia",
+     "text": "ACHOO!",
+     "size": 46
+    },
+    {
+     "type": "flash",
+     "at": 0.45,
+     "dur": 0.25
+    },
+    {
+     "type": "zoom",
+     "at": 0.45,
+     "dur": 0.8
+    },
+    {
+     "type": "burst",
+     "at": 0.45,
+     "dur": 1,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0.48,
+     "bg": "#d9364a",
+     "val": "UPSIDE DOWN",
+     "slot": 0
+    },
+    {
+     "text": "SNEEZES:",
+     "at": 0.48,
+     "bg": "#ff5fa2",
+     "val": "38",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 1.967,
+   "dur": 2.29
+  },
+  {
+   "set": "park",
+   "text": "Theo stopped falling... and floated *up.* Gently. Like a balloon. Ten seconds. Then she sneezed again.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      10,
+      -6
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "star"
+     },
+     "to": [
+      2,
+      13,
+      -6
+     ],
+     "id": "theo",
+     "rz": 3.14
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      2,
+      0,
+      -10
+     ],
+     "r": 7
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -1,
+     6
+    ],
+    "anim": "shock",
+    "exprs": [
+     "shock",
+     "star"
+    ],
+    "lookAt": [
+     2,
+     -10
+    ],
+    "clearW": 3
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.2,
+     "on": "theo"
+    }
+   ],
+   "cam": {
+    "from": [
+     2,
+     6,
+     12
+    ],
+    "look": [
+     2,
+     10,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     2,
+     7,
+     10
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "UPSIDE DOWN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SNEEZES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "38",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "FLIP TIMER:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0:{n}",
+     "from": 10,
+     "to": 0,
+     "count": 4,
+     "delay": 0.6,
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 5.559,
+   "dur": 5.88
+  },
+  {
+   "set": "park",
+   "text": "Up. Down. Up. Down. Sneeze by sneeze, she lowered Theo like an elevator. Forty feet. Twenty. *Ten.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -4,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "pia"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      12,
+      -2
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "joy"
+     },
+     "to": [
+      2,
+      1,
+      -2
+     ]
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "crowd": {
+    "n": 18,
+    "area": [
+     -12,
+     12,
+     2,
+     6
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "star",
+     "joy"
+    ],
+    "lookAt": [
+     2,
+     -2
+    ],
+    "clearW": 4
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.2,
+     "dur": 0.15
+    },
+    {
+     "type": "flash",
+     "at": 0.45,
+     "dur": 0.15
+    },
+    {
+     "type": "flash",
+     "at": 0.7,
+     "dur": 0.15
+    }
+   ],
+   "cam": {
+    "from": [
+     -2,
+     7,
+     17
+    ],
+    "look": [
+     0,
+     7,
+     -2
+    ],
+    "fov": 52,
+    "to": [
+     -1.6,
+     6,
+     15
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HEIGHT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n} FT",
+     "from": 40,
+     "to": 0,
+     "count": 4,
+     "delay": 0.3,
+     "slot": 0
+    },
+    {
+     "text": "SNEEZES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 38,
+     "to": 44,
+     "count": 4,
+     "delay": 0.3,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.074,
+   "dur": 6.39
+  },
+  {
+   "set": "park",
+   "text": "Theo's sneakers touched the grass. The whole festival went *silent.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "theo"
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "crowd": {
+    "n": 16,
+    "area": [
+     -12,
+     12,
+     -1,
+     6
+    ],
+    "anim": "idle",
+    "lookAt": [
+     -1,
+     1
+    ],
+    "exprs": [
+     "shock"
+    ]
+   },
+   "hud": [
+    {
+     "text": "SNEEZES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "44",
+     "count": 4,
+     "delay": 0.3,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "HEIGHT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0 FT",
+     "slot": 0
+    }
+   ],
+   "vo": 3.665,
+   "dur": 3.98
+  },
+  {
+   "set": "park",
+   "text": "Then they *roared.* The same town that banned her... lifted her onto their shoulders.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      2.4,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      2,
+      0,
+      -10
+     ],
+     "r": 7
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -12,
+     12,
+     -1,
+     6
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "star",
+     "joy",
+     "love"
+    ],
+    "clearW": 2
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "burst",
+     "at": 0.2,
+     "on": "pia",
+     "dy": 4
+    }
+   ],
+   "vo": 4.388,
+   "dur": 4.71
+  },
+  {
+   "set": "park",
+   "text": "The mayor gave her a medal. And a lifetime supply of *tissues.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "star"
+     },
+     "id": "pia"
+    },
+    {
+     "char": "dad",
+     "pos": [
+      2.6,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "trophy",
+     "pos": [
+      0,
+      4.8,
+      1.6
+     ],
+     "scale": 0.5,
+     "spin": 1.5
+    },
+    {
+     "type": "box",
+     "pos": [
+      -3.0,
+      0.5,
+      1.4
+     ],
+     "w": 0.8,
+     "h": 0.9,
+     "d": 0.8,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.1,
+      1.5,
+      1.4
+     ],
+     "w": 0.8,
+     "h": 0.9,
+     "d": 0.8,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.2,
+      0.5,
+      1.4
+     ],
+     "w": 0.8,
+     "h": 0.9,
+     "d": 0.8,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.2999999999999998,
+      1.5,
+      1.4
+     ],
+     "w": 0.8,
+     "h": 0.9,
+     "d": 0.8,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.6000000000000001,
+      0.5,
+      1.4
+     ],
+     "w": 0.8,
+     "h": 0.9,
+     "d": 0.8,
+     "color": "#7fd4ff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.3
+    }
+   ],
+   "vo": 3.567,
+   "dur": 3.89
+  },
+  {
+   "set": "park",
+   "text": "She said thank you. Then she smelled the hot dogs. And... *ACHOO.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "pia",
+     "animAt": [
+      [
+       2.6,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.62,
+     "dur": 1.2,
+     "on": "pia",
+     "text": "ACHOO!",
+     "size": 46
+    },
+    {
+     "type": "flash",
+     "at": 0.62,
+     "dur": 0.25
+    },
+    {
+     "type": "zoom",
+     "at": 0.62,
+     "dur": 0.8
+    }
+   ],
+   "vo": 3.4,
+   "dur": 3.72
+  },
+  {
+   "set": "park",
+   "text": "The whole festival floated. And honestly? It was the best ten seconds of the *summer.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      -6,
+      6.5,
+      -1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "laughcry"
+     },
+     "to": [
+      -6,
+      12,
+      -1
+     ],
+     "look": {
+      "shirt": "#3aa7c9"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -3,
+      6.5,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "joy"
+     },
+     "to": [
+      -3,
+      12,
+      1
+     ],
+     "look": {
+      "shirt": "#ffcd1f"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      0,
+      6.5,
+      -2
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "star"
+     },
+     "to": [
+      0,
+      12,
+      -2
+     ],
+     "look": {
+      "shirt": "#3ecf6e"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3,
+      6.5,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "laughcry"
+     },
+     "to": [
+      3,
+      12,
+      1
+     ],
+     "look": {
+      "shirt": "#ff9ec1"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      6,
+      6.5,
+      -1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "joy"
+     },
+     "to": [
+      6,
+      12,
+      -1
+     ],
+     "look": {
+      "shirt": "#c9a6ff"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -4.5,
+      6.5,
+      3
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "star"
+     },
+     "to": [
+      -4.5,
+      12,
+      3
+     ],
+     "look": {
+      "shirt": "#3aa7c9"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "npc",
+     "pos": [
+      4.5,
+      6.5,
+      3
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "laughcry"
+     },
+     "to": [
+      4.5,
+      12,
+      3
+     ],
+     "look": {
+      "shirt": "#ffcd1f"
+     },
+     "rz": 3.14
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "clear": [
+     2,
+     -8,
+     9
+    ],
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      2,
+      0,
+      -10
+     ],
+     "r": 7
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     18
+    ],
+    "look": [
+     0,
+     8,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.6,
+     15
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRAVITY:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "WHO CARES",
+     "slot": 0
+    }
+   ],
+   "vo": 4.643,
+   "dur": 4.96
+  }
+ ]
+}

@@ -87,9 +87,11 @@ class Story:
         self.hud = {}  # slot -> badge carried between scenes
 
     def sc(self, set, text, *actors, o=None, props=(), crowd=None, crowds=None, hud=None, fx=(), cards=(), cam=None, shots=None, **kw):
-        s = {'set': set, 'text': text, 'actors': list(actors)}
+        extra = [a for a in actors if 'type' in a]
+        s = {'set': set, 'text': text, 'actors': [a for a in actors if 'type' not in a]}
         if o: s['setOpts'] = o
-        if props: s['props'] = list(props)
+        props = list(props) + extra
+        if props: s['props'] = props
         if crowd: s['crowd'] = crowd
         if crowds: s['crowds'] = crowds
         if fx: s['fx'] = list(fx)

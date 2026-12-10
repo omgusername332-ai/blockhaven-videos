@@ -1,0 +1,2145 @@
+{
+ "title": "Mr. Bo's Last Route",
+ "mood": "warm",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Every school morning at seven fifteen, Bus Nine stopped on Maple Street. Right on *time.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2,
+      0,
+      -1.2
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -5.6,
+      0,
+      -1.4
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      2,
+      0,
+      8
+     ]
+    },
+    {
+     "type": "sign",
+     "pos": [
+      -4,
+      0,
+      -2.6
+     ],
+     "lines": [
+      "BUS STOP",
+      "ROUTE 9"
+     ],
+     "w": 1.6,
+     "h": 1.2,
+     "lift": 2.8,
+     "bg": "#3a8bff",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566"
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -15,
+     5.4,
+     15
+    ],
+    "look": [
+     -1,
+     2.6,
+     3
+    ],
+    "fov": 42,
+    "to": [
+     -13,
+     5,
+     13.4
+    ]
+   },
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 10900,
+     "to": 10949,
+     "count": 2.4,
+     "delay": 1.2,
+     "slot": 0
+    }
+   ],
+   "vo": 5.16,
+   "dur": 5.48
+  },
+  {
+   "set": "room",
+   "text": "The driver was Mr. Bo. Thirty years. Never late. Not once. Not even in a *blizzard.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -4.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "bo",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "pants": "#2a2a3a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a",
+      "skin": "#c98e62"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3ecf6e",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "hairType": "buns",
+      "hair": "#8a4a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3aa7c9",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#c9a6ff",
+      "hairType": "long",
+      "hair": "#3a2a20"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 40
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     0,
+     3.4,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     8
+    ]
+   },
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "10949",
+     "count": 2.4,
+     "delay": 1.2,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.975,
+   "dur": 5.29
+  },
+  {
+   "set": "room",
+   "text": "He knew every kid's birthday by heart. Forty-one of them. And he sang *every* *single* *one.* Badly.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "joy",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "bo",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "pants": "#2a2a3a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a",
+      "skin": "#c98e62"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "laughcry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "laughcry"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3ecf6e",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "hairType": "buns",
+      "hair": "#8a4a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3aa7c9",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#c9a6ff",
+      "hairType": "long",
+      "hair": "#3a2a20"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "props": [
+    {
+     "type": "cake",
+     "pos": [
+      0,
+      2.9,
+      1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     0,
+     3.6,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     8
+    ]
+   },
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "10949",
+     "count": 2.4,
+     "delay": 1.2,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BIRTHDAYS KNOWN:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 0,
+     "to": 41,
+     "count": 2,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.552,
+   "dur": 5.87
+  },
+  {
+   "set": "room",
+   "text": "He kept a jar of lollipops by the wheel. Bad day? Take two.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.2,
+      0,
+      -0.4
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "smile",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "bo",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "pants": "#2a2a3a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a",
+      "skin": "#c98e62"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.4,
+      0,
+      -0.2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "love"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -0.2,
+      2.6,
+      0.6
+     ],
+     "w": 0.7,
+     "h": 0.9,
+     "d": 0.7,
+     "color": "#bfe6ff"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -0.4,
+      3.2,
+      0.6
+     ],
+     "r": 0.12,
+     "color": "#ff4f6d",
+     "i": 0.5
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -0.2,
+      3.2,
+      0.6
+     ],
+     "r": 0.12,
+     "color": "#ffcd1f",
+     "i": 0.5
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0.0,
+      3.2,
+      0.6
+     ],
+     "r": 0.12,
+     "color": "#3ecf6e",
+     "i": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.4,
+     "on": "milo"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "10949",
+     "count": 2.4,
+     "delay": 1.2,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.726,
+   "dur": 4.05
+  },
+  {
+   "set": "street",
+   "text": "Then one Monday... seven fifteen came. Seven twenty. Seven *thirty.* No bus.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.4,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.3,
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -4,
+      0,
+      -2.6
+     ],
+     "lines": [
+      "BUS STOP",
+      "ROUTE 9"
+     ],
+     "w": 1.6,
+     "h": 1.2,
+     "lift": 2.8,
+     "bg": "#3a8bff",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566"
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "MONDAY",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "10949",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7:{n}",
+     "from": 15,
+     "to": 30,
+     "count": 3,
+     "delay": 1.5,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.647,
+   "dur": 4.97
+  },
+  {
+   "set": "street",
+   "text": "When the bus finally came, a stranger was driving. Mr. Bo was *gone.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2,
+      0,
+      -1.2
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -5,
+      0,
+      -1.4
+     ],
+     "anim": "shock",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      2,
+      0,
+      8
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     -12,
+     -6,
+     -2,
+     1
+    ],
+    "anim": "idle",
+    "exprs": [
+     "worried"
+    ]
+   },
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    },
+    {
+     "type": "zoom",
+     "at": 0.55,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "LATE",
+     "slot": 0
+    }
+   ],
+   "vo": 4.47,
+   "dur": 4.79
+  },
+  {
+   "set": "room",
+   "text": "Everyone had a theory. He quit. He won the lottery. He moved to the *moon.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3ecf6e",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "hairType": "buns",
+      "hair": "#8a4a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3aa7c9",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#c9a6ff",
+      "hairType": "long",
+      "hair": "#3a2a20"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.1,
+     "dur": 1.4,
+     "pos": [
+      -2.7,
+      6.2,
+      -1.6
+     ],
+     "text": "HE QUIT!"
+    },
+    {
+     "type": "bubble",
+     "at": 0.4,
+     "dur": 1.4,
+     "pos": [
+      2.7,
+      6.2,
+      0.8
+     ],
+     "text": "LOTTERY!"
+    },
+    {
+     "type": "bubble",
+     "at": 0.7,
+     "pos": [
+      -2.7,
+      6.2,
+      3.2
+     ],
+     "text": "THE MOON!!"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     11
+    ],
+    "look": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.6,
+     9
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "LATE",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.924,
+   "dur": 4.24
+  },
+  {
+   "set": "park",
+   "text": "Pia found the truth on Grandpa Gus's bench. Bo's eyes were getting worse. Too weak to *drive.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.6,
+      0.2,
+      -2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sad"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      -1.2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -1.6,
+      0,
+      -2.5
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "LATE",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.661,
+   "dur": 5.98
+  },
+  {
+   "set": "park",
+   "text": "Friday is his last route, Gus said. He's scared nobody will *remember* him.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.6,
+      0.2,
+      -2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "cry"
+     },
+     "talk": [
+      0,
+      4
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      -1.2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -1.6,
+      0,
+      -2.5
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "FRIDAY: LAST ROUTE",
+     "at": 0.55,
+     "dur": 2.2,
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "LATE",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.175,
+   "dur": 4.5
+  },
+  {
+   "set": "room",
+   "text": "That night, Pia and Milo found the bus's old logbook. Every kid Mr. Bo ever drove. Since nineteen ninety-six.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "star"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "desk",
+     "lamp",
+     "poster",
+     "plant"
+    ],
+    "deskX": 0
+   },
+   "props": [
+    {
+     "type": "map",
+     "pos": [
+      0,
+      3.3,
+      2
+     ],
+     "w": 1.6,
+     "rot": [
+      -0.5,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.5,
+     "r": 160
+    }
+   ],
+   "hud": [
+    {
+     "text": "NAMES IN LOGBOOK:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 0,
+     "to": 4812,
+     "count": 3,
+     "delay": 2.4,
+     "slot": 0
+    }
+   ],
+   "vo": 7.389,
+   "dur": 7.71
+  },
+  {
+   "set": "street",
+   "text": "Four thousand eight hundred and twelve names. So they knocked on doors. All. Week. *Long.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2,
+      0,
+      -1.2
+     ],
+     "anim": "talk",
+     "ry": -0.3,
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2,
+      0,
+      -1
+     ],
+     "anim": "talk",
+     "ry": 0.3,
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     2
+    ],
+    "anim": "shock",
+    "lookAt": [
+     0,
+     -1
+    ],
+    "exprs": [
+     "shock",
+     "love",
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h",
+     "n": 24
+    }
+   ],
+   "hud": [
+    {
+     "text": "NAMES IN LOGBOOK:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "4812",
+     "count": 3,
+     "delay": 2.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.934,
+   "dur": 5.25
+  },
+  {
+   "set": "street",
+   "text": "Friday. Mr. Bo pulled up to the first stop... and slammed the *brakes.*",
+   "actors": [],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -6,
+      0,
+      0.4
+     ],
+     "lines": [
+      "YOU DROVE ME",
+      "1998"
+     ],
+     "w": 2,
+     "h": 1.3,
+     "lift": 3.6,
+     "bg": "#ffffff",
+     "ink": "#d9364a",
+     "border": "#d9364a",
+     "frame": "#8a5a36"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      5,
+      0,
+      -0.2
+     ],
+     "lines": [
+      "YOU DROVE ME",
+      "2003"
+     ],
+     "w": 2,
+     "h": 1.3,
+     "lift": 3.6,
+     "bg": "#ffffff",
+     "ink": "#d9364a",
+     "border": "#d9364a",
+     "frame": "#8a5a36"
+    },
+    {
+     "type": "bus",
+     "pos": [
+      -2,
+      0,
+      8
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 14,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     1.8
+    ],
+    "anim": "wave",
+    "exprs": [
+     "happy",
+     "love"
+    ],
+    "lookAt": [
+     0,
+     6
+    ]
+   },
+   "cards": [
+    {
+     "text": "THE LAST ROUTE",
+     "at": 0,
+     "dur": 1.6,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     8,
+     4.4,
+     15
+    ],
+    "look": [
+     -1,
+     3,
+     2
+    ],
+    "fov": 42,
+    "to": [
+     7,
+     4.2,
+     13
+    ]
+   },
+   "vo": 3.951,
+   "dur": 4.27
+  },
+  {
+   "set": "street",
+   "text": "Grown-ups he hadn't seen in twenty years. Holding signs. You drove me. Nineteen ninety-eight.",
+   "actors": [],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -4,
+      0,
+      0.4
+     ],
+     "lines": [
+      "YOU DROVE ME",
+      "1998"
+     ],
+     "w": 2,
+     "h": 1.3,
+     "lift": 3.6,
+     "bg": "#ffffff",
+     "ink": "#d9364a",
+     "border": "#d9364a",
+     "frame": "#8a5a36"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      2,
+      0,
+      -0.6
+     ],
+     "lines": [
+      "YOU DROVE ME",
+      "2001"
+     ],
+     "w": 2,
+     "h": 1.3,
+     "lift": 3.6,
+     "bg": "#ffffff",
+     "ink": "#d9364a",
+     "border": "#d9364a",
+     "frame": "#8a5a36"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      7,
+      0,
+      1
+     ],
+     "lines": [
+      "YOU DROVE ME",
+      "2010"
+     ],
+     "w": 2,
+     "h": 1.3,
+     "lift": 3.6,
+     "bg": "#ffffff",
+     "ink": "#d9364a",
+     "border": "#d9364a",
+     "frame": "#8a5a36"
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     2.4
+    ],
+    "anim": "wave",
+    "exprs": [
+     "happy",
+     "love",
+     "cry"
+    ],
+    "lookAt": [
+     0,
+     8
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     17
+    ],
+    "look": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.4,
+     13
+    ]
+   },
+   "hud": [
+    {
+     "text": "OLD PASSENGERS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 0,
+     "to": 600,
+     "count": 3,
+     "delay": 0.3,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.517,
+   "dur": 5.84
+  },
+  {
+   "set": "room",
+   "text": "At every stop, more. Doctors. Firefighters. The baker. Even the *mayor.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -4.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "bo",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "pants": "#2a2a3a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a",
+      "skin": "#c98e62"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.4,
+     "on": "bo"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     4
+    ],
+    "look": [
+     0,
+     4.6,
+     -4.4
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     2.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "OLD PASSENGERS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 600,
+     "to": 2900,
+     "count": 3.2,
+     "delay": 0.2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.998,
+   "dur": 4.32
+  },
+  {
+   "set": "street",
+   "text": "The whole route was lined with people. Four thousand of them. Cheering for a *bus* *driver.*",
+   "actors": [],
+   "setOpts": {
+    "time": "golden",
+    "theme": "festival",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      0,
+      0,
+      8
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 25,
+    "area": [
+     -14,
+     14,
+     -2.8,
+     2.6
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "happy",
+     "love",
+     "star",
+     "joy"
+    ],
+    "lookAt": [
+     0,
+     6
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     14,
+     24
+    ],
+    "look": [
+     0,
+     2,
+     2
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     10,
+     19
+    ]
+   },
+   "hud": [
+    {
+     "text": "OLD PASSENGERS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 2900,
+     "to": 4811,
+     "count": 3,
+     "delay": 0.2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.927,
+   "dur": 5.25
+  },
+  {
+   "set": "street",
+   "text": "But at the very last stop, there was only one person. Holding one sign. Nineteen ninety-six. Your *first* passenger.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "lines": [
+      "1996",
+      "YOUR FIRST PASSENGER"
+     ],
+     "w": 2.6,
+     "h": 1.6,
+     "lift": 3.6,
+     "bg": "#ffffff",
+     "ink": "#d9364a",
+     "border": "#d9364a",
+     "frame": "#8a5a36"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.7,
+     "dur": 2,
+     "on": "mom",
+     "dy": 4
+    }
+   ],
+   "hud": [
+    {
+     "text": "OLD PASSENGERS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4812",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.646,
+   "dur": 6.97
+  },
+  {
+   "set": "street",
+   "text": "It was Milo's *mom.* And she was wearing a driver's uniform.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      3,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "star"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "cards": [
+    {
+     "text": "THE NEW DRIVER",
+     "at": 0.3,
+     "dur": 2,
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "OLD PASSENGERS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4812",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.472,
+   "dur": 3.79
+  },
+  {
+   "set": "street",
+   "text": "You drove me every day when Dad was gone, she said. You're the reason I *drive.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      1.4,
+      0,
+      0.8
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "cry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "bo",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "pants": "#2a2a3a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a",
+      "skin": "#c98e62"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.3,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 220
+    }
+   ],
+   "hud": [
+    {
+     "text": "OLD PASSENGERS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4812",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.3,
+   "dur": 4.62
+  },
+  {
+   "set": "room",
+   "text": "Monday morning, seven fifteen. Bus Nine was right on time. Mom drove.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      -4.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3ecf6e",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "hairType": "buns",
+      "hair": "#8a4a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.7,
+      0.15,
+      3.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3aa7c9",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.7,
+      0.15,
+      0.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#c9a6ff",
+      "hairType": "long",
+      "hair": "#3a2a20"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "cards": [
+    {
+     "text": "MONDAY",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     0,
+     3.4,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     8
+    ]
+   },
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 1.2,
+     "slot": 0
+    }
+   ],
+   "vo": 4.505,
+   "dur": 4.83
+  },
+  {
+   "set": "room",
+   "text": "And in seat number one, for the first time in thirty years... Mr. Bo just got to *ride.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "bo",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "pants": "#2a2a3a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "cap": "#2b3a7a",
+      "capLogo": "#ffc21a",
+      "skin": "#c98e62"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.7,
+      0.15,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "love"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "busseats"
+    ],
+    "bare": true,
+    "wall": "#ffe9a8",
+    "floor": "#5a5a6e",
+    "bg": "#ffe9a8"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      -2,
+      3.4,
+      -0.9
+     ],
+     "r": 0.14,
+     "color": "#ff4f6d",
+     "i": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.3
+    },
+    {
+     "type": "burst",
+     "at": 0.5,
+     "on": "bo",
+     "dy": 3.8
+    }
+   ],
+   "cards": [
+    {
+     "text": "SEAT 1",
+     "at": 0.7,
+     "dur": 1.8,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.2,
+     7
+    ],
+    "look": [
+     0,
+     3.6,
+     -1.6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5,
+     5.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAYS ON TIME:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "1",
+     "delay": 1.2,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.052,
+   "dur": 5.37
+  }
+ ]
+}

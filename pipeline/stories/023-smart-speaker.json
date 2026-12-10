@@ -1,0 +1,2230 @@
+{
+ "title": "Dad vs. the Smart Speaker",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "room",
+   "text": "Dad bought a smart speaker. HOMEY. The box said: smartest speaker in the *world.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -1,
+      2.6,
+      2.4
+     ],
+     "w": 2,
+     "h": 1.4,
+     "d": 1.2,
+     "color": "#5ff3ff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.5,
+     "pos": [
+      2.2,
+      1.6,
+      -1.6
+     ],
+     "r": 120
+    }
+   ],
+   "cards": [
+    {
+     "text": "DAY 1",
+     "at": 0,
+     "dur": 1.3
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "{n}",
+     "from": 0,
+     "to": 9000,
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0
+    }
+   ],
+   "vo": 4.56,
+   "dur": 4.88
+  },
+  {
+   "set": "room",
+   "text": "Milo rolled his eyes so hard, he almost saw his own *brain.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      3,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -2,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.634,
+   "dur": 3.95
+  },
+  {
+   "set": "room",
+   "text": "Homey, make me a sandwich. The ring glowed. *Okay.* *Ordering.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.55,
+     "pos": [
+      2.4,
+      4.2,
+      -1.2
+     ],
+     "text": "OKAY. ORDERING.",
+     "color": "#1d7a8a"
+    },
+    {
+     "type": "ring",
+     "at": 0.5,
+     "dur": 1.4,
+     "pos": [
+      2.4,
+      3.2,
+      -1.2
+     ],
+     "color": "#5ff3ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.244,
+   "dur": 3.56
+  },
+  {
+   "set": "street",
+   "text": "Ten minutes later, a delivery truck backed up the driveway. Four hundred *sandwiches.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "dad"
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3.2,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#e0483c",
+      "hairType": "short"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "truck",
+     "pos": [
+      -9,
+      0,
+      4.4
+     ],
+     "text": "SAM'S SUBS"
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -4.0,
+      0.0,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -2.8,
+      0.0,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -1.6,
+      0.0,
+      1.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -0.40000000000000036,
+      0.0,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.7999999999999998,
+      0.0,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      2.0,
+      0.0,
+      1.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      3.1999999999999993,
+      0.0,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -4.0,
+      0.5,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -2.8,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -1.6,
+      0.5,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -0.40000000000000036,
+      0.5,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.7999999999999998,
+      0.5,
+      1.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      2.0,
+      0.5,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      3.1999999999999993,
+      0.5,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -4.0,
+      1.0,
+      1.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -2.8,
+      1.0,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -1.6,
+      1.0,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -0.40000000000000036,
+      1.0,
+      1.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.7999999999999998,
+      1.0,
+      2.4
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      2.0,
+      1.0,
+      1.9
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      3.1999999999999993,
+      1.0,
+      1.4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SANDWICHES:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "{n}",
+     "from": 0,
+     "to": 400,
+     "count": 2.4,
+     "delay": 1.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.85,
+   "dur": 5.17
+  },
+  {
+   "set": "street",
+   "text": "The whole street ate sandwiches for a *week.* Dad paid for every single one.",
+   "actors": [],
+   "setOpts": {
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "sandwich",
+     "pos": [
+      -9.0,
+      2.4,
+      1
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -7.4,
+      3.4,
+      2
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -5.8,
+      2.4,
+      3
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -4.199999999999999,
+      3.4,
+      1
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -2.5999999999999996,
+      2.4,
+      2
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -1.0,
+      3.4,
+      3
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.6000000000000014,
+      2.4,
+      1
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      2.200000000000001,
+      3.4,
+      2
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      3.8000000000000007,
+      2.4,
+      3
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      5.4,
+      3.4,
+      1
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      7.0,
+      2.4,
+      2
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      8.600000000000001,
+      3.4,
+      3
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     4
+    ],
+    "anim": "laugh",
+    "exprs": [
+     "laughcry",
+     "happy",
+     "star"
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     18
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.4,
+     14
+    ]
+   },
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SANDWICHES:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "400",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.269,
+   "dur": 4.59
+  },
+  {
+   "set": "room",
+   "text": "Day two. Homey, turn up the heat. *Okay.* The thermostat went to ninety-nine.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.38,
+     "dur": 1.4,
+     "pos": [
+      2.4,
+      4.2,
+      -1.2
+     ],
+     "text": "OKAY.",
+     "color": "#1d7a8a"
+    },
+    {
+     "type": "tint",
+     "at": 0.55,
+     "color": "#ff6a1a",
+     "s": 0.22
+    }
+   ],
+   "cards": [
+    {
+     "text": "DAY 2",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TEMPERATURE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "{n}\u00b0",
+     "from": 70,
+     "to": 99,
+     "count": 2.6,
+     "delay": 2.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.188,
+   "dur": 4.51
+  },
+  {
+   "set": "room",
+   "text": "Dad sweated through three shirts. The houseplant *fainted.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "dizzy"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      1,
+      6.4,
+      1
+     ],
+     "at": 0.1
+    },
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      -1,
+      6,
+      1
+     ],
+     "at": 0.3
+    },
+    {
+     "type": "plant",
+     "pos": [
+      -2.6,
+      0,
+      1.6
+     ],
+     "rot": [
+      0,
+      0,
+      1.3
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "#ff6a1a",
+     "s": 0.25
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TEMPERATURE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "99\u00b0",
+     "count": 2.6,
+     "delay": 2.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.878,
+   "dur": 3.2
+  },
+  {
+   "set": "room",
+   "text": "Homey, play something relaxing. Homey played whale songs. At *full* *volume.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "scared",
+     "ry": 0.4,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.4,
+     "pos": [
+      2.4,
+      3.2,
+      -1.2
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "bubble",
+     "at": 0.45,
+     "pos": [
+      2.4,
+      4.2,
+      -1.2
+     ],
+     "text": "WOOOOOOOOO",
+     "color": "#1d7a8a"
+    }
+   ],
+   "shake": 99,
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "VOLUME:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}%",
+     "from": 10,
+     "to": 100,
+     "count": 1.4,
+     "delay": 2.2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.319,
+   "dur": 4.64
+  },
+  {
+   "set": "street",
+   "text": "Every window on the street rattled. Grandpa Gus's dog started *singing* *along.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "angry"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": false
+   },
+   "crowd": {
+    "n": 12,
+    "area": [
+     -12,
+     12,
+     -2,
+     4
+    ],
+    "anim": "scared",
+    "exprs": [
+     "angry",
+     "dizzy",
+     "shock"
+    ],
+    "lookAt": [
+     0,
+     -9
+    ]
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0,
+     "x": 0.5,
+     "y": 0.35,
+     "color": "#7fd4ff"
+    }
+   ],
+   "shake": 99,
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "VOLUME:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "100%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.554,
+   "dur": 4.87
+  },
+  {
+   "set": "room",
+   "text": "Day three. Homey, call me a taxi. Homey said: *Okay,* *Taxi.* And changed Dad's name. Everywhere.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "tv",
+     "pos": [
+      -5.5,
+      4.4,
+      -5.75
+     ],
+     "lines": [
+      "WELCOME HOME",
+      "TAXI"
+     ],
+     "bg": "#1d7a8a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.55,
+     "pos": [
+      2.4,
+      4.2,
+      -1.2
+     ],
+     "text": "OKAY, TAXI.",
+     "color": "#1d7a8a"
+    }
+   ],
+   "cards": [
+    {
+     "text": "DAY 3",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.625,
+   "dur": 5.95
+  },
+  {
+   "set": "room",
+   "text": "Even Mom started calling him Taxi. Taxi, take out the trash. Taxi, the *dishes.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      2,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": -0.6,
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "ry": 0.6,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.3,
+     "dur": 2.6,
+     "on": "mom",
+     "text": "TAXI! THE DISHES!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.96,
+   "dur": 5.28
+  },
+  {
+   "set": "room",
+   "text": "That was it. Homey, Dad shouted, you are the *dumbest* speaker in the world!",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": 0.5,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "dur": 1.2
+    },
+    {
+     "type": "tint",
+     "at": 0.5,
+     "color": "#ff0030",
+     "s": 0.15
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAD'S PATIENCE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}%",
+     "from": 12,
+     "to": 0,
+     "count": 1.2,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.937,
+   "dur": 4.26
+  },
+  {
+   "set": "room",
+   "text": "The ring turned red. Homey said one word. *Rude.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ],
+     "color": "#ff2d2d",
+     "i": 8
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.5,
+     "pos": [
+      2.4,
+      4.2,
+      -1.2
+     ],
+     "text": "RUDE.",
+     "color": "#d9364a",
+     "size": 48
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8
+    ],
+    "look": [
+     1.8,
+     3,
+     -1.2
+    ],
+    "fov": 40,
+    "to": [
+     1.2,
+     3.8,
+     4.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOMEY IQ:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "9000",
+     "count": 1.8,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAD'S PATIENCE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0%",
+     "count": 1.2,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.79,
+   "dur": 3.11
+  },
+  {
+   "set": "street",
+   "text": "Every door locked. And Dad... was outside. In his pajamas. In the *rain.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#9fd4ff",
+      "pants": "#9fd4ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": false
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "1",
+     "slot": 0
+    },
+    {
+     "text": "DAD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.881,
+   "dur": 4.2
+  },
+  {
+   "set": "street",
+   "text": "Grandpa Gus walked by with an umbrella. Nice pajamas, Taxi.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      1.5,
+      0,
+      0.8
+     ],
+     "anim": "sad",
+     "ry": -0.5,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#9fd4ff",
+      "pants": "#9fd4ff"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -2,
+      0,
+      1.2
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      -1,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "umbrella",
+     "pos": [
+      -1.5,
+      1.4,
+      1.2
+     ],
+     "color": "#3a8bff",
+     "scale": 0.7,
+     "to": [
+      -0.5,
+      1.4,
+      1.2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.864,
+   "dur": 4.18
+  },
+  {
+   "set": "street",
+   "text": "Then Dad noticed something. Milo's window was glowing. And someone in there was *laughing.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -3,
+      0,
+      1.5
+     ],
+     "anim": "idle",
+     "ry": 2.8,
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#9fd4ff",
+      "pants": "#9fd4ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": false
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "bubble",
+     "at": 0.6,
+     "pos": [
+      0,
+      5.5,
+      -6
+     ],
+     "text": "HAHAHAHA",
+     "size": 34
+    }
+   ],
+   "cam": {
+    "from": [
+     1,
+     3.4,
+     9
+    ],
+    "look": [
+     -1,
+     4.6,
+     -9
+    ],
+    "fov": 44,
+    "to": [
+     0.6,
+     3.6,
+     7.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOMEY:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.059,
+   "dur": 5.38
+  },
+  {
+   "set": "room",
+   "text": "Inside sat Milo. A microphone. A laptop. And a list labeled: *Homey* *voice* *lines.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0.4,
+      0,
+      1.2
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "talk": [
+      0,
+      9
+     ]
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "desk",
+     "bed",
+     "poster",
+     "lamp"
+    ],
+    "deskX": 0.4,
+    "blanket": "#7a4cff"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -0.4,
+      2.9,
+      -3.6
+     ],
+     "w": 0.3,
+     "h": 0.9,
+     "d": 0.3,
+     "color": "#22222a"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.6,
+     "dur": 1.6,
+     "on": "milo",
+     "dy": 4
+    }
+   ],
+   "cards": [
+    {
+     "text": "HOMEY WAS MILO",
+     "at": 0.6,
+     "dur": 2.2,
+     "color": "#e9ff4f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     5,
+     7.5
+    ],
+    "look": [
+     0.4,
+     3.8,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0.4,
+     4.8,
+     6
+    ]
+   },
+   "hud": [
+    {
+     "text": "HOMEY:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.386,
+   "dur": 5.71
+  },
+  {
+   "set": "room",
+   "text": "The speaker was never smart. It was just a speaker. And Milo had been *Homey* the whole time.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0.4,
+      0,
+      1.2
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "evil"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "desk",
+     "bed",
+     "poster",
+     "lamp"
+    ],
+    "deskX": 0.4,
+    "blanket": "#7a4cff"
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOMEY:",
+     "at": 0,
+     "bg": "#1d7a8a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.246,
+   "dur": 5.57
+  },
+  {
+   "set": "room",
+   "text": "Dad didn't yell. He just smiled. And the next morning, at five A.M...",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames",
+     "rug"
+    ],
+    "tvX": -5,
+    "tvLines": [
+     "HOMEY",
+     "IQ 9000"
+    ],
+    "sofaZ": -3.6,
+    "wall": "#ffe2b8",
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.4,
+      1.05,
+      -1.2
+     ],
+     "w": 1.6,
+     "h": 2.1,
+     "d": 1.6,
+     "color": "#a0663a"
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      2.4,
+      2.1,
+      -1.2
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "5:00 AM",
+     "at": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "vo": 4.009,
+   "dur": 4.33
+  },
+  {
+   "set": "room",
+   "text": "Milo's alarm clock started talking. Good morning, Milo. This is Homey. You have *four* *hundred* *sandwiches* to deliver.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -4.5,
+      1.55,
+      0
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "poster",
+     "lamp",
+     "clock",
+     "plant"
+    ],
+    "blanket": "#7a4cff"
+   },
+   "props": [
+    {
+     "type": "speaker",
+     "pos": [
+      -2.2,
+      0,
+      -4.4
+     ],
+     "color": "#3ecf6e"
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.25,
+     "pos": [
+      -2.2,
+      1.8,
+      -4.4
+     ],
+     "text": "GOOD MORNING.\nTHIS IS HOMEY.",
+     "color": "#2a8a4a"
+    },
+    {
+     "type": "flash",
+     "at": 0.85,
+     "dur": 0.2
+    }
+   ],
+   "cam": {
+    "from": [
+     -4.5,
+     8.2,
+     -1.6
+    ],
+    "look": [
+     -4.5,
+     2,
+     -4.4
+    ],
+    "fov": 42,
+    "to": [
+     -4.5,
+     7.2,
+     -2.4
+    ]
+   },
+   "autoShots": false,
+   "vo": 7.219,
+   "dur": 7.54
+  },
+  {
+   "set": "street",
+   "text": "Milo delivered sandwiches for six hours. Dad drove the car. Final score? Dad one. Milo *one.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "dizzy"
+     },
+     "to": [
+      1,
+      0,
+      0.8
+     ]
+    },
+    {
+     "char": "dad",
+     "pos": [
+      3,
+      0,
+      1.2
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "dad"
+    }
+   ],
+   "setOpts": {
+    "shops": false,
+    "theme": "festival"
+   },
+   "props": [
+    {
+     "type": "sandwich",
+     "pos": [
+      -1.0,
+      4.0,
+      1.6
+     ],
+     "to": [
+      1.6,
+      4.0,
+      1.6
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -0.5,
+      4.0,
+      1.6
+     ],
+     "to": [
+      2.1,
+      4.0,
+      1.6
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.0,
+      4.0,
+      1.6
+     ],
+     "to": [
+      2.6,
+      4.0,
+      1.6
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -1.0,
+      4.5,
+      1.6
+     ],
+     "to": [
+      1.6,
+      4.5,
+      1.6
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      -0.5,
+      4.5,
+      1.6
+     ],
+     "to": [
+      2.1,
+      4.5,
+      1.6
+     ]
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.0,
+      4.5,
+      1.6
+     ],
+     "to": [
+      2.6,
+      4.5,
+      1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.7
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAD:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 3,
+     "slot": 0
+    },
+    {
+     "text": "MILO:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.449,
+   "dur": 6.77
+  }
+ ]
+}

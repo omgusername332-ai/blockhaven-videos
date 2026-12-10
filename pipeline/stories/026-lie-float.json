@@ -1,0 +1,2016 @@
+{
+ "title": "The Boy Who Floated When He Lied",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Leo had a secret. Every time he told a lie... he floated one inch off the *ground.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      0,
+      0.25,
+      0.8
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 8,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     2
+    ],
+    "anim": "walk",
+    "ry": 1.57,
+    "to": [
+     4,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.5,
+     "y": 0.82,
+     "r": 120
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0,
+       4.6,
+       11
+      ],
+      "look": [
+       0,
+       3.6,
+       0.8
+      ],
+      "fov": 42,
+      "to": [
+       0,
+       4.2,
+       9
+      ]
+     }
+    },
+    {
+     "at": 0.55,
+     "cam": {
+      "from": [
+       0,
+       1.6,
+       7
+      ],
+      "look": [
+       0,
+       1,
+       0.8
+      ],
+      "fov": 42,
+      "to": [
+       0,
+       1.4,
+       6
+      ]
+     }
+    }
+   ],
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} IN",
+     "from": 0,
+     "to": 1,
+     "delay": 2.6,
+     "slot": 0
+    }
+   ],
+   "vo": 4.989,
+   "dur": 5.31
+  },
+  {
+   "set": "room",
+   "text": "I did my homework, he told his teacher. *Bloop.* Two inches.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.5,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      3,
+      0,
+      -0.5
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "neutral"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant",
+     "frames"
+    ],
+    "boardText": "TALENT SHOW FRIDAY!",
+    "wall": "#fff1c9"
+   },
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} IN",
+     "from": 1,
+     "to": 2,
+     "delay": 2,
+     "slot": 0
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "pos": "top2",
+     "delay": 1,
+     "slot": 1
+    }
+   ],
+   "vo": 3.54,
+   "dur": 3.86
+  },
+  {
+   "set": "room",
+   "text": "I love your tuna casserole, Mrs. Rosa. *Bloop.* Three inches.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0.75,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      2,
+      0,
+      0.5
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "love"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "hairType": "bun",
+      "hair": "#5a3a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "plant",
+     "frames"
+    ],
+    "counterZ": -3.6,
+    "wall": "#d8f0ff"
+   },
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} IN",
+     "from": 2,
+     "to": 3,
+     "delay": 2.4,
+     "slot": 0
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 1,
+     "to": 2,
+     "pos": "top2",
+     "delay": 1.4,
+     "slot": 1
+    }
+   ],
+   "vo": 3.881,
+   "dur": 4.2
+  },
+  {
+   "set": "street",
+   "text": "Nobody ever noticed. He just wore really, really thick *shoes.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.75,
+      0.8
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      3,
+      0.75,
+      0.8
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8",
+      "shoes": "#ff3b3b"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "PIZZA",
+     "TOY SHOP",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       1.5,
+       4.6,
+       11
+      ],
+      "look": [
+       1.5,
+       3.4,
+       0.8
+      ],
+      "fov": 42,
+      "to": [
+       1.5,
+       4.2,
+       9.5
+      ]
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       1.4,
+       1.6,
+       7
+      ],
+      "look": [
+       2,
+       1.2,
+       0.8
+      ],
+      "fov": 42,
+      "to": [
+       1.8,
+       1.4,
+       6
+      ]
+     }
+    }
+   ],
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3 IN",
+     "slot": 0
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 2,
+     "to": 2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.622,
+   "dur": 3.94
+  },
+  {
+   "set": "room",
+   "text": "Then came the talent show. Rex bragged that his dad was coming. In a *limo.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.6,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "ry": 0.5,
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.8,
+      0.25,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant",
+     "frames"
+    ],
+    "boardText": "TALENT SHOW FRIDAY!",
+    "wall": "#fff1c9"
+   },
+   "crowd": {
+    "n": 6,
+    "area": [
+     -6,
+     6,
+     3.4,
+     5.4
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "exprs": [
+     "star"
+    ]
+   },
+   "cards": [
+    {
+     "text": "TALENT SHOW: FRIDAY",
+     "at": 0,
+     "dur": 1.6,
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3 IN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.314,
+   "dur": 4.63
+  },
+  {
+   "set": "room",
+   "text": "Leo's dad never came to anything. So Leo heard himself say: My dad's coming too. He's an *astronaut.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.25,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      0,
+      3,
+      1
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -3,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant",
+     "frames"
+    ],
+    "boardText": "TALENT SHOW FRIDAY!",
+    "wall": "#fff1c9"
+   },
+   "crowd": {
+    "n": 6,
+    "area": [
+     -6,
+     6,
+     3.4,
+     5.4
+    ],
+    "anim": "shock",
+    "ry": 3.14,
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} FT",
+     "from": 0,
+     "to": 3,
+     "delay": 3.4,
+     "count": 1.4,
+     "slot": 0
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 2,
+     "to": 3,
+     "pos": "top2",
+     "delay": 3.2,
+     "slot": 1
+    }
+   ],
+   "vo": 6.111,
+   "dur": 6.43
+  },
+  {
+   "set": "room",
+   "text": "The whole class gasped. Leo was floating three feet in the air. He grabbed the desk and laughed. *Magic* *trick!*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      3,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant",
+     "frames"
+    ],
+    "boardText": "TALENT SHOW FRIDAY!",
+    "wall": "#fff1c9"
+   },
+   "crowd": {
+    "n": 8,
+    "area": [
+     -6,
+     6,
+     2.6,
+     5.4
+    ],
+    "anim": "shock",
+    "lookAt": [
+     0,
+     1
+    ],
+    "exprs": [
+     "shock",
+     "star"
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     5,
+     12
+    ],
+    "look": [
+     0,
+     5,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.2,
+     9.6
+    ]
+   },
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} FT",
+     "from": 3,
+     "to": 4,
+     "delay": 3.6,
+     "slot": 0
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 3,
+     "to": 4,
+     "pos": "top2",
+     "delay": 3.4,
+     "slot": 1
+    }
+   ],
+   "vo": 6.008,
+   "dur": 6.33
+  },
+  {
+   "set": "street",
+   "text": "But lies need more lies. He's bringing a moon rock. He's landing in the park. Leo shot up past the *rooftops.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      4,
+      0.8
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      0,
+      14,
+      0.8
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 18,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     4
+    ],
+    "anim": "point",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "shock",
+     "scared"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "v",
+     "rev": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3,
+     18
+    ],
+    "look": [
+     0,
+     8,
+     0.8
+    ],
+    "fov": 50,
+    "to": [
+     0,
+     6,
+     15
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} FT",
+     "from": 4,
+     "to": 40,
+     "count": 3,
+     "delay": 0.6,
+     "slot": 0
+    },
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 4,
+     "to": 9,
+     "pos": "top2",
+     "count": 3,
+     "delay": 0.6,
+     "slot": 1
+    }
+   ],
+   "vo": 6.805,
+   "dur": 7.12
+  },
+  {
+   "set": "street",
+   "text": "Higher. And higher. Until Blockhaven looked like a toy town. And the sun began to *set.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      40,
+      0.8
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      0,
+      52,
+      0.8
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden",
+    "toTime": "sunset",
+    "fog": [
+     80,
+     400
+    ]
+   },
+   "props": [
+    {
+     "type": "cloudp",
+     "pos": [
+      -8,
+      43,
+      -4
+     ],
+     "s": 1.6
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      7,
+      42,
+      -6
+     ],
+     "s": 2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -3,
+      40,
+      3
+     ],
+     "s": 1.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      10,
+      44,
+      2
+     ],
+     "s": 1.2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -12,
+      41,
+      1
+     ],
+     "s": 1.8
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      2,
+      38,
+      -10
+     ],
+     "s": 2.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      14,
+      39,
+      -12
+     ],
+     "s": 2.2
+    }
+   ],
+   "cam": {
+    "from": [
+     6,
+     50,
+     14
+    ],
+    "look": [
+     0,
+     46,
+     0.8
+    ],
+    "fov": 46,
+    "to": [
+     5,
+     52,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "9",
+     "pos": "top2",
+     "count": 3,
+     "delay": 0.6,
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} FT",
+     "from": 40,
+     "to": 900,
+     "count": 3.5,
+     "delay": 0.2,
+     "slot": 0
+    }
+   ],
+   "vo": 5.003,
+   "dur": 5.32
+  },
+  {
+   "set": "street",
+   "text": "Above the clouds, it was cold. And quiet. Leo was two miles up. And completely *alone.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      120,
+      0.8
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "fog": [
+     100,
+     420
+    ]
+   },
+   "props": [
+    {
+     "type": "cloudp",
+     "pos": [
+      -8,
+      115,
+      -4
+     ],
+     "s": 1.6
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      7,
+      114,
+      -6
+     ],
+     "s": 2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -3,
+      112,
+      3
+     ],
+     "s": 1.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      10,
+      116,
+      2
+     ],
+     "s": 1.2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -12,
+      113,
+      1
+     ],
+     "s": 1.8
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      2,
+      110,
+      -10
+     ],
+     "s": 2.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      14,
+      111,
+      -12
+     ],
+     "s": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 40
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     125.4,
+     10
+    ],
+    "look": [
+     0,
+     124.4,
+     0.8
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     125,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "2 MILES",
+     "slot": 0
+    }
+   ],
+   "vo": 5.257,
+   "dur": 5.58
+  },
+  {
+   "set": "street",
+   "text": "Far below, he could see his house. Dad's car wasn't there. It never was. Dad worked *nights.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      120,
+      0.8
+     ],
+     "anim": "sad",
+     "ry": 3.14,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "fog": [
+     100,
+     420
+    ]
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.55,
+     "dur": 1.6,
+     "x": 0.5,
+     "y": 0.78,
+     "color": "#ffcd1f"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     124,
+     6
+    ],
+    "look": [
+     0,
+     0,
+     -12
+    ],
+    "fov": 50,
+    "to": [
+     0,
+     123,
+     5
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "2 MILES",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.477,
+   "dur": 5.8
+  },
+  {
+   "set": "street",
+   "text": "He had told so many lies. There was only *one* way down.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      120,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "fog": [
+     100,
+     420
+    ]
+   },
+   "props": [
+    {
+     "type": "cloudp",
+     "pos": [
+      -8,
+      115,
+      -4
+     ],
+     "s": 1.6
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      7,
+      114,
+      -6
+     ],
+     "s": 2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -3,
+      112,
+      3
+     ],
+     "s": 1.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      10,
+      116,
+      2
+     ],
+     "s": 1.2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -12,
+      113,
+      1
+     ],
+     "s": 1.8
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      2,
+      110,
+      -10
+     ],
+     "s": 2.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      14,
+      111,
+      -12
+     ],
+     "s": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     125.4,
+     7.6
+    ],
+    "look": [
+     0,
+     124.6,
+     0.8
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     125,
+     6.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "2 MILES",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.949,
+   "dur": 3.27
+  },
+  {
+   "set": "street",
+   "text": "My dad isn't an astronaut, he whispered. He works at the factory. *Bloop.* Leo dropped. A little.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      120,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     },
+     "to": [
+      0,
+      100,
+      0.8
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "toTime": "night",
+    "fog": [
+     100,
+     420
+    ]
+   },
+   "props": [
+    {
+     "type": "cloudp",
+     "pos": [
+      -8,
+      107,
+      -4
+     ],
+     "s": 1.6
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      7,
+      106,
+      -6
+     ],
+     "s": 2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -3,
+      104,
+      3
+     ],
+     "s": 1.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      10,
+      108,
+      2
+     ],
+     "s": 1.2
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      -12,
+      105,
+      1
+     ],
+     "s": 1.8
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      2,
+      102,
+      -10
+     ],
+     "s": 2.4
+    },
+    {
+     "type": "cloudp",
+     "pos": [
+      14,
+      103,
+      -12
+     ],
+     "s": 2.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     125.4,
+     12
+    ],
+    "look": [
+     0,
+     124.6,
+     0.8
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     105.4,
+     12
+    ],
+    "lookTo": [
+     0,
+     104.6,
+     0.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} FT",
+     "from": 10560,
+     "to": 8000,
+     "count": 2,
+     "delay": 2.8,
+     "slot": 0
+    }
+   ],
+   "vo": 5.41,
+   "dur": 5.73
+  },
+  {
+   "set": "street",
+   "text": "He's never been to one of my shows. And I'm scared he won't come this time either.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      80,
+      0.8
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "to": [
+      0,
+      10,
+      0.8
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "v"
+    },
+    {
+     "type": "hearts",
+     "at": 0.5,
+     "on": "leo"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     8,
+     18
+    ],
+    "look": [
+     0,
+     30,
+     0.8
+    ],
+    "fov": 56,
+    "to": [
+     0,
+     6,
+     16
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} FT",
+     "from": 8000,
+     "to": 0,
+     "count": 3.6,
+     "delay": 0.2,
+     "slot": 0
+    }
+   ],
+   "vo": 4.121,
+   "dur": 4.44
+  },
+  {
+   "set": "stage",
+   "text": "Leo floated down... down... and landed softly on the stage. Just as the curtain *opened.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      10,
+      -5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      0,
+      1.2,
+      -5
+     ],
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "on": "leo"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     16
+    ],
+    "look": [
+     0,
+     4,
+     -5
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ALTITUDE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0 FT",
+     "slot": 0
+    }
+   ],
+   "vo": 5.511,
+   "dur": 5.83
+  },
+  {
+   "set": "stage",
+   "text": "He looked out at the crowd. Rex's dad wasn't there. No limo. But in the very back row...",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     -3.6
+    ],
+    "look": [
+     0,
+     3,
+     10
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     5.8,
+     -2.6
+    ]
+   },
+   "autoShots": false,
+   "vo": 5.028,
+   "dur": 5.35
+  },
+  {
+   "set": "stage",
+   "text": "A man in a dusty factory uniform. Still wearing his hard hat. *Dad.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      3,
+      0,
+      11.6
+     ],
+     "anim": "wave",
+     "ry": 3.3400000000000003,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#7a6a58",
+      "sleeve": "#7a6a58",
+      "pants": "#4a4a5a",
+      "hair": "#1f1a1a",
+      "skin": "#ffd2a1",
+      "cap": "#ffcd1f",
+      "capLogo": "#ff8a1a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.6,
+     "dur": 2,
+     "on": "dad",
+     "dy": 4.6
+    }
+   ],
+   "cam": {
+    "from": [
+     3.4,
+     5.2,
+     6
+    ],
+    "look": [
+     3,
+     4.6,
+     11.6
+    ],
+    "fov": 40,
+    "to": [
+     3.2,
+     5,
+     7.4
+    ]
+   },
+   "autoShots": false,
+   "vo": 4.344,
+   "dur": 4.66
+  },
+  {
+   "set": "stage",
+   "text": "I swapped my shift, Dad called out. I wasn't going to miss *this* one.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      3,
+      0,
+      11.6
+     ],
+     "anim": "talk",
+     "ry": 3.3400000000000003,
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#7a6a58",
+      "sleeve": "#7a6a58",
+      "pants": "#4a4a5a",
+      "hair": "#1f1a1a",
+      "skin": "#ffd2a1",
+      "cap": "#ffcd1f",
+      "capLogo": "#ff8a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.55,
+     "on": "leo"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       3.4,
+       5.2,
+       6
+      ],
+      "look": [
+       3,
+       4.6,
+       11.6
+      ],
+      "fov": 40,
+      "to": [
+       3.2,
+       5,
+       7.4
+      ]
+     }
+    },
+    {
+     "at": 0.55,
+     "cam": {
+      "from": [
+       0,
+       6,
+       1
+      ],
+      "look": [
+       0,
+       5.8,
+       -5
+      ],
+      "fov": 40,
+      "to": [
+       0,
+       6,
+       -0.4
+      ]
+     }
+    }
+   ],
+   "vo": 3.763,
+   "dur": 4.08
+  },
+  {
+   "set": "stage",
+   "text": "That night, Leo did his act with both feet on the ground. And the loudest cheer came from the *back* *row.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -5
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "burst",
+     "at": 0.3,
+     "on": "leo",
+     "dy": 4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     16
+    ],
+    "look": [
+     0,
+     4,
+     -5
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     12.5
+    ]
+   },
+   "hud": [
+    {
+     "text": "LIES TOLD:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 9,
+     "to": 0,
+     "count": 1.8,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.552,
+   "dur": 5.87
+  },
+  {
+   "set": "stage",
+   "text": "Turns out, the truth didn't just bring Leo back down. It brought his dad *in.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      9
+     ],
+     "anim": "idle",
+     "ry": 2.8400000000000003,
+     "face": {
+      "expr": "love"
+     },
+     "id": "leo",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky",
+      "skin": "#ffd9b8"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.2,
+      0,
+      9.4
+     ],
+     "anim": "idle",
+     "ry": 3.44,
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#7a6a58",
+      "sleeve": "#7a6a58",
+      "pants": "#4a4a5a",
+      "hair": "#1f1a1a",
+      "skin": "#ffd2a1",
+      "cap": "#ffcd1f",
+      "capLogo": "#ff8a1a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true,
+    "lightsN": 0.4
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.3,
+     "x": 0.5,
+     "y": 0.4,
+     "r": 220
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     3
+    ],
+    "look": [
+     0,
+     4.4,
+     9.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     4.4
+    ]
+   },
+   "autoShots": false,
+   "vo": 4.105,
+   "dur": 4.43
+  }
+ ]
+}

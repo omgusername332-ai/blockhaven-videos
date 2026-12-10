@@ -1,0 +1,1812 @@
+{
+ "title": "The Sandcastle Cup",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "beach",
+   "text": "Every summer, Blockhaven holds the Sandcastle Cup. One hour. One rule. When the tide comes in, whatever's still *standing,* wins.",
+   "actors": [],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "lines": [
+      "SANDCASTLE",
+      "CUP"
+     ],
+     "w": 4,
+     "h": 2,
+     "lift": 1.6,
+     "bg": "#ffcd1f",
+     "ink": "#1d1630",
+     "border": "#ff4f6d",
+     "frame": "#8a5a36"
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -14,
+     14,
+     -8,
+     2
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "happy",
+     "star",
+     "joy"
+    ]
+   },
+   "cards": [
+    {
+     "text": "BEACH DAY",
+     "at": 0.1,
+     "dur": 1.6,
+     "color": "#7fd4ff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9,
+     22
+    ],
+    "look": [
+     0,
+     2,
+     -6
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     7,
+     17
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} MIN",
+     "from": 60,
+     "to": 60,
+     "slot": 0
+    }
+   ],
+   "vo": 7.763,
+   "dur": 8.08
+  },
+  {
+   "set": "beach",
+   "text": "Rex showed up with three helpers. Two power shovels. And five hundred dollars of castle *molds.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "rex"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      -5
+     ],
+     "anim": "cheer",
+     "ry": -0.6000000000000001,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#ff3b3b",
+      "pants": "#2a2a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      -5
+     ],
+     "anim": "cheer",
+     "ry": 0.6000000000000001,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#ff3b3b",
+      "pants": "#2a2a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      0,
+      -5
+     ],
+     "anim": "cheer",
+     "ry": 1.0,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#ff3b3b",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2,
+      0.7,
+      -2.6
+     ],
+     "color": "#ff3b3b"
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2,
+      0.7,
+      -2.6
+     ],
+     "color": "#ff3b3b"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} MIN",
+     "from": 60,
+     "to": 59,
+     "slot": 0
+    },
+    {
+     "text": "REX'S BUDGET:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "${n}",
+     "from": 0,
+     "to": 500,
+     "count": 1.6,
+     "delay": 2.4,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.607,
+   "dur": 5.93
+  },
+  {
+   "set": "beach",
+   "text": "Theo showed up with a cracked plastic cup... and a spoon from his kitchen.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0.8,
+      2.8,
+      -2.3
+     ],
+     "r": 0.25,
+     "color": "#ffffff",
+     "i": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "59 MIN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "THEO'S BUDGET:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "$0",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.992,
+   "dur": 4.31
+  },
+  {
+   "set": "beach",
+   "text": "The whole beach laughed. Even the seagulls sounded like they were *laughing.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "rex"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "bird",
+     "pos": [
+      -4,
+      7,
+      -6
+     ],
+     "to": [
+      6,
+      8,
+      -8
+     ],
+     "color": "#ffffff",
+     "scale": 1.4
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2,
+      8,
+      -9
+     ],
+     "to": [
+      12,
+      9,
+      -10
+     ],
+     "color": "#ffffff",
+     "scale": 1.2
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -12,
+     12,
+     -8,
+     2
+    ],
+    "anim": "laugh",
+    "lookAt": [
+     0,
+     -4
+    ],
+    "exprs": [
+     "laughcry",
+     "joy"
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "59 MIN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "THEO'S BUDGET:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "$0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.554,
+   "dur": 3.87
+  },
+  {
+   "set": "beach",
+   "text": "Theo built his first tower right next to Rex. Ten minutes of careful work. Then Rex *kicked* it. Oops.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      -5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "animAt": [
+      [
+       3.2,
+       "sad",
+       {
+        "expr": "cry"
+       }
+      ]
+     ]
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -1.6,
+      0,
+      -5
+     ],
+     "anim": "run",
+     "ry": 1,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "rex",
+     "animAt": [
+      [
+       3,
+       "laugh",
+       {
+        "expr": "evil"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      0,
+      0,
+      -6.4
+     ],
+     "s": 0.6,
+     "to": [
+      0,
+      -1.4,
+      -6.4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.62,
+     "dur": 0.2
+    }
+   ],
+   "shake": 0,
+   "hud": [
+    {
+     "text": "THEO'S BUDGET:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "$0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} MIN",
+     "from": 50,
+     "to": 50,
+     "slot": 0
+    }
+   ],
+   "vo": 6.031,
+   "dur": 6.35
+  },
+  {
+   "set": "beach",
+   "text": "Theo picked up his cup. And walked away. Everyone thought he *quit.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "sad"
+     },
+     "to": [
+      0,
+      0,
+      4
+     ],
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     -8,
+     -2
+    ],
+    "anim": "point",
+    "lookAt": [
+     0,
+     0
+    ],
+    "exprs": [
+     "laughcry",
+     "smug"
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     4,
+     14
+    ],
+    "look": [
+     0,
+     3,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.8,
+     11
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "50 MIN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "THEO'S BUDGET:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "$0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.526,
+   "dur": 3.85
+  },
+  {
+   "set": "beach",
+   "text": "But Theo didn't quit. He walked all the way up the beach. Way up near the *boardwalk.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      4
+     ],
+     "anim": "walk",
+     "ry": -2.4,
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      -5,
+      0,
+      6
+     ],
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -9,
+      0,
+      6.6
+     ],
+     "lines": [
+      "BOARDWALK"
+     ],
+     "w": 3,
+     "h": 0.9,
+     "lift": 2.4,
+     "bg": "#ffffff",
+     "ink": "#3a8bff",
+     "frame": "#8a5a36"
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     5,
+     16
+    ],
+    "look": [
+     -3,
+     2.6,
+     4
+    ],
+    "fov": 42,
+    "to": [
+     3,
+     4.6,
+     14
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "50 MIN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "THEO'S BUDGET:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "$0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.589,
+   "dur": 4.91
+  },
+  {
+   "set": "room",
+   "text": "Because the night before, Theo had been at the library. Reading the *tide* *table.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "plant",
+     "frames"
+    ],
+    "deskX": 4,
+    "wall": "#c9e4c0"
+   },
+   "props": [
+    {
+     "type": "book",
+     "pos": [
+      0,
+      2.6,
+      2.2
+     ],
+     "rot": [
+      0.4,
+      0,
+      0
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE NIGHT BEFORE",
+     "at": 0,
+     "dur": 1.4
+    }
+   ],
+   "vo": 4.156,
+   "dur": 4.48
+  },
+  {
+   "set": "room",
+   "text": "The old sign at the beach said high tide was at four. But the book said three twelve. *Forty-eight* *minutes* *early.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "plant",
+     "frames"
+    ],
+    "deskX": 4,
+    "wall": "#c9e4c0"
+   },
+   "props": [
+    {
+     "type": "book",
+     "pos": [
+      0,
+      3.8,
+      2.2
+     ],
+     "rot": [
+      1.2,
+      0,
+      0
+     ],
+     "scale": 1.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.6,
+     "dur": 1.4,
+     "pos": [
+      0.4,
+      3.8,
+      2.2
+     ],
+     "color": "#d9364a"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     5.4
+    ],
+    "look": [
+     0,
+     3.8,
+     2.2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.4,
+     4.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "REAL HIGH TIDE:",
+     "at": 0.55,
+     "bg": "#d9364a",
+     "val": "3:12 PM",
+     "slot": 0
+    }
+   ],
+   "vo": 6.449,
+   "dur": 6.77
+  },
+  {
+   "set": "beach",
+   "text": "So Theo built up high. Slowly. One cupful at a time. And then a little kid sat down next to him.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "theo"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1.6,
+      0,
+      5.6
+     ],
+     "anim": "idle",
+     "ry": -0.8,
+     "face": {
+      "expr": "shock"
+     },
+     "scale": 0.7,
+     "look": {
+      "shirt": "#ff9ec1",
+      "hairType": "buns",
+      "hair": "#8a4a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      -3,
+      0,
+      3.4
+     ],
+     "s": 0.5
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} MIN",
+     "from": 35,
+     "to": 30,
+     "delay": 1,
+     "slot": 0
+    }
+   ],
+   "vo": 6.13,
+   "dur": 6.45
+  },
+  {
+   "set": "beach",
+   "text": "Theo didn't laugh at her. He gave her his spoon. And showed her how. Then two more kids came. Then *ten.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      5
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      -3,
+      0,
+      3.4
+     ],
+     "s": 0.7
+    },
+    {
+     "type": "castle",
+     "pos": [
+      -8,
+      0,
+      4
+     ],
+     "s": 0.35
+    },
+    {
+     "type": "castle",
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "s": 0.35
+    },
+    {
+     "type": "castle",
+     "pos": [
+      2,
+      0,
+      3.5
+     ],
+     "s": 0.35
+    },
+    {
+     "type": "castle",
+     "pos": [
+      -10,
+      0,
+      7
+     ],
+     "s": 0.35
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -11,
+     4,
+     2.5,
+     8
+    ],
+    "anim": "cheer",
+    "scale": 0.7,
+    "exprs": [
+     "happy",
+     "star",
+     "joy"
+    ],
+    "lookAt": [
+     -4,
+     5
+    ],
+    "clearW": 1.6
+   },
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "25 MIN",
+     "slot": 0
+    },
+    {
+     "text": "THEO'S TEAM:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 1,
+     "to": 12,
+     "count": 2.4,
+     "delay": 2.2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.604,
+   "dur": 5.92
+  },
+  {
+   "set": "beach",
+   "text": "Down by the water, Rex's castle was twelve feet tall. The judges *gasped.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -3,
+      0,
+      -4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "rex"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      -7,
+      0,
+      -7
+     ],
+     "s": 1.6,
+     "big": true,
+     "flag": "#ff3b3b",
+     "roof": "#ff3b3b"
+    }
+   ],
+   "crowd": {
+    "n": 14,
+    "area": [
+     -2,
+     12,
+     -7,
+     -1
+    ],
+    "anim": "shock",
+    "lookAt": [
+     -7,
+     -7
+    ],
+    "exprs": [
+     "shock",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.5,
+     "dur": 1.6,
+     "x": 0.35,
+     "y": 0.35
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     3,
+     7
+    ],
+    "look": [
+     -7,
+     5,
+     -7
+    ],
+    "fov": 46,
+    "to": [
+     3,
+     3.4,
+     5
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "25 MIN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "REX'S CASTLE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "{n} FT",
+     "from": 2,
+     "to": 12,
+     "count": 2,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.243,
+   "dur": 4.56
+  },
+  {
+   "set": "beach",
+   "text": "Theo's castle? Two feet. Rex walked all the way up just to say it. *Pathetic.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "theo"
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -1,
+      0,
+      6.4
+     ],
+     "anim": "point",
+     "ry": -1.2,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "rex"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      -3.2,
+      0,
+      3.8
+     ],
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.62,
+     "on": "rex",
+     "text": "PATHETIC.",
+     "color": "#d9364a"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIDE IN:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "25 MIN",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "REX'S CASTLE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "12 FT",
+     "count": 2,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.68,
+   "dur": 5.0
+  },
+  {
+   "set": "beach",
+   "text": "Three ten. The lifeguard looked up. And blew his whistle. *Hard.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      22,
+      4.2,
+      -9.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#ff3b3b",
+      "hairType": "short",
+      "hair": "#e8b030"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.7,
+     "dur": 1.2,
+     "x": 0.6,
+     "y": 0.32
+    }
+   ],
+   "cam": {
+    "from": [
+     12,
+     6.4,
+     1
+    ],
+    "look": [
+     22,
+     6.4,
+     -11.4
+    ],
+    "fov": 40,
+    "to": [
+     13.4,
+     6.4,
+     -1
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "REX'S CASTLE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "12 FT",
+     "count": 2,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3:10 PM",
+     "slot": 0
+    }
+   ],
+   "vo": 3.404,
+   "dur": 3.72
+  },
+  {
+   "set": "beach",
+   "text": "The tide came in. Forty-eight minutes early. A wave the size of a *bus.*",
+   "actors": [],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "wave",
+     "pos": [
+      0,
+      0,
+      -26
+     ],
+     "to": [
+      0,
+      0,
+      -6
+     ],
+     "h": 2.6,
+     "d": 8
+    },
+    {
+     "type": "castle",
+     "pos": [
+      -7,
+      0,
+      -7
+     ],
+     "s": 1.6,
+     "big": true,
+     "flag": "#ff3b3b",
+     "roof": "#ff3b3b"
+    },
+    {
+     "type": "castle",
+     "pos": [
+      4,
+      0,
+      -7
+     ],
+     "s": 1,
+     "flag": "#3a8bff"
+    },
+    {
+     "type": "castle",
+     "pos": [
+      10,
+      0,
+      -6
+     ],
+     "s": 0.9
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -14,
+     14,
+     -4,
+     1
+    ],
+    "anim": "run",
+    "ry": 0,
+    "exprs": [
+     "scared",
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.4,
+     "dir": "v",
+     "rev": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     10,
+     16
+    ],
+    "look": [
+     0,
+     1,
+     -10
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     9,
+     13
+    ]
+   },
+   "autoShots": false,
+   "shake": 99,
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3:10 PM",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "REX'S CASTLE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "12 FT",
+     "count": 2,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.105,
+   "dur": 4.43
+  },
+  {
+   "set": "beach",
+   "text": "Rex's twelve-foot castle melted like ice cream. Every castle on the beach was *gone.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -4,
+      0,
+      -3
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "rex"
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      -7,
+      0,
+      -7
+     ],
+     "s": 1.6,
+     "big": true,
+     "flag": "#ff3b3b",
+     "roof": "#ff3b3b",
+     "to": [
+      -7,
+      -6,
+      -7
+     ]
+    },
+    {
+     "type": "wave",
+     "pos": [
+      0,
+      -0.6,
+      -8
+     ],
+     "h": 2.2,
+     "d": 6
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "n": 40
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3:10 PM",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "REX'S CASTLE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "{n} FT",
+     "from": 12,
+     "to": 0,
+     "count": 2.4,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.998,
+   "dur": 5.32
+  },
+  {
+   "set": "beach",
+   "text": "Every castle... except one. Way up by the boardwalk, one tiny castle was still *standing.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -7,
+      0,
+      5.2
+     ],
+     "anim": "cheer",
+     "ry": 0.5,
+     "face": {
+      "expr": "star"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "castle",
+     "pos": [
+      -3.2,
+      0,
+      3.8
+     ],
+     "s": 0.7,
+     "flag": "#3ecf6e"
+    },
+    {
+     "type": "rays",
+     "pos": [
+      -3.2,
+      2,
+      3.4
+     ],
+     "s": 12
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -11,
+     4,
+     4.6,
+     7
+    ],
+    "anim": "cheer",
+    "scale": 0.7,
+    "exprs": [
+     "happy",
+     "star",
+     "joy"
+    ],
+    "lookAt": [
+     -3.2,
+     3.8
+    ],
+    "clearW": 2.4
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.4,
+     "dur": 2,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "type": "sparkle",
+     "at": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     -3.2,
+     6,
+     22
+    ],
+    "look": [
+     -3.2,
+     2.2,
+     4
+    ],
+    "fov": 44,
+    "to": [
+     -3.2,
+     5.4,
+     19
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3:10 PM",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "REX'S CASTLE:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "0 FT",
+     "count": 2.4,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.355,
+   "dur": 5.67
+  },
+  {
+   "set": "beach",
+   "text": "Theo won the Sandcastle Cup. But he didn't hold it up alone. He held it up with *twelve* little builders.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      5
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "theme": "festival"
+   },
+   "props": [
+    {
+     "type": "trophy",
+     "pos": [
+      -4,
+      6.2,
+      5.2
+     ],
+     "spin": 1.4
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -11,
+     4,
+     2.5,
+     7
+    ],
+    "anim": "cheer",
+    "scale": 0.7,
+    "exprs": [
+     "happy",
+     "star",
+     "joy"
+    ],
+    "lookAt": [
+     -4,
+     5
+    ],
+    "clearW": 2.4
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     6,
+     20
+    ],
+    "look": [
+     -4,
+     4.2,
+     5
+    ],
+    "fov": 42,
+    "to": [
+     -4,
+     5.6,
+     17
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "WINNER:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "THEO",
+     "slot": 0
+    },
+    {
+     "text": "THEO'S TEAM:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "13",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.865,
+   "dur": 6.18
+  },
+  {
+   "set": "beach",
+   "text": "Rex walked up, soaking wet. How did you *know?* Theo shrugged. I read the tide table.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.4,
+      0,
+      4.6
+     ],
+     "anim": "sad",
+     "ry": 0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "rex",
+     "look": {
+      "shirt": "#3a4a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      4.8
+     ],
+     "anim": "talk",
+     "ry": -0.6,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "dur": 1.5,
+     "n": 20
+    }
+   ],
+   "hud": [
+    {
+     "text": "WINNER:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "THEO",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "THEO'S TEAM:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "13",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.803,
+   "dur": 5.12
+  },
+  {
+   "set": "beach",
+   "text": "Then he handed Rex the spoon. Next year... want to be on my *team?*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.4,
+      0,
+      4.6
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "love"
+     },
+     "id": "rex",
+     "look": {
+      "shirt": "#3a4a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      4.8
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo"
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0.2,
+      2.8,
+      5.2
+     ],
+     "r": 0.2,
+     "color": "#ffffff",
+     "i": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.5,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 200
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     12
+    ],
+    "look": [
+     0,
+     3.6,
+     4.6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.2,
+     10
+    ]
+   },
+   "hud": [
+    {
+     "text": "WINNER:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "THEO",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "THEO'S TEAM:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "13",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.609,
+   "dur": 3.93
+  }
+ ]
+}

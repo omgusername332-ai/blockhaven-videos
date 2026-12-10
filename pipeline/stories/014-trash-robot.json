@@ -1,34 +1,608 @@
-{"title":"The Robot Made of Trash","mood":"epic",
-"scenes":[
-{"set":"room","setOpts":{"wall":"#fff1c9","furniture":["board","desks","clock","plant"],"boardText":"SCIENCE FAIR - Friday!"},"text":"The Blockhaven science fair had one rule: build something *amazing.* Ivy had zero dollars for parts. So she went... to the *dump.*",
- "actors":[{"char":"kid","look":{"shirt":"#22b8a8","hair":"#c0392b","hairType":"buns","skin":"#f2c094"},"pos":[0,0,0],"anim":"talk","face":{"expr":"happy","lashes":true}}],
- "props":[{"type":"icon","icon":"bulb","pos":[0,6.4,0],"at":0.5}],
- "cam":{"from":[0.5,4.9,7],"to":[0.3,4.7,5],"look":[0,4.1,0],"lookTo":[0,4.2,0],"fov":42}},
-{"set":"street","text":"For two weeks she collected bottle caps, old wires, a broken toaster... and one very sad *umbrella.*",
- "actors":[{"char":"kid","look":{"shirt":"#22b8a8","hair":"#c0392b","hairType":"buns","skin":"#f2c094"},"pos":[-6,0,1],"to":[2,0,1],"ry":1.57,"anim":"walk","face":{"expr":"happy","lashes":true}}],
- "props":[{"type":"box","pos":[-6,2.6,1.9],"to":[2,2.6,1.9],"w":1.4,"h":1,"d":1,"color":"#c48a52"}],
- "cam":{"from":[-4,5,11],"to":[1,4.8,10],"look":[-5,3.2,1],"lookTo":[1.5,3.2,1],"fov":44}},
-{"set":"room","setOpts":{"wall":"#fff1c9","furniture":["board","clock","plant","shelf"],"boardText":"SCIENCE FAIR"},"text":"On fair day, Rex rolled in a robot his parents bought online. Shiny. Gold. It cost more than Ivy's *whole* *house.*",
- "actors":[{"char":"bully","pos":[-2,0,0],"ry":0.4,"anim":"laugh","face":{"expr":"smug"}}],
- "props":[{"type":"robot","pos":[1.4,0,0.4],"color":"#ffcd1f","gold":true},{"type":"icon","icon":"$","pos":[1.4,5.4,0.4],"at":0.4}],
- "crowd":{"n":5,"area":[-6,6,3,5.5],"anim":"idle","ry":3.14,"icon":"!","expr":"shock"},
- "cam":{"from":[0,5.6,12],"to":[0,5.2,9.5],"look":[0,3.4,0.2],"lookTo":[0,3.6,0.2],"fov":46}},
-{"set":"room","setOpts":{"wall":"#fff1c9","furniture":["board","clock","plant","shelf"],"boardText":"SCIENCE FAIR"},"text":"Then Ivy pulled the sheet off hers. Bottle caps. Duct tape. A toaster for a head. The whole room *laughed.*",
- "actors":[{"char":"kid","look":{"shirt":"#22b8a8","hair":"#c0392b","hairType":"buns","skin":"#f2c094"},"pos":[-1.8,0,0],"ry":0.4,"anim":"sad","face":{"expr":"sad","lashes":true}}],
- "props":[{"type":"robot","pos":[1.2,0,0.4],"junk":true,"eye":"#ffcd1f"}],
- "crowd":{"n":6,"area":[-6,6,3,5.5],"anim":"laugh","ry":3.14},
- "cam":{"from":[0,5.6,12],"to":[0,5.2,9.5],"look":[0,3.4,0.2],"lookTo":[0,3.6,0.2],"fov":46}},
-{"set":"room","setOpts":{"wall":"#fff1c9","furniture":["board","clock","plant","shelf","table"],"boardText":"SCIENCE FAIR","tableX":4,"tableZ":-2},"shake":2.5,"text":"But then Rex's robot started *smoking.* It spun in circles... beeped really loud... and crashed straight into the snack table.",
- "actors":[{"char":"bully","pos":[-2.4,0,1.4],"ry":0.6,"anim":"shock","face":{"expr":"shock"}}],
- "props":[{"type":"robot","pos":[0,0,0],"to":[3.2,0,-0.8],"color":"#ffcd1f","gold":true,"eye":"#ff2d2d","spin":6},{"type":"glow","pos":[0,4,0],"to":[3.2,4,-0.8],"color":"#ff7a1a","r":0.4,"i":20}],
- "cam":{"from":[0,6,11],"to":[0.6,5.6,9],"look":[0.6,3,-0.2],"lookTo":[1.6,3,-0.6],"fov":46}},
-{"set":"room","setOpts":{"wall":"#fff1c9","furniture":["board","clock","plant","shelf","table"],"boardText":"SCIENCE FAIR","tableX":4,"tableZ":-2},"text":"Ivy's trash robot rolled right over, picked up every fallen cookie... and handed one to *each* judge.",
- "props":[{"type":"robot","pos":[-3,0,0.5],"to":[1.4,0,0.5],"junk":true,"eye":"#ffcd1f"},{"type":"coin","pos":[-1.9,2.1,1.2],"to":[2.5,2.1,1.2],"color":"#c48a52"},{"type":"icon","icon":"heart","pos":[1.4,5,0.5],"at":0.7}],
- "crowd":{"n":4,"area":[-5,5,3.5,5.5],"anim":"cheer","ry":3.14,"expr":"happy"},
- "cam":{"from":[0,4.6,9],"to":[0.6,4.3,7],"look":[-1,2.4,0.5],"lookTo":[1.4,2.6,0.5],"fov":46}},
-{"set":"room","setOpts":{"wall":"#fff1c9","furniture":["board","clock","plant","shelf"],"boardText":"WINNER: IVY!"},"text":"First place. A trophy *and* a scholarship. The best inventions don't come from a store. They come from *never* *giving* *up.*",
- "actors":[{"char":"kid","look":{"shirt":"#22b8a8","hair":"#c0392b","hairType":"buns","skin":"#f2c094"},"pos":[-1.2,0,0.4],"anim":"cheer","face":{"expr":"joy","lashes":true}}],
- "props":[{"type":"robot","pos":[1.6,0,0.4],"junk":true,"eye":"#ffcd1f"},{"type":"coin","pos":[-1.2,6.6,0.9],"spin":2.5,"scale":1.6}],
- "crowd":{"n":5,"area":[-6,6,3,5.5],"anim":"cheer","ry":3.14,"expr":"joy"},
- "cam":{"from":[0,5.4,11],"to":[0,5.1,8.6],"look":[0,4,0.4],"lookTo":[0,4.2,0.4],"fov":46}}
-]}
+{
+ "title": "The Robot Made of Trash",
+ "mood": "epic",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "SCIENCE FAIR - Friday!"
+   },
+   "text": "The Blockhaven science fair had one rule: build something *amazing.* Ivy had zero dollars for parts. So she went... to the *dump.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "happy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "bulb",
+     "pos": [
+      0,
+      6.4,
+      0
+     ],
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     4.9,
+     7
+    ],
+    "to": [
+     0.3,
+     4.7,
+     5
+    ],
+    "look": [
+     0,
+     4.1,
+     0
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0
+    ],
+    "fov": 42
+   },
+   "vo": 8.055,
+   "dur": 8.37
+  },
+  {
+   "set": "street",
+   "text": "For two weeks she collected bottle caps, old wires, a broken toaster... and one very sad *umbrella.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      -6,
+      0,
+      1
+     ],
+     "to": [
+      2,
+      0,
+      1
+     ],
+     "ry": 1.57,
+     "anim": "walk",
+     "face": {
+      "expr": "happy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -6,
+      2.6,
+      1.9
+     ],
+     "to": [
+      2,
+      2.6,
+      1.9
+     ],
+     "w": 1.4,
+     "h": 1,
+     "d": 1,
+     "color": "#c48a52"
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     5,
+     11
+    ],
+    "to": [
+     1,
+     4.8,
+     10
+    ],
+    "look": [
+     -5,
+     3.2,
+     1
+    ],
+    "lookTo": [
+     1.5,
+     3.2,
+     1
+    ],
+    "fov": 44
+   },
+   "vo": 5.981,
+   "dur": 6.3
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "plant",
+     "shelf"
+    ],
+    "boardText": "SCIENCE FAIR"
+   },
+   "text": "On fair day, Rex rolled in a robot his parents bought online. Shiny. Gold. It cost more than Ivy's *whole* *house.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -2,
+      0,
+      0
+     ],
+     "ry": 0.4,
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      1.4,
+      0,
+      0.4
+     ],
+     "color": "#ffcd1f",
+     "gold": true
+    },
+    {
+     "type": "icon",
+     "icon": "$",
+     "pos": [
+      1.4,
+      5.4,
+      0.4
+     ],
+     "at": 0.4
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -6,
+     6,
+     3,
+     5.5
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "icon": "!",
+    "expr": "shock"
+   },
+   "cam": {
+    "from": [
+     0,
+     5.6,
+     12
+    ],
+    "to": [
+     0,
+     5.2,
+     9.5
+    ],
+    "look": [
+     0,
+     3.4,
+     0.2
+    ],
+    "lookTo": [
+     0,
+     3.6,
+     0.2
+    ],
+    "fov": 46
+   },
+   "vo": 7.125,
+   "dur": 7.44
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "plant",
+     "shelf"
+    ],
+    "boardText": "SCIENCE FAIR"
+   },
+   "text": "Then Ivy pulled the sheet off hers. Bottle caps. Duct tape. A toaster for a head. The whole room *laughed.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      -1.8,
+      0,
+      0
+     ],
+     "ry": 0.4,
+     "anim": "sad",
+     "face": {
+      "expr": "sad",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      1.2,
+      0,
+      0.4
+     ],
+     "junk": true,
+     "eye": "#ffcd1f"
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     -6,
+     6,
+     3,
+     5.5
+    ],
+    "anim": "laugh",
+    "ry": 3.14
+   },
+   "cam": {
+    "from": [
+     0,
+     5.6,
+     12
+    ],
+    "to": [
+     0,
+     5.2,
+     9.5
+    ],
+    "look": [
+     0,
+     3.4,
+     0.2
+    ],
+    "lookTo": [
+     0,
+     3.6,
+     0.2
+    ],
+    "fov": 46
+   },
+   "vo": 6.01,
+   "dur": 6.33
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "plant",
+     "shelf",
+     "table"
+    ],
+    "boardText": "SCIENCE FAIR",
+    "tableX": 4,
+    "tableZ": -2
+   },
+   "shake": 2.5,
+   "text": "But then Rex's robot started *smoking.* It spun in circles... beeped really loud... and crashed straight into the snack table.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -2.4,
+      0,
+      1.4
+     ],
+     "ry": 0.6,
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "to": [
+      3.2,
+      0,
+      -0.8
+     ],
+     "color": "#ffcd1f",
+     "gold": true,
+     "eye": "#ff2d2d",
+     "spin": 6
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4,
+      0
+     ],
+     "to": [
+      3.2,
+      4,
+      -0.8
+     ],
+     "color": "#ff7a1a",
+     "r": 0.4,
+     "i": 20
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     11
+    ],
+    "to": [
+     0.6,
+     5.6,
+     9
+    ],
+    "look": [
+     0.6,
+     3,
+     -0.2
+    ],
+    "lookTo": [
+     1.6,
+     3,
+     -0.6
+    ],
+    "fov": 46
+   },
+   "vo": 7.422,
+   "dur": 7.74
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "plant",
+     "shelf",
+     "table"
+    ],
+    "boardText": "SCIENCE FAIR",
+    "tableX": 4,
+    "tableZ": -2
+   },
+   "text": "Ivy's trash robot rolled right over, picked up every fallen cookie... and handed one to *each* judge.",
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      -3,
+      0,
+      0.5
+     ],
+     "to": [
+      1.4,
+      0,
+      0.5
+     ],
+     "junk": true,
+     "eye": "#ffcd1f"
+    },
+    {
+     "type": "coin",
+     "pos": [
+      -1.9,
+      2.1,
+      1.2
+     ],
+     "to": [
+      2.5,
+      2.1,
+      1.2
+     ],
+     "color": "#c48a52"
+    },
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      1.4,
+      5,
+      0.5
+     ],
+     "at": 0.7
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "area": [
+     -5,
+     5,
+     3.5,
+     5.5
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "expr": "happy"
+   },
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     9
+    ],
+    "to": [
+     0.6,
+     4.3,
+     7
+    ],
+    "look": [
+     -1,
+     2.4,
+     0.5
+    ],
+    "lookTo": [
+     1.4,
+     2.6,
+     0.5
+    ],
+    "fov": 46
+   },
+   "vo": 6.205,
+   "dur": 6.52
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "plant",
+     "shelf"
+    ],
+    "boardText": "WINNER: IVY!"
+   },
+   "text": "First place. A trophy *and* a scholarship. The best inventions don't come from a store. They come from *never* *giving* *up.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      -1.2,
+      0,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      1.6,
+      0,
+      0.4
+     ],
+     "junk": true,
+     "eye": "#ffcd1f"
+    },
+    {
+     "type": "coin",
+     "pos": [
+      -1.2,
+      6.6,
+      0.9
+     ],
+     "spin": 2.5,
+     "scale": 1.6
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -6,
+     6,
+     3,
+     5.5
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "expr": "joy"
+   },
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     11
+    ],
+    "to": [
+     0,
+     5.1,
+     8.6
+    ],
+    "look": [
+     0,
+     4,
+     0.4
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.4
+    ],
+    "fov": 46
+   },
+   "vo": 6.613,
+   "dur": 6.93
+  }
+ ]
+}

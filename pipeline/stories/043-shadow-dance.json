@@ -1,0 +1,1536 @@
+{
+ "title": "His Shadow Moved First",
+ "mood": "mystery",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "room",
+   "text": "Sam was the shyest kid in Blockhaven. When the talent show sign-up went around... he passed it on *without* *writing* *a* *thing.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1.8,
+      0,
+      0.4
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "TALENT SHOW FRIDAY!"
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0,
+      3.6,
+      1.6
+     ],
+     "scale": 1.6
+    }
+   ],
+   "cards": [
+    {
+     "text": "TALENT SHOW",
+     "at": 0.2,
+     "dur": 1.6,
+     "sub": "SIGN UP TODAY!"
+    }
+   ],
+   "vo": 7.02,
+   "dur": 7.34
+  },
+  {
+   "set": "room",
+   "text": "But at home, with the door locked, Sam danced. Every night. Spins. Slides. The *moonwalk.* Nobody ever saw. Except his *shadow.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam",
+     "spin": 1
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0,
+      -5.2
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "shade",
+     "scale": 1.3
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug"
+    ],
+    "blanket": "#3ecf6e"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 1.4,
+     "x": 0.5,
+     "y": 0.5,
+     "r": 160
+    }
+   ],
+   "vo": 7.326,
+   "dur": 7.65
+  },
+  {
+   "set": "street",
+   "text": "Monday morning, Mrs. Lopez waved at Sam. Sam was too shy to wave back. But his shadow on the wall... *waved.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      -0.6,
+      0,
+      -1.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "shade"
+    },
+    {
+     "char": "mom",
+     "pos": [
+      3.4,
+      0,
+      2
+     ],
+     "anim": "wave",
+     "ry": -0.6,
+     "face": {
+      "expr": "smile"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 2.6,
+     "dur": 1.2,
+     "x": 0.42,
+     "y": 0.48,
+     "color": "#7a4cff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "1",
+     "slot": 0
+    }
+   ],
+   "vo": 6.803,
+   "dur": 7.12
+  },
+  {
+   "set": "room",
+   "text": "Tuesday, in class, it pointed at the answer on the board. Wednesday, it *high-fived* *Pia's* *shadow.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      -1.4,
+      0,
+      -5.2
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "shade",
+     "scale": 1.2
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "TALENT SHOW FRIDAY!"
+   },
+   "cards": [
+    {
+     "text": "TUESDAY",
+     "at": 0,
+     "dur": 1
+    },
+    {
+     "text": "WEDNESDAY",
+     "at": 2.2,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "{n}",
+     "from": 1,
+     "to": 5,
+     "delay": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 5.386,
+   "dur": 5.71
+  },
+  {
+   "set": "room",
+   "text": "And at lunch, it did the *worm* across the cafeteria wall. Everyone turned and stared at *Sam.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      -1.2,
+      1.6,
+      -4.8
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "shade",
+     "scale": 1.2,
+     "spin": 1
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      3
+     ],
+     "anim": "facepalm",
+     "ry": -2.6,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -5.6,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "ry": 0.6,
+     "face": {
+      "expr": "laugh"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      5.4,
+      0,
+      0
+     ],
+     "anim": "shock",
+     "ry": -0.8,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -4.2,
+      0,
+      2.6
+     ],
+     "anim": "point",
+     "ry": 0.9,
+     "face": {
+      "expr": "laugh"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "TALENT SHOW FRIDAY!"
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.4,
+     "dur": 1.4,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     -0.6,
+     6.4,
+     13
+    ],
+    "look": [
+     -0.6,
+     3.6,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     -0.4,
+     6.2,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "9",
+     "slot": 0
+    }
+   ],
+   "vo": 5.321,
+   "dur": 5.64
+  },
+  {
+   "set": "room",
+   "text": "Then Sam checked the sign-up sheet. At the very bottom, in wobbly shadow-gray letters, was his *name.*",
+   "actors": [],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "TALENT SHOW FRIDAY!"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "lines": [
+      "TALENT SHOW",
+      "1. PIA - SINGING",
+      "2. REX - JOKES",
+      "3. SAM - DANCE"
+     ],
+     "lift": 3.4,
+     "w": 2.6,
+     "h": 2.2,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 1.8,
+     "dur": 1.4,
+     "x": 0.5,
+     "y": 0.62,
+     "color": "#ff3b3b"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8.6
+    ],
+    "look": [
+     0,
+     4.5,
+     1.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0
+    }
+   ],
+   "vo": 5.607,
+   "dur": 5.93
+  },
+  {
+   "set": "room",
+   "text": "Sam ran home and pulled the curtains. NO talent show! he yelled at the wall. The shadow just... *crossed* *its* *arms.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      1.4
+     ],
+     "anim": "point",
+     "ry": -0.3,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      1.6,
+      0,
+      -5.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "shade",
+     "scale": 1.2
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster"
+    ],
+    "blanket": "#3ecf6e"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.2,
+     "pos": "sam",
+     "text": "NO!",
+     "size": 50
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.563,
+   "dur": 6.88
+  },
+  {
+   "set": "room",
+   "text": "That night, Sam woke up. The lamp was off. But his shadow was still there. And then it *peeled* *off* *the* *wall.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0,
+      -4.4
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "creepy"
+     },
+     "to": [
+      0,
+      0,
+      -1.6
+     ],
+     "id": "shade",
+     "scale": 1.15
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      1.6
+     ],
+     "anim": "scared",
+     "ry": 0.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "sam"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "poster"
+    ],
+    "blanket": "#3ecf6e"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "glitch",
+     "at": 1.6,
+     "dur": 0.5
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.695,
+   "dur": 6.01
+  },
+  {
+   "set": "room",
+   "text": "Sam pulled the blanket over his head. Something tapped his shoulder. *Tap.* *Tap.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "sam"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster"
+    ],
+    "blanket": "#3ecf6e"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "zoom",
+     "at": 1.4,
+     "dur": 0.4
+    },
+    {
+     "type": "zoom",
+     "at": 2.2,
+     "dur": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     1.6,
+     4.4,
+     4.6
+    ],
+    "look": [
+     0,
+     2.4,
+     0
+    ],
+    "fov": 38
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.133,
+   "dur": 4.45
+  },
+  {
+   "set": "room",
+   "text": "He peeked out. The shadow was holding a drawing. A stage. A spotlight. And two dancers. One kid... and one *shadow.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "shade",
+     "scale": 1.1
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster"
+    ],
+    "blanket": "#3ecf6e"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "lines": [
+      "\u2606 STAGE \u2606",
+      "\ud83d\udd7a + \ud83d\udc64"
+     ],
+     "lift": 3,
+     "w": 2,
+     "h": 1.5,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.8,
+     "x": 0.5,
+     "y": 0.6,
+     "r": 120
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8
+    ],
+    "look": [
+     0,
+     4.6,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     7
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.714,
+   "dur": 7.03
+  },
+  {
+   "set": "street",
+   "text": "The next day, Sam told Grandpa Gus everything. Gus didn't laugh. He nodded slowly, like he'd heard it *before.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "ry": -0.5,
+     "face": {
+      "expr": "neutral"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1.6,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "sam"
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      1.6,
+      0,
+      0
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.472,
+   "dur": 6.79
+  },
+  {
+   "set": "street",
+   "text": "Shadows remember everything you were too scared to do, Gus said. Every dance you did alone. It's been practicing *with* *you.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smile"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 2,
+     "x": 0.5,
+     "y": 0.4,
+     "r": 150
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.81,
+   "dur": 7.13
+  },
+  {
+   "set": "street",
+   "text": "It doesn't want to scare you. It wants to be *seen.* Just *once.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      1.2,
+      0,
+      -1.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "shade"
+    }
+   ],
+   "setOpts": {
+    "time": "golden",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "10",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.218,
+   "dur": 3.54
+  },
+  {
+   "set": "stage",
+   "text": "Friday. Three hundred people. Sam stood in the spotlight... and *froze.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -4.6
+     ],
+     "anim": "frozen",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "sam"
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "neutral"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "FRIDAY",
+     "at": 0,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "APPLAUSE:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}%",
+     "from": 0,
+     "to": 0,
+     "slot": 0
+    }
+   ],
+   "vo": 3.856,
+   "dur": 4.18
+  },
+  {
+   "set": "stage",
+   "text": "Somebody coughed. Somebody giggled. Sam's legs were shaking so hard his shoes *squeaked.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "anim": "laugh",
+     "ry": 3.14,
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "laugh",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "laugh"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.2,
+     "pos": [
+      0,
+      9,
+      4
+     ],
+     "text": "hehehe",
+     "size": 36
+    }
+   ],
+   "hud": [
+    {
+     "text": "APPLAUSE:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "0%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.959,
+   "dur": 5.28
+  },
+  {
+   "set": "stage",
+   "text": "Then the spotlight flickered... and a GIANT shadow rose up on the curtain behind him. It *bowed.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      1.2,
+      -6
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "shade",
+     "scale": 2.4
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -3.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam"
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true,
+    "back": "#f4e2b8"
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "shock",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.3,
+     "dur": 0.3
+    },
+    {
+     "type": "burst",
+     "at": 0.6,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9.4,
+     18
+    ],
+    "look": [
+     0,
+     7,
+     -6
+    ],
+    "fov": 48,
+    "to": [
+     0,
+     9.2,
+     16
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "APPLAUSE:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "0%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.392,
+   "dur": 5.71
+  },
+  {
+   "set": "stage",
+   "text": "And then it started to *dance.* Spin. Slide. Moonwalk. Exactly like Sam did in his room. Sam took one breath... and *danced* *with* *it.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      1.2,
+      -6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "shade",
+     "scale": 2.4,
+     "spin": 1
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -3.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam",
+     "spin": 1
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true,
+    "back": "#f4e2b8"
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4
+    },
+    {
+     "type": "speed",
+     "at": 2,
+     "dur": 1.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "APPLAUSE:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}%",
+     "from": 0,
+     "to": 100,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 7.647,
+   "dur": 7.97
+  },
+  {
+   "set": "stage",
+   "text": "Perfect sync. Every move. The crowd jumped out of their seats. Even Rex was *clapping.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -3.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam"
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "joy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.4
+    },
+    {
+     "type": "burst",
+     "at": 1.6,
+     "color": "#7a4cff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "APPLAUSE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "100%",
+     "slot": 0
+    }
+   ],
+   "vo": 5.028,
+   "dur": 5.35
+  },
+  {
+   "set": "stage",
+   "text": "First place. Sam held the trophy up high. And his shadow held up a shadow trophy right *beside* *it.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.6,
+      1.2,
+      -4.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      1.6,
+      1.2,
+      -6.2
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "shade",
+     "scale": 1.4
+    }
+   ],
+   "setOpts": {
+    "banner": "TALENT SHOW",
+    "seats": true,
+    "back": "#f4e2b8"
+   },
+   "props": [
+    {
+     "type": "trophy",
+     "pos": [
+      0.4,
+      5.4,
+      -4.6
+     ],
+     "scale": 1.2,
+     "spin": 1
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 0.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "WINNER:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "SAM \ud83c\udfc6",
+     "ink": "#1d1630",
+     "slot": 0
+    }
+   ],
+   "vo": 5.764,
+   "dur": 6.08
+  },
+  {
+   "set": "street",
+   "text": "After that, Sam's shadow went back to normal. Copying him. Being a regular, boring *shadow.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "sam"
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      -0.6,
+      0,
+      -1.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "shade"
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0",
+     "slot": 0
+    }
+   ],
+   "vo": 5.284,
+   "dur": 5.6
+  },
+  {
+   "set": "room",
+   "text": "But on Monday, Pia, the girl who never sings out loud... noticed *her* shadow was *humming.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "shadow",
+     "pos": [
+      -1.4,
+      0,
+      -5.2
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "joy"
+     },
+     "scale": 1.2,
+     "look": {
+      "hairType": "buns"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "TALENT SHOW FRIDAY!"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "pos": [
+      -1.4,
+      7,
+      -5.2
+     ],
+     "text": "\u266a \u266b \u266a",
+     "size": 44
+    },
+    {
+     "type": "zoom",
+     "at": 2.4,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "SHADOW MOVES:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "1",
+     "slot": 0
+    }
+   ],
+   "vo": 4.846,
+   "dur": 5.17
+  }
+ ]
+}

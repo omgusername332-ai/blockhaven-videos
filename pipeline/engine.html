@@ -225,7 +225,7 @@ const SETS={
  stage(o){scene.background=new THREE.Color(o.bg||'#1a1030');lights(o.lightsN??.55);
   const fl=BX(40,.2,30,'#5a3a2a');fl.position.set(0,-.1,6);scene.add(fl);
   const stg=RB(22,1.2,8,'#8a5a36',.05);stg.position.set(0,.6,-6);scene.add(stg);const edge=BX(22,.2,.3,'#ffcd1f');edge.position.set(0,1.15,-2);scene.add(edge);
-  const back=BX(40,18,.4,'#2a1a48');back.position.set(0,9,-10.4);scene.add(back);
+  const back=BX(40,18,.4,o.back||'#2a1a48');back.position.set(0,9,-10.4);scene.add(back);
   const cm=M('#c0283a',{roughness:.9});for(const s of[-1,1]){for(let k=0;k<6;k++){const c=new THREE.Mesh(new THREE.CylinderGeometry(.55,.55,14,10),cm);c.position.set(s*(8.2+k*.9),7,-9.2+k*.25);c.castShadow=true;scene.add(c);}}
   const val=BX(26,2.2,.6,'#a01e30');val.position.set(0,13.2,-8.6);scene.add(val);
   if(o.banner!==false){const b=PROPS.sign({lines:[o.banner||'TALENT SHOW'],w:10,h:1.8,y:0,posts:false,bg:'#ffcd1f',ink:'#1d1630',border:'#ff4f6d',frame:'#7a4cff',glow:.5});b.position.set(0,9.6,-9.6);scene.add(b);}

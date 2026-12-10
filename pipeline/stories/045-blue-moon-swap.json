@@ -1,0 +1,1665 @@
+{
+ "title": "Blue Moon Swap",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Once every few years, Blockhaven gets a *blue* *moon.* And Grandpa Gus says anything you wish under it... *really* *happens.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "smile"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,120,255,.18)"
+    },
+    {
+     "type": "sparkle",
+     "at": 1,
+     "x": 0.5,
+     "y": 0.2,
+     "r": 160
+    }
+   ],
+   "cards": [
+    {
+     "text": "BLUE MOON",
+     "at": 0.3,
+     "dur": 1.8,
+     "sub": "TONIGHT ONLY",
+     "color": "#7fd4ff"
+    }
+   ],
+   "vo": 6.818,
+   "dur": 7.14
+  },
+  {
+   "set": "street",
+   "text": "Milo had a spelling test tomorrow. So he looked up and said, I wish I was a dog. Dogs don't go to *school.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -2.17,
+      0
+     ],
+     "tongue": true,
+     "wag": 16
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,120,255,.18)"
+    },
+    {
+     "type": "bubble",
+     "at": 2.2,
+     "pos": "milo",
+     "text": "I wish I was a dog!",
+     "size": 36
+    }
+   ],
+   "vo": 6.417,
+   "dur": 6.74
+  },
+  {
+   "set": "street",
+   "text": "Next to him, his dog Biscuit stared at the moon too. And what Biscuit wished for was... a *sandwich.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "wag": 24,
+     "s": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,120,255,.18)"
+    },
+    {
+     "type": "bubble",
+     "at": 1.4,
+     "pos": [
+      0,
+      3.8,
+      1.4
+     ],
+     "text": "\ud83e\udd6a ?",
+     "size": 44
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     3,
+     9
+    ],
+    "look": [
+     0,
+     2,
+     1.4
+    ],
+    "fov": 40,
+    "to": [
+     0.3,
+     2.9,
+     8
+    ]
+   },
+   "autoShots": false,
+   "vo": 5.811,
+   "dur": 6.13
+  },
+  {
+   "set": "street",
+   "text": "The moon flashed. *Blue* *lightning.* And the moon got... *very* *confused.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -2.17,
+      0
+     ],
+     "tongue": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "at": 0.3,
+     "color": "rgba(80,160,255,.55)"
+    },
+    {
+     "type": "flash",
+     "at": 0.4,
+     "dur": 0.4,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "burst",
+     "at": 0.6,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "glitch",
+     "at": 1.2,
+     "dur": 0.6
+    }
+   ],
+   "vo": 3.826,
+   "dur": 4.15
+  },
+  {
+   "set": "room",
+   "text": "Morning. Milo opened his eyes. Everything was huge. His nose was wet. And his voice came out as... *WOOF.*",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "wag": 0,
+     "s": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.8,
+     "pos": [
+      0,
+      3.6,
+      1
+     ],
+     "text": "WOOF?!",
+     "size": 48
+    },
+    {
+     "type": "zoom",
+     "at": 1.8,
+     "dur": 0.8
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     3,
+     8.6
+    ],
+    "look": [
+     0,
+     2,
+     1
+    ],
+    "fov": 40,
+    "to": [
+     0.3,
+     2.9,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.537,
+   "dur": 6.86
+  },
+  {
+   "set": "room",
+   "text": "Across the room, his own body was sitting on the floor... scratching its ear *with* *its* *foot.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo",
+     "rx": 0.3
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "pos": "milo",
+     "text": "*scratch scratch*",
+     "size": 34
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.574,
+   "dur": 4.89
+  },
+  {
+   "set": "room",
+   "text": "Biscuit was in Milo's body. And he was *loving* *it.* He ate cereal straight from the bowl. With his *face.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#e8d8a8"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      2.6,
+      2
+     ],
+     "w": 1.6,
+     "h": 0.5,
+     "d": 1.6,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.4,
+     "pos": "milo",
+     "text": "CHOMP CHOMP",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.961,
+   "dur": 6.28
+  },
+  {
+   "set": "room",
+   "text": "Mom walked in. Good morning, sweetie! Biscuit licked her *whole* *face.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "anim": "shock",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -1.4,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "ry": 0.5,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#e8d8a8"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 1.4
+    },
+    {
+     "type": "bubble",
+     "at": 2.2,
+     "pos": [
+      1.6,
+      7,
+      0.6
+     ],
+     "text": "MILO?!",
+     "size": 40
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.815,
+   "dur": 4.13
+  },
+  {
+   "set": "street",
+   "text": "On the way to school, Biscuit-Milo chased the mail truck. Then a squirrel. Then *another* *squirrel.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -4,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "joy"
+     },
+     "to": [
+      8,
+      0,
+      1
+     ],
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "truck",
+     "pos": [
+      10,
+      0,
+      -0.6
+     ],
+     "color": "#3aa7c9",
+     "rot": [
+      0,
+      -1.57,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2,
+     "dur": 2.4,
+     "dir": "h"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SQUIRRELS CHASED:",
+     "at": 0,
+     "bg": "#e07a24",
+     "val": "{n}",
+     "from": 0,
+     "to": 14,
+     "delay": 0.6,
+     "slot": 0
+    },
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.28,
+   "dur": 5.6
+  },
+  {
+   "set": "street",
+   "text": "Meanwhile, Milo-the-dog was stuck at home. And Mom said the most terrifying word in the English language. *BATH.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      1.4,
+      0,
+      0.4
+     ],
+     "anim": "point",
+     "ry": -0.4,
+     "face": {
+      "expr": "smile"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.07,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.4,
+     "pos": [
+      -1.4,
+      3.6,
+      1
+     ],
+     "text": "NOOOO!",
+     "size": 46
+    },
+    {
+     "type": "zoom",
+     "at": 2.4,
+     "dur": 1
+    }
+   ],
+   "cards": [
+    {
+     "text": "BATH TIME",
+     "at": 1.8,
+     "dur": 1.6,
+     "color": "#7fd4ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "SQUIRRELS CHASED:",
+     "at": 0,
+     "bg": "#e07a24",
+     "val": "14",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.365,
+   "dur": 6.68
+  },
+  {
+   "set": "room",
+   "text": "Then the house got quiet. Mom left for work. And Milo found out what Biscuit does *every* *single* *day.*",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "rot": [
+      0,
+      1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 1.8
+    }
+   ],
+   "cam": {
+    "from": [
+     3.4,
+     4,
+     10
+    ],
+    "look": [
+     0,
+     2.6,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     3,
+     3.8,
+     9
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.013,
+   "dur": 6.33
+  },
+  {
+   "set": "room",
+   "text": "He sits by the window. And waits. One hour. Three hours. *Seven* *hours.* Just staring at the door... *waiting* *for* *Milo.*",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "frames",
+     "rug",
+     "plant"
+    ],
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "rot": [
+      0,
+      1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,80,160,.15)"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     2.8,
+     3.2,
+     8.6
+    ],
+    "look": [
+     0,
+     2.4,
+     1.6
+    ],
+    "fov": 40,
+    "to": [
+     2.2,
+     3,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "HOURS WAITING:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "{n}",
+     "from": 0,
+     "to": 7,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 6.888,
+   "dur": 7.21
+  },
+  {
+   "set": "room",
+   "text": "Milo's little dog heart felt *really* *small.* He never knew Biscuit missed him *that* *much.*",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "frames",
+     "rug",
+     "plant"
+    ],
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.4,
+     "pos": [
+      0,
+      3.6,
+      1
+     ],
+     "text": "...",
+     "size": 40
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     3,
+     8.6
+    ],
+    "look": [
+     0,
+     2,
+     1
+    ],
+    "fov": 40,
+    "to": [
+     0.3,
+     2.9,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "HOURS WAITING:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "7",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.896,
+   "dur": 5.22
+  },
+  {
+   "set": "room",
+   "text": "But at school, Biscuit was in *trouble.* The spelling bee. And Biscuit's only word... was *WOOF.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "desks",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "SPELLING BEE TODAY",
+    "wall": "#bfe0ff"
+   },
+   "crowd": {
+    "n": 12,
+    "area": [
+     -6,
+     6,
+     1,
+     5
+    ],
+    "anim": "idle",
+    "exprs": [
+     "neutral"
+    ],
+    "ry": 3.14
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": "milo",
+     "text": "W-O-O-F?",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "SPELLING BEE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "ROUND 1",
+     "slot": 0
+    }
+   ],
+   "vo": 4.984,
+   "dur": 5.3
+  },
+  {
+   "set": "street",
+   "text": "So Milo-the-dog did something no dog had ever done. He opened the back door... and *ran* *to* *school.*",
+   "actors": [],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "PIZZA",
+     "TOY SHOP",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -6,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ],
+     "tongue": true,
+     "walk": 1,
+     "wag": 24,
+     "to": [
+      8,
+      0,
+      1
+     ],
+     "toAt": 0.05,
+     "toEnd": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2,
+     "dur": 3,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     1,
+     4.4,
+     17
+    ],
+    "look": [
+     1,
+     2,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     1,
+     4.2,
+     15.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "SPELLING BEE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "ROUND 1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.662,
+   "dur": 5.98
+  },
+  {
+   "set": "room",
+   "text": "He hid under the teacher's desk. And for every letter, he tapped his paw. One tap, A. Two taps, B. Biscuit just *copied* *him.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      1.6,
+      0,
+      -2
+     ],
+     "anim": "talk",
+     "ry": -0.3,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "desks",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "SPELLING BEE TODAY",
+    "wall": "#bfe0ff"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.6,
+      0,
+      -3
+     ],
+     "rot": [
+      0,
+      -1.17,
+      0
+     ],
+     "tongue": true,
+     "s": 0.9
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -6,
+     6,
+     1,
+     5
+    ],
+    "anim": "idle",
+    "exprs": [
+     "neutral"
+    ],
+    "ry": 3.14
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.8,
+     "pos": [
+      -1.6,
+      3,
+      -3
+     ],
+     "text": "TAP TAP TAP",
+     "size": 34
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "SPELLING BEE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "ROUND 1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 7.372,
+   "dur": 7.69
+  },
+  {
+   "set": "room",
+   "text": "Last word. *FRIENDSHIP.* Ten letters. Biscuit spelled every single one. *Perfect.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "desks",
+     "board",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "SPELLING BEE TODAY",
+    "wall": "#bfe0ff"
+   },
+   "crowd": {
+    "n": 12,
+    "area": [
+     -6,
+     6,
+     1,
+     5
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "joy"
+    ],
+    "ry": 3.14
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.6
+    },
+    {
+     "type": "burst",
+     "at": 0.8,
+     "color": "#ffcd1f"
+    },
+    {
+     "type": "bubble",
+     "at": 0.2,
+     "pos": "milo",
+     "text": "F-R-I-E-N-D-S-H-I-P",
+     "size": 30
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "SPELLING BEE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "WINNER! \ud83c\udfc6",
+     "slot": 0
+    }
+   ],
+   "vo": 4.622,
+   "dur": 4.94
+  },
+  {
+   "set": "street",
+   "text": "That night, the blue moon came out one last time. Biscuit-Milo hugged Milo-the-dog. A real, squeezy *hug.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "ry": 0.5,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      1,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -2.37,
+      0
+     ],
+     "tongue": true,
+     "wag": 24
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,120,255,.18)"
+    },
+    {
+     "type": "hearts",
+     "at": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "HOURS SWAPPED:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "SPELLING BEE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "WINNER! \ud83c\udfc6",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.362,
+   "dur": 6.68
+  },
+  {
+   "set": "street",
+   "text": "*FLASH.* Milo was Milo. Biscuit was Biscuit. And Milo hugged him again. Way *tighter.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "ry": 0.5,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      1,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -2.37,
+      0
+     ],
+     "tongue": true,
+     "wag": 32
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.1,
+     "dur": 0.5,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "burst",
+     "at": 0.3,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "sparkle",
+     "at": 0.8
+    }
+   ],
+   "hud": [
+    {
+     "text": "SWAPPED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "BACK \u2713",
+     "slot": 0
+    }
+   ],
+   "vo": 4.958,
+   "dur": 5.28
+  },
+  {
+   "set": "street",
+   "text": "Now Milo walks Biscuit every day after school. Rain or shine. And he always, always comes home *on* *time.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -6,
+      0,
+      1
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "happy"
+     },
+     "to": [
+      4,
+      0,
+      1
+     ],
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -3.6,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ],
+     "tongue": true,
+     "walk": 1,
+     "wag": 24,
+     "to": [
+      6.4,
+      0,
+      1.4
+     ],
+     "toAt": 0,
+     "toEnd": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 2
+    }
+   ],
+   "hud": [
+    {
+     "text": "SWAPPED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "BACK \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.693,
+   "dur": 7.01
+  },
+  {
+   "set": "street",
+   "text": "Oh, and Biscuit got his sandwich. The moon was just *a* *little* *late.*",
+   "actors": [],
+   "setOpts": {
+    "time": "sunset",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "wag": 32,
+     "s": 1.4
+    },
+    {
+     "type": "sandwich",
+     "pos": [
+      0.2,
+      2.4,
+      2.6
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.5,
+     "y": 0.6,
+     "r": 130
+    }
+   ],
+   "cards": [
+    {
+     "text": "WISH GRANTED",
+     "at": 1.6,
+     "dur": 2,
+     "sub": "\ud83e\udd6a",
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     3.2,
+     9.4
+    ],
+    "look": [
+     0,
+     2.2,
+     1.6
+    ],
+    "fov": 40,
+    "to": [
+     0.3,
+     3,
+     8.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SWAPPED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "BACK \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.617,
+   "dur": 3.94
+  }
+ ]
+}

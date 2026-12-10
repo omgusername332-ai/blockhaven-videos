@@ -1,0 +1,1685 @@
+{
+ "title": "The Library Ghost",
+ "mood": "spooky",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "The old Blockhaven Library was the oldest building in town. And tonight, Pia was its newest *volunteer.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "lines": [
+      "BLOCKHAVEN",
+      "LIBRARY"
+     ],
+     "lift": 6.2,
+     "w": 7,
+     "h": 2.2,
+     "bg": "#6a4a7a",
+     "ink": "#fff6dc"
+    }
+   ],
+   "cards": [
+    {
+     "text": "BLOCKHAVEN LIBRARY",
+     "at": 0.2,
+     "dur": 1.8,
+     "sub": "EST. 1921"
+    }
+   ],
+   "vo": 6.366,
+   "dur": 6.69
+  },
+  {
+   "set": "room",
+   "text": "The librarian, Mrs. Hale, handed her a sheet of paper. Three rules. Read them *twice.*",
+   "actors": [
+    {
+     "char": "teacher",
+     "pos": [
+      -1.8,
+      0,
+      0.4
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "neutral"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.8,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "paper",
+     "at": 1.4,
+     "dur": 4,
+     "lines": [
+      "1. CLOSE BY 8 PM.",
+      "2. NEVER SHUSH THE BACK CORNER.",
+      "3. A BOOK ON THE FLOOR? LEAVE IT."
+     ],
+     "size": 28
+    }
+   ],
+   "vo": 5.088,
+   "dur": 5.41
+  },
+  {
+   "set": "room",
+   "text": "Rule two? Pia laughed. Who shushes a *corner?* Mrs. Hale didn't laugh. She just put on her coat and *left.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "pia"
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      3,
+      0,
+      -1
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "neutral"
+     },
+     "to": [
+      6,
+      0,
+      -1
+     ]
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 2.2
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     5,
+     9
+    ],
+    "look": [
+     1,
+     4,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     -0.4,
+     4.8,
+     8
+    ]
+   },
+   "autoShots": false,
+   "vo": 5.862,
+   "dur": 6.18
+  },
+  {
+   "set": "room",
+   "text": "At seven-thirty, Pia was stacking books when she heard it. Pages. *Turning.* From the back corner.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "book",
+     "pos": [
+      4,
+      0.1,
+      -3.5
+     ],
+     "title": "???"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "ring",
+     "at": 1.6,
+     "dur": 1.2,
+     "x": 0.78,
+     "y": 0.55,
+     "color": "#b0c4ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "0",
+     "slot": 0
+    }
+   ],
+   "vo": 5.268,
+   "dur": 5.59
+  },
+  {
+   "set": "room",
+   "text": "Hello? Nobody answered. The pages kept turning. Faster. Louder. So Pia did the one thing she wasn't supposed to do. *SHHH!*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": "pia",
+     "text": "SHHH!",
+     "size": 48
+    },
+    {
+     "type": "zoom",
+     "at": 2.6,
+     "dur": 0.8
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 8.243,
+   "dur": 8.56
+  },
+  {
+   "set": "room",
+   "text": "Every light in the library went *out.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "clock",
+     "rug"
+    ]
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.3,
+     "dur": 0.2,
+     "color": "#000"
+    },
+    {
+     "type": "tint",
+     "at": 0.4,
+     "color": "rgba(0,0,20,.45)"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 1.747,
+   "dur": 2.07
+  },
+  {
+   "set": "room",
+   "text": "Thump. A book hit the floor. Thump. *Another.* Rule three. Leave it. Leave it. LEAVE IT.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "book",
+     "pos": [
+      -2,
+      0.1,
+      2.2
+     ],
+     "title": "THUMP"
+    },
+    {
+     "type": "book",
+     "pos": [
+      2.4,
+      0.1,
+      2.6
+     ],
+     "title": "THUMP"
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.3,
+     "dur": 0.15
+    },
+    {
+     "type": "flash",
+     "at": 1.4,
+     "dur": 0.15
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "{n}",
+     "from": 0,
+     "to": 2,
+     "delay": 1,
+     "slot": 0
+    }
+   ],
+   "vo": 4.567,
+   "dur": 4.89
+  },
+  {
+   "set": "room",
+   "text": "Then a voice said, very politely... *Excuse* *me.* *I* *was* *reading.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0.6,
+      -2
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2,
+      0,
+      1.4
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "x": 0.7,
+     "y": 0.45,
+     "r": 120
+    },
+    {
+     "type": "bubble",
+     "at": 1.2,
+     "pos": "theo",
+     "text": "I was reading.",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "2",
+     "slot": 0
+    }
+   ],
+   "vo": 3.496,
+   "dur": 3.82
+  },
+  {
+   "set": "room",
+   "text": "He was a boy about her age. Old-fashioned clothes. And Pia could see the bookshelf *through* *him.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 170
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     4.6
+    ],
+    "look": [
+     0,
+     4.4,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     3.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "2",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.341,
+   "dur": 5.66
+  },
+  {
+   "set": "room",
+   "text": "I'm Theo, he said. I've been waiting for *one* *book.* Star Map, volume three. Somebody never brought it *back.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0.6,
+      -0.6
+     ],
+     "anim": "talk",
+     "ry": -0.6,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.4,
+     "pos": "theo",
+     "text": "STAR MAP vol. 3",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "2",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.135,
+   "dur": 6.46
+  },
+  {
+   "set": "room",
+   "text": "Pia pulled the old card file. Star Map, volume three. Checked out... *nineteen* *sixty-two.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "lines": [
+      "STAR MAP  vol. 3",
+      "OUT: JUNE 1962",
+      "BACK: \u2014\u2014\u2014"
+     ],
+     "lift": 3.4,
+     "w": 2.4,
+     "h": 1.9,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 1.4,
+     "dur": 1.4,
+     "x": 0.5,
+     "y": 0.6,
+     "color": "#ff3b3b"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8.4
+    ],
+    "look": [
+     0,
+     4.4,
+     1.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     7.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "OVERDUE:",
+     "at": 0,
+     "bg": "#c0283a",
+     "val": "{n} YEARS",
+     "from": 0,
+     "to": 62,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 5.538,
+   "dur": 5.86
+  },
+  {
+   "set": "room",
+   "text": "And the name on the card, in wobbly kid handwriting, was... *G.* *Gus.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "lines": [
+      "STAR MAP  vol. 3",
+      "OUT: JUNE 1962",
+      "BY: GUS, AGE 9"
+     ],
+     "lift": 3.4,
+     "w": 2.4,
+     "h": 1.9,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1
+    }
+   ],
+   "cards": [
+    {
+     "text": "BORROWED BY:",
+     "at": 0.6,
+     "dur": 2,
+     "sub": "GUS, AGE 9",
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     7.6
+    ],
+    "look": [
+     0,
+     4.4,
+     1.2
+    ],
+    "fov": 40
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "OVERDUE:",
+     "at": 0,
+     "bg": "#c0283a",
+     "val": "62 YEARS",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.08,
+   "dur": 4.4
+  },
+  {
+   "set": "street",
+   "text": "Grandpa *Gus?* The bird man? Pia ran all the way to his house in the *dark.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -6,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      8,
+      0,
+      1
+     ],
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2,
+     "dur": 2,
+     "dir": "h"
+    }
+   ],
+   "hud": [
+    {
+     "text": "OVERDUE:",
+     "at": 0,
+     "bg": "#c0283a",
+     "val": "62 YEARS",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.444,
+   "dur": 4.76
+  },
+  {
+   "set": "room",
+   "text": "Gus went very quiet when she said the name. Theo, he whispered. Theo was my *best* *friend.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      1.6,
+      0,
+      0.4
+     ],
+     "anim": "sit",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1.8,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant"
+    ],
+    "time": "night"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "OVERDUE:",
+     "at": 0,
+     "bg": "#c0283a",
+     "val": "62 YEARS",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.311,
+   "dur": 5.63
+  },
+  {
+   "set": "room",
+   "text": "We read Star Map together every day. Then Theo got sick... and he never got to read the *ending.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug"
+    ],
+    "night": true
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(80,110,200,.18)"
+    }
+   ],
+   "hud": [
+    {
+     "text": "OVERDUE:",
+     "at": 0,
+     "bg": "#c0283a",
+     "val": "62 YEARS",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.642,
+   "dur": 5.96
+  },
+  {
+   "set": "room",
+   "text": "I couldn't read it without him. So I hid it. For sixty-two *years.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "sad"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "shelf",
+     "lamp",
+     "frames"
+    ],
+    "night": true
+   },
+   "props": [
+    {
+     "type": "book",
+     "pos": [
+      0,
+      3.2,
+      2.2
+     ],
+     "title": "STAR MAP 3",
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 1,
+     "x": 0.5,
+     "y": 0.62,
+     "r": 110
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     8
+    ],
+    "look": [
+     0,
+     4,
+     1.2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.6,
+     7
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "OVERDUE:",
+     "at": 0,
+     "bg": "#c0283a",
+     "val": "62 YEARS",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.318,
+   "dur": 3.64
+  },
+  {
+   "set": "room",
+   "text": "At midnight, Gus walked into the library for the first time since he was *nine.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -3,
+      0,
+      2
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -5,
+      0,
+      2.6
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      -2.4,
+      0,
+      2.2
+     ],
+     "id": "pia"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0.6,
+      -2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "2",
+     "slot": 0
+    }
+   ],
+   "vo": 3.94,
+   "dur": 4.26
+  },
+  {
+   "set": "room",
+   "text": "Hi Theo. Sorry I'm late. Then Gus sat down in the back corner... and read the last chapter *out* *loud.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.8,
+      0.3,
+      0.2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "book",
+     "pos": [
+      -1.4,
+      3.6,
+      1.4
+     ],
+     "title": "STAR MAP 3"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.62,
+     "y": 0.45,
+     "r": 170
+    },
+    {
+     "type": "hearts",
+     "at": 2.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#6a4a7a",
+     "val": "2",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.38,
+   "dur": 6.7
+  },
+  {
+   "set": "room",
+   "text": "Every book on the floor floated back to its shelf. The lights came on. And Theo was *smiling.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.2,
+     "color": "#b0c4ff"
+    },
+    {
+     "type": "sparkle",
+     "at": 0,
+     "x": 0.5,
+     "y": 0.42,
+     "r": 200
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 2,
+     "to": 0,
+     "delay": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 5.523,
+   "dur": 5.84
+  },
+  {
+   "set": "room",
+   "text": "Best ending ever, Theo said. Thanks for coming back, Gus. Then he waved... and faded into the *starlight.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0.6,
+      0
+     ],
+     "anim": "wave",
+     "ry": -0.4,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "anim": "wave",
+     "ry": 0.5,
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0,
+     "x": 0.6,
+     "y": 0.42,
+     "r": 170
+    },
+    {
+     "type": "flash",
+     "at": 3.4,
+     "dur": 0.6,
+     "color": "#dfe8ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "BOOKS ON FLOOR:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0",
+     "delay": 0.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.676,
+   "dur": 6.0
+  },
+  {
+   "set": "room",
+   "text": "Pia stamped the card. Returned. Sixty-two years late. No fine.",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "lines": [
+      "STAR MAP  vol. 3",
+      "OUT: JUNE 1962",
+      "BACK: TODAY \u2713"
+     ],
+     "lift": 3.4,
+     "w": 2.4,
+     "h": 1.9,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 0.6
+    },
+    {
+     "type": "confetti",
+     "at": 0.8
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8.4
+    ],
+    "look": [
+     0,
+     4.4,
+     1.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     7.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "STATUS:",
+     "at": 0.6,
+     "bg": "#3ecf6e",
+     "val": "RETURNED \u2713",
+     "slot": 0
+    }
+   ],
+   "vo": 3.759,
+   "dur": 4.08
+  },
+  {
+   "set": "room",
+   "text": "The next morning, there was a book on the front desk that nobody had ever seen before. Star Map, volume *four.*",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "lines": [
+      "STAR MAP  vol. 4",
+      "(NEVER PRINTED)",
+      "FOR: GUS"
+     ],
+     "lift": 3.4,
+     "w": 2.4,
+     "h": 1.9,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.6,
+     "r": 130
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8.4
+    ],
+    "look": [
+     0,
+     4.4,
+     1.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     7.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "STATUS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "RETURNED \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.676,
+   "dur": 7.0
+  },
+  {
+   "set": "room",
+   "text": "Inside, in wobbly handwriting, it said: *Your* *turn* *to* *wait,* *Gus.* *No* *rush.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "cry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      2.4,
+      0,
+      1.4
+     ],
+     "anim": "cheer",
+     "ry": -0.4,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "pia"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#6a4a7a",
+    "floor": "#7a4a32",
+    "furniture": [
+     "shelf",
+     "desk",
+     "lamp",
+     "clock",
+     "rug",
+     "frames"
+    ]
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 1.2
+    }
+   ],
+   "cards": [
+    {
+     "text": "YOUR TURN, GUS.",
+     "at": 0.4,
+     "dur": 3,
+     "sub": "NO RUSH. \u2014 T.",
+     "color": "#b0c4ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "STATUS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "RETURNED \u2713",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.589,
+   "dur": 4.91
+  }
+ ]
+}

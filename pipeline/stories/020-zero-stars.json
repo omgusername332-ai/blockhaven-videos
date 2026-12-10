@@ -1,0 +1,3532 @@
+{
+ "title": "The Kid With Zero Stars",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In Blockhaven, every kid has a number over their head. It counts their *stars.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "to": [
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      3.5,
+      0,
+      0.5
+     ],
+     "anim": "wave",
+     "ry": -0.4,
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "setOpts": {
+    "welcome": [
+     0,
+     -1.6
+    ]
+   },
+   "crowd": {
+    "n": 8,
+    "area": [
+     -14,
+     14,
+     -2.5,
+     1.5
+    ],
+    "anim": "walk",
+    "ry": 1.57,
+    "to": [
+     4,
+     0
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     5,
+     22
+    ],
+    "look": [
+     0,
+     3.6,
+     -1.6
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     17
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MILO:",
+     "at": 0.45,
+     "bg": "#3a8bff",
+     "val": "41 \u2605",
+     "slot": 0
+    }
+   ],
+   "vo": 4.584,
+   "dur": 4.9
+  },
+  {
+   "set": "street",
+   "text": "Help a shop, earn a star. *Ding.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3,
+      0,
+      0.5
+     ],
+     "anim": "talk",
+     "ry": -0.7,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#ff9ec1",
+      "hairType": "bun",
+      "hair": "#8a4a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -1.6,
+      2.6,
+      1.8
+     ],
+     "s": 1.2
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -16,
+     16,
+     -3,
+     1.6
+    ],
+    "anim": "walk",
+    "ry": -1.57,
+    "to": [
+     -4,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.55,
+     "dur": 1.6,
+     "on": "milo"
+    }
+   ],
+   "hud": [
+    {
+     "text": "MILO:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n} \u2605",
+     "from": 41,
+     "to": 42,
+     "delay": 2.2,
+     "slot": 0
+    }
+   ],
+   "vo": 1.789,
+   "dur": 2.11
+  },
+  {
+   "set": "street",
+   "text": "Rex had nine hundred ninety-nine. And he never let anyone *forget* it.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "theme": "festival"
+   },
+   "crowd": {
+    "n": 14,
+    "area": [
+     -9,
+     9,
+     -2.8,
+     3.8
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.6
+    ],
+    "exprs": [
+     "love",
+     "star",
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.1,
+     "dur": 2.2,
+     "on": "bully",
+     "dy": 3
+    }
+   ],
+   "hud": [
+    {
+     "text": "REX:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n} \u2605",
+     "from": 900,
+     "to": 999,
+     "count": 1.4,
+     "slot": 0
+    }
+   ],
+   "vo": 3.836,
+   "dur": 4.16
+  },
+  {
+   "set": "street",
+   "text": "And then there was Sam. Sam had *zero.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -14,
+     14,
+     -2.8,
+     2
+    ],
+    "anim": "walk",
+    "ry": 1.57,
+    "to": [
+     3,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0.4,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0
+    }
+   ],
+   "vo": 2.076,
+   "dur": 2.4
+  },
+  {
+   "set": "street",
+   "text": "Not because he didn't try. Sam tried *everything.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      0.6
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      3,
+      0,
+      0.6
+     ],
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "cards": [
+    {
+     "text": "ATTEMPT #1",
+     "at": 0.15,
+     "dur": 2.2,
+     "sub": "THE BAKERY"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.691,
+   "dur": 3.01
+  },
+  {
+   "set": "street",
+   "text": "At the bakery, he carried a giant cake... and *sneezed.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "sam",
+     "animAt": [
+      [
+       2.8,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3.2,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "hairType": "bun",
+      "hair": "#3a2a20"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "cake",
+     "pos": [
+      0,
+      2.6,
+      2.1
+     ],
+     "scale": 1.3
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.82,
+     "dur": 0.3
+    }
+   ],
+   "shake": 0,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FAILS:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 3.2,
+     "slot": 1
+    }
+   ],
+   "vo": 3.071,
+   "dur": 3.39
+  },
+  {
+   "set": "street",
+   "text": "Twelve customers. Covered in frosting.",
+   "actors": [],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -2,
+      0.2,
+      2.5
+     ],
+     "w": 3,
+     "h": 0.4,
+     "d": 2,
+     "color": "#ffb3d0"
+    },
+    {
+     "type": "box",
+     "pos": [
+      3,
+      0.2,
+      1
+     ],
+     "w": 2,
+     "h": 0.3,
+     "d": 2,
+     "color": "#ffffff"
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -7,
+     7,
+     -2,
+     3
+    ],
+    "anim": "shock",
+    "exprs": [
+     "shock",
+     "angry",
+     "cry"
+    ],
+    "ry": 0,
+    "look": {}
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "#ff6fa8",
+     "s": 0.12
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     15
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5,
+     12
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FAILS:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1",
+     "delay": 3.2,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.096,
+   "dur": 2.42
+  },
+  {
+   "set": "street",
+   "text": "At the ice cream shop, he pulled the wrong lever. It would *not* stop.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "ICE CREAM",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -3,
+      0.5,
+      -0.5
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#ffd6e8",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2,
+      0.9,
+      0.19999999999999996
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#fff6d6",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.2,
+      0.5,
+      0.8999999999999999
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#c9f2ff",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.4,
+      0.9,
+      -0.5
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#ffd6e8",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.2,
+      0.5,
+      0.19999999999999996
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#fff6d6",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      3.1,
+      0.9,
+      0.8999999999999999
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#c9f2ff",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.6,
+      0.5,
+      -0.5
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#ffd6e8",
+     "hop": 3
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.8,
+      0.9,
+      0.19999999999999996
+     ],
+     "w": 1.2,
+     "h": 1,
+     "d": 1.2,
+     "color": "#fff6d6",
+     "hop": 3
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2
+    }
+   ],
+   "cards": [
+    {
+     "text": "ATTEMPT #2",
+     "at": 0,
+     "dur": 1.5,
+     "sub": "ICE CREAM"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FAILS:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}",
+     "from": 1,
+     "to": 2,
+     "delay": 2.4,
+     "slot": 1
+    }
+   ],
+   "vo": 3.62,
+   "dur": 3.94
+  },
+  {
+   "set": "street",
+   "text": "At the post office, the wind stole two hundred letters. Rex filmed *everything.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.5,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      3.5,
+      0,
+      1.4
+     ],
+     "anim": "laugh",
+     "ry": -0.7,
+     "face": {
+      "expr": "evil"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      -1.0,
+      3.0,
+      1
+     ],
+     "to": [
+      -6.0,
+      7,
+      -2
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -0.4,
+      3.5,
+      1
+     ],
+     "to": [
+      -4.2,
+      8,
+      -3
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.19999999999999996,
+      4.0,
+      1
+     ],
+     "to": [
+      -2.4,
+      9,
+      -4
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.7999999999999998,
+      3.0,
+      1
+     ],
+     "to": [
+      -0.5999999999999996,
+      10,
+      -2
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      1.4,
+      3.5,
+      1
+     ],
+     "to": [
+      1.2000000000000002,
+      7,
+      -3
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -1.0,
+      4.0,
+      1
+     ],
+     "to": [
+      3.0,
+      8,
+      -4
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -0.4,
+      3.0,
+      1
+     ],
+     "to": [
+      4.800000000000001,
+      9,
+      -2
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.19999999999999996,
+      3.5,
+      1
+     ],
+     "to": [
+      6.6,
+      10,
+      -3
+     ],
+     "spin": 4
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.7999999999999998,
+      4.0,
+      1
+     ],
+     "to": [
+      8.4,
+      7,
+      -4
+     ],
+     "spin": 4
+    },
+    {
+     "type": "phone",
+     "pos": [
+      2.9,
+      3.6,
+      2.1
+     ],
+     "rot": [
+      0,
+      -0.7,
+      0
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "ATTEMPT #3",
+     "at": 0,
+     "dur": 1.5,
+     "sub": "THE MAIL"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FAILS:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}",
+     "from": 2,
+     "to": 3,
+     "delay": 2.0,
+     "slot": 1
+    }
+   ],
+   "vo": 4.239,
+   "dur": 4.56
+  },
+  {
+   "set": "street",
+   "text": "He called it Zero Stars Sam. Four thousand likes by dinner.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "tv",
+     "pos": [
+      0,
+      7.4,
+      -5.6
+     ],
+     "lines": [
+      "ZERO STARS SAM",
+      "\u2665 4,000"
+     ],
+     "bg": "#ff3b6b"
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -8,
+     8,
+     -2.6,
+     3.4
+    ],
+    "anim": "laugh",
+    "lookAt": [
+     0,
+     0.6
+    ],
+    "exprs": [
+     "laughcry",
+     "joy"
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "LIKES:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}",
+     "from": 0,
+     "to": 4000,
+     "count": 2.4,
+     "pos": "top2",
+     "slot": 2
+    }
+   ],
+   "vo": 3.557,
+   "dur": 3.88
+  },
+  {
+   "set": "room",
+   "text": "That night, Sam didn't cry. He stared at the ceiling... and made a *plan.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.55,
+      0
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "sam",
+     "animAt": [
+      [
+       3.2,
+       "sleep",
+       {
+        "expr": "smug"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     },
+     "noClose": true
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "desk",
+     "poster",
+     "rug",
+     "lamp"
+    ],
+    "blanket": "#ff8a3d",
+    "wall": "#9fb8e0"
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "bulb",
+     "pos": [
+      -3.4,
+      3.8,
+      -3.6
+     ],
+     "at": 0.75
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -4.5,
+     8.2,
+     -1.6
+    ],
+    "look": [
+     -4.5,
+     2,
+     -4.4
+    ],
+    "fov": 40,
+    "to": [
+     -4.5,
+     7.2,
+     -2.4
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.638,
+   "dur": 3.96
+  },
+  {
+   "set": "street",
+   "text": "Then something *strange* started happening in Blockhaven.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.5,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.5,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "ry": -0.3,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "welcome": [
+     0,
+     -2.2
+    ],
+    "time": "morning"
+   },
+   "crowd": {
+    "n": 6,
+    "area": [
+     -12,
+     12,
+     -1,
+     2
+    ],
+    "anim": "idle",
+    "lookAt": [
+     0,
+     -2.2
+    ],
+    "exprs": [
+     "shock"
+    ]
+   },
+   "cards": [
+    {
+     "text": "THE NEXT MORNING",
+     "at": 0.05,
+     "dur": 1.8
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.739,
+   "dur": 3.06
+  },
+  {
+   "set": "street",
+   "text": "The faded welcome sign? Freshly painted. Bright *yellow.*",
+   "actors": [],
+   "setOpts": {
+    "welcome": [
+     0,
+     -1.2
+    ]
+   },
+   "props": [
+    {
+     "type": "sparkles",
+     "pos": [
+      0,
+      1.5,
+      -0.8
+     ],
+     "r": 3.5,
+     "color": "#fff27a"
+    },
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      3.2,
+      -2.4
+     ],
+     "s": 18,
+     "o": 0.55
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -9,
+     9,
+     1,
+     3
+    ],
+    "anim": "point",
+    "lookAt": [
+     0,
+     -1.2
+    ],
+    "exprs": [
+     "shock",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "on": null,
+     "x": 0.5,
+     "y": 0.38,
+     "r": 260
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     19
+    ],
+    "look": [
+     0,
+     3.4,
+     -1.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4,
+     15
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 1.8,
+     "slot": 1
+    }
+   ],
+   "vo": 3.207,
+   "dur": 3.53
+  },
+  {
+   "set": "park",
+   "text": "The broken swings? Fixed. Gus's wobbly fence? *Fixed.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -18,
+      0,
+      -4
+     ],
+     "anim": "shock",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -21,
+      0,
+      -6.5
+     ],
+     "anim": "cheer",
+     "ry": 0.3,
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.2,
+     "x": 0.35,
+     "y": 0.45,
+     "r": 200
+    }
+   ],
+   "cam": {
+    "from": [
+     -15,
+     5,
+     9
+    ],
+    "look": [
+     -20,
+     3,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     -16.5,
+     4.6,
+     6.5
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 1,
+     "to": 3,
+     "delay": 1.0,
+     "count": 2.0,
+     "slot": 1
+    }
+   ],
+   "vo": 3.043,
+   "dur": 3.36
+  },
+  {
+   "set": "street",
+   "text": "The fountain that hadn't worked in fifty years? *Splashing.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -3.4,
+      0,
+      1.2
+     ],
+     "anim": "cheer",
+     "ry": 0.5,
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sparkles",
+     "pos": [
+      0,
+      2.5,
+      -1
+     ],
+     "r": 3,
+     "color": "#bfe9ff"
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "area": [
+     -12,
+     12,
+     -3,
+     -1
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     -1
+    ],
+    "exprs": [
+     "star",
+     "happy",
+     "love"
+    ],
+    "clearW": 4.5
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.3,
+     "dur": 1.8,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 3,
+     "to": 4,
+     "delay": 1.6,
+     "slot": 1
+    }
+   ],
+   "vo": 2.934,
+   "dur": 3.25
+  },
+  {
+   "set": "street",
+   "text": "Every morning, something new. And *nobody* knew who did it.",
+   "actors": [],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "crowd": {
+    "n": 18,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     4.5
+    ],
+    "anim": "idle",
+    "lookAt": [
+     0,
+     8
+    ],
+    "exprs": [
+     "worried",
+     "shock",
+     "neutral"
+    ],
+    "icon": "?"
+   },
+   "cam": {
+    "from": [
+     0,
+     7,
+     18
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     6,
+     14
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 4,
+     "to": 9,
+     "delay": 0.4,
+     "count": 3,
+     "slot": 1
+    }
+   ],
+   "vo": 2.775,
+   "dur": 3.09
+  },
+  {
+   "set": "room",
+   "text": "The news called them *The* *Night* *Fixer.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.5,
+      0.5,
+      0.5
+     ],
+     "anim": "sit",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      1.5,
+      0,
+      0.5
+     ],
+     "anim": "shock",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant",
+     "frames"
+    ],
+    "tvX": 0,
+    "tvLines": [
+     "WHO IS THE",
+     "NIGHT FIXER?"
+    ],
+    "sofaZ": 1.2,
+    "wall": "#ffe2b8"
+   },
+   "cards": [
+    {
+     "text": "THE NIGHT FIXER",
+     "at": 0.6,
+     "dur": 2.4,
+     "color": "#e9ff4f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     -1.5
+    ],
+    "look": [
+     0,
+     4.4,
+     -5.8
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     5.4,
+     -2.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "9",
+     "delay": 0.4,
+     "count": 3,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 1.689,
+   "dur": 2.01
+  },
+  {
+   "set": "street",
+   "text": "Pia wanted answers. At midnight, she hid behind the mailbox.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -3.6,
+      0,
+      -1.9
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "toTime": "night",
+    "timeEnd": 0.7
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.4
+    }
+   ],
+   "cards": [
+    {
+     "text": "11:59 PM",
+     "at": 0.75,
+     "dur": 1.6,
+     "band": false,
+     "y": 0.22
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     4.2,
+     9
+    ],
+    "look": [
+     -3.4,
+     3,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     -2,
+     3.8,
+     6
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "9",
+     "delay": 0.4,
+     "count": 3,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.618,
+   "dur": 3.94
+  },
+  {
+   "set": "street",
+   "text": "At two A.M., a hooded figure appeared. Toolbox. *Flashlight.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      7,
+      0,
+      1.2
+     ],
+     "anim": "walk",
+     "ry": -2.4,
+     "to": [
+      2.5,
+      0,
+      -1.8
+     ],
+     "id": "hood",
+     "look": {
+      "shirt": "#2a2a3a",
+      "hood": "#1d1d2a",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#2a2a3a"
+     },
+     "noClose": true
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -3.6,
+      0,
+      -1.9
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      7.6,
+      2.2,
+      1.8
+     ],
+     "to": [
+      3.1,
+      2.2,
+      -1.2
+     ],
+     "r": 0.25,
+     "color": "#fff2b0",
+     "i": 26
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -5,
+     3.4,
+     4
+    ],
+    "look": [
+     4.5,
+     3,
+     -0.5
+    ],
+    "fov": 42,
+    "to": [
+     -4.6,
+     3.6,
+     3.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "9",
+     "delay": 0.4,
+     "count": 3,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.139,
+   "dur": 3.46
+  },
+  {
+   "set": "street",
+   "text": "She followed. But around the corner... *gone.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -2,
+      0,
+      0.8
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      1.5,
+      0,
+      0.8
+     ],
+     "animAt": [
+      [
+       2.6,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "PIZZA",
+     "TOY SHOP",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "?",
+     "pos": [
+      1.5,
+      6,
+      0.8
+     ],
+     "at": 0.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MYSTERY FIXES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "9",
+     "delay": 0.4,
+     "count": 3,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.247,
+   "dur": 2.57
+  },
+  {
+   "set": "street",
+   "text": "Then came the festival. Whoever helped the town most wins the *Golden* *Star.*",
+   "actors": [],
+   "setOpts": {
+    "time": "dusk",
+    "theme": "festival",
+    "plaza": [
+     0,
+     -1
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -13,
+     13,
+     -2.6,
+     3
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "happy",
+     "star",
+     "joy",
+     "love"
+    ],
+    "lookAt": [
+     0,
+     -1
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.1
+    }
+   ],
+   "cards": [
+    {
+     "text": "GOLDEN STAR FESTIVAL",
+     "at": 0.12,
+     "dur": 2.4,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9,
+     22
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     7,
+     17
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.274,
+   "dur": 4.59
+  },
+  {
+   "set": "stage",
+   "text": "Will the Night Fixer please step forward? the mayor asked.",
+   "actors": [
+    {
+     "char": "teacher",
+     "pos": [
+      0,
+      1.2,
+      -5
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "mayor",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true
+   },
+   "props": [
+    {
+     "type": "trophy",
+     "pos": [
+      2.2,
+      1.2,
+      -5
+     ],
+     "scale": 1.4,
+     "spin": 1
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "neutral"
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     20
+    ],
+    "look": [
+     0,
+     3.6,
+     -5
+    ],
+    "fov": 36,
+    "to": [
+     0,
+     5.2,
+     15
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.97,
+   "dur": 3.29
+  },
+  {
+   "set": "stage",
+   "text": "Nobody moved. Then Rex walked on stage. It was *me,* he said.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1,
+      1.2,
+      -4.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      2,
+      1.2,
+      -5
+     ],
+     "anim": "shock",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "shock",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.55,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.602,
+   "dur": 3.92
+  },
+  {
+   "set": "stage",
+   "text": "The crowd went *wild.* Rex's counter climbed.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      1.2,
+      -4.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "evil"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     2.6,
+     2
+    ],
+    "look": [
+     0,
+     5.4,
+     -4.6
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     2.8,
+     0.5
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "REX:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n} \u2605",
+     "from": 999,
+     "to": 1150,
+     "count": 2.5,
+     "slot": 0
+    }
+   ],
+   "vo": 2.869,
+   "dur": 3.19
+  },
+  {
+   "set": "stage",
+   "text": "In the back, Sam said nothing. He just looked at his yellow-stained *sneakers.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      12.8,
+      0,
+      8
+     ],
+     "anim": "sad",
+     "ry": -0.3,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true
+   },
+   "crowd": {
+    "n": 18,
+    "area": [
+     -11,
+     11,
+     3.2,
+     8.4
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "happy"
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       10,
+       5.2,
+       18
+      ],
+      "look": [
+       12.8,
+       3.6,
+       8
+      ],
+      "fov": 40,
+      "to": [
+       10.6,
+       5,
+       15.5
+      ]
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       12.0,
+       4.9,
+       13.4
+      ],
+      "look": [
+       12.8,
+       4.4,
+       8
+      ],
+      "fov": 40,
+      "to": [
+       12.2,
+       4.8,
+       12.6
+      ]
+     }
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0
+    }
+   ],
+   "vo": 4.107,
+   "dur": 4.43
+  },
+  {
+   "set": "stage",
+   "text": "Then the festival lights *died.* Every single one.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      1.2,
+      -4.6
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true,
+    "lightsN": 0.05,
+    "bg": "#05030a",
+    "spots": []
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "scared",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "scared"
+    ]
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0,
+     "dur": 0.25,
+     "color": "#000"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     14
+    ],
+    "look": [
+     0,
+     3.5,
+     -4.6
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.6,
+     11
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.739,
+   "dur": 3.06
+  },
+  {
+   "set": "stage",
+   "text": "Night Fixer, fix it! Rex froze. He didn't even know where the fuse box *was.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      1.2,
+      -4.6
+     ],
+     "anim": "scared",
+     "ry": -0.3,
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      2.4,
+      1.2,
+      -5
+     ],
+     "anim": "point",
+     "ry": -0.9,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true,
+    "lightsN": 0.15,
+    "bg": "#05030a",
+    "spots": []
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      0.8,
+      7.4,
+      -4.6
+     ],
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.463,
+   "dur": 4.78
+  },
+  {
+   "set": "stage",
+   "text": "Sam stood up. Walked to the panel. Two wires. One *twist.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      6,
+      0,
+      3
+     ],
+     "anim": "walk",
+     "ry": -2.6,
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      8.6,
+      0,
+      -1.2
+     ],
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true,
+    "lightsN": 0.15,
+    "bg": "#05030a",
+    "spots": []
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      9.6,
+      2.6,
+      -2
+     ],
+     "w": 1.4,
+     "h": 2,
+     "d": 0.4,
+     "color": "#555566"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      9.6,
+      2.8,
+      -1.7
+     ],
+     "r": 0.15,
+     "color": "#ffcd1f",
+     "i": 8
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     1,
+     5,
+     16
+    ],
+    "look": [
+     8,
+     3,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     2,
+     4.8,
+     14
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.996,
+   "dur": 3.32
+  },
+  {
+   "set": "street",
+   "text": "*Click.* Every light in Blockhaven came on at once.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      3.5,
+      -0.5
+     ],
+     "s": 20
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     5
+    ],
+    "anim": "shock",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "shock",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0,
+     "dur": 0.45
+    },
+    {
+     "type": "burst",
+     "at": 0.05,
+     "dur": 2.2,
+     "on": "sam",
+     "dy": 4
+    },
+    {
+     "type": "sparkle",
+     "at": 0.1
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.5,
+     11
+    ],
+    "look": [
+     0,
+     4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.4,
+     8.5
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.667,
+   "dur": 2.99
+  },
+  {
+   "set": "street",
+   "text": "Pia saw it. A flashlight in his pocket. Yellow paint on his shoes. It's *him.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": 0.5,
+     "face": {
+      "expr": "star"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.8,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      2.4,
+      0.3,
+      1.2
+     ],
+     "r": 0.25,
+     "color": "#ffcd1f",
+     "i": 14
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     4
+    ],
+    "anim": "idle",
+    "lookAt": [
+     1.8,
+     0.6
+    ],
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.75,
+     "dur": 1.2,
+     "on": "sam",
+     "dy": 2
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.262,
+   "dur": 4.58
+  },
+  {
+   "set": "street",
+   "text": "Sam was the Night *Fixer.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -3,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "love"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      3,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "star"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 14,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.6
+    ],
+    "exprs": [
+     "star",
+     "love"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0,
+     "on": "sam"
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE NIGHT FIXER",
+     "at": 0.45,
+     "dur": 2,
+     "color": "#e9ff4f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "0 \u2605",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 1.295,
+   "dur": 1.62
+  },
+  {
+   "set": "stage",
+   "text": "Rex's counter dropped to zero. Fair is *fair.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      1.2,
+      -4.6
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "GOLDEN STAR",
+    "seats": true
+   },
+   "crowd": {
+    "n": 14,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "angry"
+    ]
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "#3a4aff",
+     "s": 0.12
+    }
+   ],
+   "hud": [
+    {
+     "text": "REX:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n} \u2605",
+     "from": 1150,
+     "to": 0,
+     "count": 1.6,
+     "delay": 1.2,
+     "slot": 0
+    }
+   ],
+   "vo": 2.736,
+   "dur": 3.06
+  },
+  {
+   "set": "street",
+   "text": "Grandpa Gus gave Sam a star. Then Milo. Then Pia.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -2.6,
+      0,
+      0.9
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.6,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "ry": -0.6,
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      4.6,
+      0,
+      1.6
+     ],
+     "anim": "cheer",
+     "ry": -0.7,
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.2,
+     "on": "sam"
+    }
+   ],
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n} \u2605",
+     "from": 0,
+     "to": 3,
+     "count": 2.6,
+     "delay": 0.8,
+     "slot": 0
+    }
+   ],
+   "vo": 3.447,
+   "dur": 3.77
+  },
+  {
+   "set": "street",
+   "text": "Then the baker. The mail lady. The *whole* town lined up.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      0.4
+     ],
+     "anim": "laughcry",
+     "ry": 0.9,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "shops": [
+     "BAKERY",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "ICE CREAM",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 24,
+    "area": [
+     -2,
+     14,
+     -2.4,
+     4.6
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     -4,
+     0.4
+    ],
+    "exprs": [
+     "happy",
+     "love",
+     "star",
+     "joy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "r": 300
+    }
+   ],
+   "cam": {
+    "from": [
+     -7,
+     6,
+     14
+    ],
+    "look": [
+     3,
+     3,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     -6,
+     5.4,
+     11
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n} \u2605",
+     "from": 3,
+     "to": 640,
+     "count": 3.5,
+     "delay": 0.3,
+     "slot": 0
+    }
+   ],
+   "vo": 3.085,
+   "dur": 3.41
+  },
+  {
+   "set": "street",
+   "text": "By midnight: twelve hundred and four stars. The exact population of *Blockhaven.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "welcome": [
+     0,
+     -1.8
+    ],
+    "theme": "festival"
+   },
+   "props": [
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      4,
+      -1.2
+     ],
+     "s": 22,
+     "o": 0.6
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -13,
+     13,
+     -1,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "happy",
+     "love",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "burst",
+     "at": 0.55,
+     "on": "sam",
+     "dy": 4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     14
+    ],
+    "look": [
+     0,
+     4.4,
+     -1.8
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.4,
+     10.5
+    ]
+   },
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n} \u2605",
+     "from": 640,
+     "to": 1204,
+     "count": 3.2,
+     "delay": 0.2,
+     "size": 46,
+     "slot": 0
+    }
+   ],
+   "vo": 5.055,
+   "dur": 5.38
+  },
+  {
+   "set": "street",
+   "text": "The kid with zero stars had been lighting up the whole town all *along.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "shoes": "#ffcd1f",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "festival",
+    "plaza": [
+     0,
+     -2.2
+    ],
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "trophy",
+     "pos": [
+      0,
+      5.6,
+      1.2
+     ],
+     "spin": 1.2,
+     "scale": 0.9
+    },
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      4,
+      -0.6
+     ],
+     "s": 16
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0
+    },
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.2,
+     9
+    ],
+    "look": [
+     0,
+     4.6,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.4,
+     7
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SAM:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1204 \u2605",
+     "count": 3.2,
+     "delay": 0.2,
+     "size": 46,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.695,
+   "dur": 4.02
+  }
+ ]
+}

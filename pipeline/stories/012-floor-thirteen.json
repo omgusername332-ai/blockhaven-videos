@@ -1,0 +1,487 @@
+{
+ "title": "The Elevator With a 13th Floor",
+ "mood": "spooky",
+ "scenes": [
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Sam's mom worked on floor twelve of the tallest building downtown. Sam had ridden that elevator a hundred times. It only had *twelve* buttons.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "ry": 3.14,
+     "anim": "idle"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "area": [
+     -9,
+     9,
+     -3.5,
+     -2
+    ],
+    "anim": "walk",
+    "to": [
+     3,
+     0
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     2.2,
+     10
+    ],
+    "to": [
+     0,
+     2.6,
+     8
+    ],
+    "look": [
+     0,
+     9,
+     -20
+    ],
+    "lookTo": [
+     0,
+     12,
+     -30
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#9a9fb0",
+    "floor": "#6a6e7a",
+    "furniture": [],
+    "bg": "#20202a"
+   },
+   "text": "But one evening, waiting for her alone, Sam noticed something new. Right at the very top of the panel. A button glowing red. *Thirteen.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ry": 0.9,
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "panel",
+     "pos": [
+      2.6,
+      4.2,
+      -5.88
+     ],
+     "n": 13,
+     "red": true
+    },
+    {
+     "type": "door",
+     "pos": [
+      -1.4,
+      2.2,
+      -5.85
+     ]
+    },
+    {
+     "type": "door",
+     "pos": [
+      0.85,
+      2.2,
+      -5.85
+     ]
+    },
+    {
+     "type": "icon",
+     "icon": "?",
+     "pos": [
+      0,
+      6.3,
+      0
+     ],
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     -1.5,
+     5,
+     7
+    ],
+    "to": [
+     -0.6,
+     4.8,
+     5
+    ],
+    "look": [
+     1.4,
+     4,
+     -3.5
+    ],
+    "lookTo": [
+     2.2,
+     4.2,
+     -5
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#9a9fb0",
+    "floor": "#6a6e7a",
+    "furniture": [],
+    "bg": "#20202a"
+   },
+   "text": "Every part of him said don't. He pressed it *anyway.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      1.6,
+      0,
+      -4
+     ],
+     "ry": 0.5,
+     "anim": "point",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "panel",
+     "pos": [
+      2.6,
+      4.2,
+      -5.88
+     ],
+     "n": 13,
+     "red": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.8,
+     0.4
+    ],
+    "to": [
+     0.6,
+     4.6,
+     -1.2
+    ],
+    "look": [
+     2.4,
+     4.2,
+     -5.6
+    ],
+    "lookTo": [
+     2.5,
+     4.3,
+     -5.8
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#5a5d6a",
+    "floor": "#3a3c44",
+    "furniture": [],
+    "bg": "#1a1a24"
+   },
+   "shake": 3,
+   "text": "The lights flickered. The music stopped. And the elevator went up... and *up...* and *up.* Way longer than twelve floors.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      8,
+      0
+     ],
+     "color": "#ff2d2d",
+     "r": 0.2,
+     "i": 20
+    },
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      0.9,
+      6,
+      0.3
+     ],
+     "at": 0.4,
+     "s": 0.7
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     8,
+     6
+    ],
+    "to": [
+     0,
+     7,
+     4.2
+    ],
+    "look": [
+     0,
+     3.8,
+     0
+    ],
+    "lookTo": [
+     0,
+     4,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#4a4a66",
+    "floor": "#34344a",
+    "furniture": [],
+    "bg": "#1a1a2a"
+   },
+   "text": "The doors slid open onto a dark hallway. Full of people. Standing perfectly still. All of them... facing the *wall.*",
+   "crowd": {
+    "n": 9,
+    "area": [
+     -6,
+     6,
+     -4.5,
+     2
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "char": "shadow"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      7.5,
+      1
+     ],
+     "color": "#8a7cff",
+     "r": 0.1,
+     "i": 30
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.5,
+     14
+    ],
+    "to": [
+     0,
+     5,
+     10.5
+    ],
+    "look": [
+     0,
+     3.4,
+     -1
+    ],
+    "lookTo": [
+     0,
+     3.6,
+     -1
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#4a4a66",
+    "floor": "#34344a",
+    "furniture": [],
+    "bg": "#1a1a2a"
+   },
+   "shake": 0.6,
+   "text": "Then one of them slowly turned around... and whispered: *You're* *early.* We weren't expecting you until *tomorrow.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      7,
+      2
+     ],
+     "color": "#ff2d2d",
+     "r": 0.1,
+     "i": 6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.7,
+     4.6
+    ],
+    "to": [
+     0,
+     4.7,
+     3.2
+    ],
+    "look": [
+     0,
+     4.5,
+     0
+    ],
+    "lookTo": [
+     0,
+     4.6,
+     0
+    ],
+    "fov": 40,
+    "still": true
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#9a9fb0",
+    "floor": "#6a6e7a",
+    "furniture": [],
+    "bg": "#20202a"
+   },
+   "text": "Sam hit the lobby button so hard it cracked. He made it out. But the next morning... the elevator had *fourteen* buttons.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ry": 0.9,
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "panel",
+     "pos": [
+      2.6,
+      4.2,
+      -5.88
+     ],
+     "n": 14,
+     "red": true
+    },
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      0,
+      6.3,
+      0
+     ],
+     "at": 0.7
+    }
+   ],
+   "cam": {
+    "from": [
+     -1.5,
+     5,
+     7
+    ],
+    "to": [
+     -0.6,
+     4.8,
+     5
+    ],
+    "look": [
+     1.4,
+     4,
+     -3.5
+    ],
+    "lookTo": [
+     2.2,
+     4.2,
+     -5
+    ],
+    "fov": 44
+   }
+  }
+ ]
+}

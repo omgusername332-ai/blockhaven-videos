@@ -1,0 +1,525 @@
+{
+ "title": "Three Words",
+ "mood": "warm",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "Welcome, Kai!"
+   },
+   "text": "On the first day of school, a new kid named Kai walked into class. He didn't speak a *single* word of English.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     },
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     5,
+     6
+    ],
+    "to": [
+     0.3,
+     4.8,
+     3.6
+    ],
+    "look": [
+     0,
+     4.2,
+     -2.6
+    ],
+    "lookTo": [
+     0,
+     4.3,
+     -2.6
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "Welcome, Kai!"
+   },
+   "text": "When the teacher said his name wrong, a few kids *laughed.* Kai just stared down at his shoes.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     },
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -6,
+     6,
+     1.5,
+     5
+    ],
+    "anim": "laugh",
+    "ry": 3.14
+   },
+   "cam": {
+    "from": [
+     0,
+     7,
+     13
+    ],
+    "to": [
+     0,
+     6.4,
+     10.5
+    ],
+    "look": [
+     0,
+     3.6,
+     -1
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     -1
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#d7f0ff",
+    "furniture": [
+     "table",
+     "frames"
+    ],
+    "tableZ": -0.6
+   },
+   "text": "At lunch, he sat alone. Every single day. For two whole *weeks.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     },
+     "pos": [
+      1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": -0.9,
+     "anim": "sit",
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "area": [
+     -7,
+     -3.5,
+     1,
+     4
+    ],
+    "anim": "talk",
+    "ry": 0.6
+   },
+   "cam": {
+    "from": [
+     -2,
+     6,
+     10
+    ],
+    "to": [
+     -0.5,
+     5.4,
+     7.5
+    ],
+    "look": [
+     0.5,
+     3.4,
+     -0.6
+    ],
+    "lookTo": [
+     1.4,
+     3.6,
+     -0.6
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "desk",
+     "shelf",
+     "rug"
+    ],
+    "wall": "#5a5a8a"
+   },
+   "text": "So Ivy went to the library and borrowed a dictionary. Every night, way past bedtime, she practiced words in Kai's language.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      3.2,
+      0,
+      -1.8
+     ],
+     "ry": 0.3,
+     "anim": "talk",
+     "face": {
+      "expr": "happy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      3.9,
+      3.7,
+      -0.9
+     ],
+     "w": 0.9,
+     "h": 1.1,
+     "d": 0.25,
+     "color": "#e0483c"
+    },
+    {
+     "type": "icon",
+     "icon": "bulb",
+     "pos": [
+      3.2,
+      6.4,
+      -1.8
+     ],
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     5.4,
+     6
+    ],
+    "to": [
+     1.2,
+     5,
+     4.4
+    ],
+    "look": [
+     3.4,
+     4,
+     -1.8
+    ],
+    "lookTo": [
+     3.4,
+     4.1,
+     -1.8
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "shelf"
+    ],
+    "boardText": "Monday"
+   },
+   "text": "Monday morning, she walked right up to Kai, took a deep breath, and said three words. *Good* *morning,* *friend.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "ry": 0.9,
+     "anim": "talk",
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     }
+    },
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     },
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "ry": -0.9,
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.2,
+     8.5
+    ],
+    "to": [
+     0,
+     5,
+     7
+    ],
+    "look": [
+     0,
+     4.1,
+     0.2
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.2
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "clock",
+     "shelf"
+    ],
+    "boardText": "Monday"
+   },
+   "text": "Kai's whole face lit up. He laughed so hard he *cried.* And then... he started teaching her back.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     },
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "ry": -0.6,
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     }
+    },
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     },
+     "pos": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "ry": 0.6,
+     "anim": "cheer",
+     "face": {
+      "expr": "joy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      0.1,
+      6.4,
+      0.2
+     ],
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     9
+    ],
+    "to": [
+     0,
+     5.1,
+     7.4
+    ],
+    "look": [
+     0,
+     4.1,
+     0.2
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.2
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "KAI'S WORD OF THE DAY"
+   },
+   "text": "By the end of the year, Kai was teaching the *whole* class a new word every day. Turns out a friendship can start with just three words.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     },
+     "pos": [
+      0,
+      0,
+      -3.2
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "star"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     -6,
+     6,
+     1.5,
+     5
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "expr": "joy",
+    "icon": "heart"
+   },
+   "cam": {
+    "from": [
+     0,
+     7,
+     13
+    ],
+    "to": [
+     0,
+     6.4,
+     10.5
+    ],
+    "look": [
+     0,
+     3.8,
+     -1
+    ],
+    "lookTo": [
+     0,
+     4,
+     -1
+    ],
+    "fov": 46
+   }
+  }
+ ]
+}

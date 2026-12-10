@@ -1,0 +1,476 @@
+{
+ "title": "The Neighbor Who Waves at 3 AM",
+ "mood": "spooky",
+ "voice": "am_michael",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "poster",
+     "rug",
+     "desk"
+    ],
+    "blanket": "#2b3a7a",
+    "wall": "#3a3a6a"
+   },
+   "text": "Every night for a week, Milo woke up at exactly *3:00* AM. No alarm. No noise. His eyes just... opened.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -4.5,
+      1.55,
+      -0.3
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "shock"
+     },
+     "animAt": [
+      [
+       0.0,
+       "sleep",
+       {
+        "expr": "sleep"
+       }
+      ],
+      [
+       1.4,
+       "sleep",
+       {
+        "expr": "shock"
+       }
+      ]
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     1,
+     7.5,
+     8
+    ],
+    "to": [
+     -1,
+     6.8,
+     5.5
+    ],
+    "look": [
+     -4.5,
+     1.5,
+     -3
+    ],
+    "lookTo": [
+     -4.5,
+     1.6,
+     -3.5
+    ],
+    "fov": 45
+   },
+   "vo": 7.804,
+   "dur": 8.12,
+   "props": [
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      -3.7,
+      3.7,
+      -4.6
+     ],
+     "at": 1.4
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -4.5,
+      4.5,
+      -2
+     ],
+     "color": "#8a9cff",
+     "r": 0.05,
+     "i": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -4.5,
+       7.6,
+       -2.4
+      ],
+      "to": [
+       -4.5,
+       6.6,
+       -3.0
+      ],
+      "look": [
+       -4.5,
+       2.0,
+       -4.7
+      ],
+      "lookTo": [
+       -4.5,
+       2.0,
+       -4.8
+      ],
+      "fov": 40,
+      "still": true
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       1,
+       7.5,
+       8
+      ],
+      "to": [
+       -1,
+       6.8,
+       5.5
+      ],
+      "look": [
+       -4.5,
+       1.5,
+       -3
+      ],
+      "lookTo": [
+       -4.5,
+       1.6,
+       -3.5
+      ],
+      "fov": 45
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "night": true
+   },
+   "text": "And every night, when he looked out the window, someone in the house across the street was standing there. *Waving.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0,
+      -5.2
+     ],
+     "anim": "wave"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     16
+    ],
+    "to": [
+     0,
+     5.5,
+     11
+    ],
+    "look": [
+     0,
+     3.5,
+     -5
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     -5
+    ],
+    "fov": 40
+   },
+   "vo": 5.469,
+   "dur": 5.79
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "rug"
+    ],
+    "wall": "#3a3a6a",
+    "winX": 0
+   },
+   "text": "So one night, Milo waved back. The figure stopped. Then it slowly... *smiled.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "ry": 3.14,
+     "anim": "wave",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     1.5,
+     5,
+     3
+    ],
+    "to": [
+     1,
+     4.8,
+     1.6
+    ],
+    "look": [
+     0,
+     4.5,
+     -5
+    ],
+    "lookTo": [
+     0,
+     4.5,
+     -5
+    ],
+    "fov": 42
+   },
+   "vo": 4.46,
+   "dur": 4.78
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "furniture": [
+     "desk",
+     "rug"
+    ],
+    "wall": "#ffe9c9"
+   },
+   "text": "At breakfast, he told his mom. She dropped her spoon. Milo... that house has been *empty* for ten years.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0.8,
+      0,
+      -1.5
+     ],
+     "ry": -0.4,
+     "anim": "talk",
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -2,
+      0,
+      0.5
+     ],
+     "ry": 0.7,
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     5.4,
+     9
+    ],
+    "to": [
+     -0.5,
+     5.2,
+     7.5
+    ],
+    "look": [
+     -0.4,
+     4,
+     -0.5
+    ],
+    "lookTo": [
+     -0.4,
+     4.1,
+     -0.5
+    ],
+    "fov": 44
+   },
+   "vo": 5.926,
+   "dur": 6.25
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "night": true
+   },
+   "text": "That night at three, Milo forced himself to look. The window across the street was dark. The figure was *gone.*",
+   "cam": {
+    "from": [
+     0,
+     6,
+     14
+    ],
+    "to": [
+     0,
+     5.6,
+     10
+    ],
+    "look": [
+     0,
+     3.8,
+     -5
+    ],
+    "lookTo": [
+     0,
+     4,
+     -5
+    ],
+    "fov": 40
+   },
+   "vo": 6.395,
+   "dur": 6.72
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "rug"
+    ],
+    "wall": "#3a3a6a"
+   },
+   "shake": 1.0,
+   "text": "He let out a breath. Then he heard it. *Knock.* *Knock.* *Knock.* On his bedroom door.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "ry": 0.9,
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      7.85,
+      2.2,
+      -1.5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -3.5,
+     5,
+     6
+    ],
+    "to": [
+     -3,
+     4.8,
+     4.8
+    ],
+    "look": [
+     0,
+     4.2,
+     -0.5
+    ],
+    "lookTo": [
+     0,
+     4.3,
+     -0.5
+    ],
+    "fov": 42
+   },
+   "vo": 4.245,
+   "dur": 4.56
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "rug"
+    ],
+    "wall": "#2a2a4a"
+   },
+   "text": "And a voice he'd never heard before whispered... You never waved back *first.*",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      1.5,
+      7,
+      0
+     ],
+     "color": "#ff2d2d",
+     "r": 0.1,
+     "i": 8
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.8,
+     4.5
+    ],
+    "to": [
+     0,
+     4.7,
+     3.2
+    ],
+    "look": [
+     0,
+     4.4,
+     -2
+    ],
+    "lookTo": [
+     0,
+     4.5,
+     -2
+    ],
+    "fov": 42
+   },
+   "vo": 3.957,
+   "dur": 4.28
+  }
+ ]
+}

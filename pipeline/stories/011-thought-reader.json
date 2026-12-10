@@ -1,0 +1,499 @@
+{
+ "title": "The Girl Who Could Hear Thoughts",
+ "mood": "playful",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "Math: page 42"
+   },
+   "text": "Pia woke up one Monday with a *problem.* She could hear what everyone was thinking. *Everyone.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      0,
+      6.3,
+      0
+     ],
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     4.8,
+     6.4
+    ],
+    "to": [
+     0.3,
+     4.6,
+     4.8
+    ],
+    "look": [
+     0,
+     4.2,
+     0
+    ],
+    "lookTo": [
+     0,
+     4.3,
+     0
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "Math: page 42"
+   },
+   "text": "Turns out, people think *boring* stuff. Rex was thinking about pizza. Milo was thinking about pizza. The *teacher* was thinking about pizza.",
+   "actors": [
+    {
+     "char": "teacher",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "neutral",
+      "glasses": true,
+      "lashes": true
+     }
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -5,
+     5,
+     1.5,
+     4.5
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "icon": "?"
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "?",
+     "pos": [
+      0,
+      6.4,
+      -3.6
+     ],
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     7,
+     13
+    ],
+    "to": [
+     0,
+     6.5,
+     10.5
+    ],
+    "look": [
+     0,
+     3.6,
+     0
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     0
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#d7f0ff",
+    "furniture": [
+     "table",
+     "plant",
+     "frames"
+    ],
+    "tableZ": -0.6
+   },
+   "text": "But at lunch, she heard something different. A quiet voice. Over in the corner. *Nobody* *ever* *sits* *with* *me.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     },
+     "pos": [
+      1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": -0.9,
+     "anim": "sit",
+     "face": {
+      "expr": "sad"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "area": [
+     -7,
+     -3.5,
+     1,
+     4
+    ],
+    "anim": "laugh",
+    "ry": 0.6
+   },
+   "cam": {
+    "from": [
+     -2,
+     6,
+     10
+    ],
+    "to": [
+     -0.5,
+     5.4,
+     7.5
+    ],
+    "look": [
+     0.5,
+     3.4,
+     -0.6
+    ],
+    "lookTo": [
+     1.4,
+     3.6,
+     -0.6
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#d7f0ff",
+    "furniture": [
+     "table",
+     "plant",
+     "frames"
+    ],
+    "tableZ": -0.6
+   },
+   "text": "It was Leo, the new kid. Three weeks at Blockhaven, and he hadn't said a single word. Pia picked up her tray... and *sat* *down.*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     },
+     "pos": [
+      1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": -0.9,
+     "anim": "sit",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": 0.9,
+     "anim": "sit",
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     8
+    ],
+    "to": [
+     0,
+     5.1,
+     6.4
+    ],
+    "look": [
+     0,
+     3.5,
+     -0.6
+    ],
+    "lookTo": [
+     0,
+     3.6,
+     -0.6
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#d7f0ff",
+    "furniture": [
+     "table",
+     "plant",
+     "frames"
+    ],
+    "tableZ": -0.6
+   },
+   "text": "They talked the whole lunch. About comics. About space. About how pizza is *obviously* the best food. Leo laughed for the first time.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     },
+     "pos": [
+      1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": -0.9,
+     "anim": "laugh",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": 0.9,
+     "anim": "talk",
+     "face": {
+      "expr": "happy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      0,
+      6.2,
+      -0.6
+     ],
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     5.6,
+     8.4
+    ],
+    "to": [
+     0.4,
+     5.2,
+     6.8
+    ],
+    "look": [
+     0,
+     3.6,
+     -0.6
+    ],
+    "lookTo": [
+     0,
+     3.7,
+     -0.6
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#d7f0ff",
+    "furniture": [
+     "table",
+     "plant",
+     "frames"
+    ],
+    "tableZ": -0.6
+   },
+   "text": "Then, as the bell rang, Pia heard Leo's thoughts one more time. And they said... *She* *can* *hear* *me...* *can't* *she?*",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#5a7ab8",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     },
+     "pos": [
+      1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": -0.9,
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "?",
+     "pos": [
+      1.8,
+      5.4,
+      -0.6
+     ],
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     -1.7,
+     4.4,
+     2.2
+    ],
+    "to": [
+     -1.3,
+     4.3,
+     1.9
+    ],
+    "look": [
+     1.8,
+     3.6,
+     -0.6
+    ],
+    "lookTo": [
+     1.8,
+     3.6,
+     -0.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#d7f0ff",
+    "furniture": [
+     "table",
+     "plant",
+     "frames"
+    ],
+    "tableZ": -0.6
+   },
+   "shake": 0.4,
+   "text": "Leo smiled. *Because* *I* *can* *hear* *you* *too.* Part two? Let me know in the comments.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.8,
+      0.45,
+      -0.6
+     ],
+     "ry": 0.9,
+     "anim": "shock",
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      -1.8,
+      5.4,
+      -0.6
+     ],
+     "at": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     1.7,
+     4.4,
+     2.2
+    ],
+    "to": [
+     1.3,
+     4.3,
+     1.9
+    ],
+    "look": [
+     -1.8,
+     3.6,
+     -0.6
+    ],
+    "lookTo": [
+     -1.8,
+     3.6,
+     -0.6
+    ],
+    "fov": 40
+   }
+  }
+ ]
+}

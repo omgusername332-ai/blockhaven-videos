@@ -1,0 +1,501 @@
+{
+ "title": "Dad Tried to Go Viral",
+ "mood": "funny",
+ "scenes": [
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Milo's dad woke up one day and decided he was going to be *famous.* On the internet. At forty-three years old.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "happy",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.9,
+      3.9,
+      1.6
+     ],
+     "rot": [
+      0,
+      -0.5,
+      0
+     ]
+    },
+    {
+     "type": "icon",
+     "icon": "bulb",
+     "pos": [
+      0,
+      6.4,
+      0.6
+     ],
+     "at": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.9,
+     8
+    ],
+    "to": [
+     0.3,
+     4.7,
+     5.6
+    ],
+    "look": [
+     0,
+     4.1,
+     0.6
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.6
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Day one: a dance trend, right in the middle of downtown. Twelve views. *Eleven* of them were him.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -8,
+     8,
+     2.5,
+     5
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "icon": "?",
+    "expr": "neutral"
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     15
+    ],
+    "to": [
+     0,
+     5.6,
+     12
+    ],
+    "look": [
+     0,
+     3.6,
+     1.5
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     1.5
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "furniture": [
+     "table",
+     "plant",
+     "frames"
+    ],
+    "wall": "#ffe9c9",
+    "tableZ": -1.5
+   },
+   "shake": 0.6,
+   "text": "Day two: a cooking video. He set the toaster on *fire.* The smoke alarm got more views than he did.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.6,
+      2.7,
+      -1.5
+     ],
+     "w": 1,
+     "h": 0.7,
+     "d": 0.7,
+     "color": "#c9ccd6"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0.6,
+      3.4,
+      -1.5
+     ],
+     "color": "#ff7a1a",
+     "r": 0.45,
+     "i": 30,
+     "bob": 0.1
+    },
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      0,
+      6.3,
+      0.6
+     ],
+     "at": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     1.5,
+     5.4,
+     8
+    ],
+    "to": [
+     1,
+     5,
+     6.2
+    ],
+    "look": [
+     0.3,
+     3.6,
+     -0.4
+    ],
+    "lookTo": [
+     0.3,
+     3.8,
+     -0.4
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "wall": "#bfe0ff"
+   },
+   "text": "Milo begged him to stop. Dad just said: *One* *more* *try,* *buddy.* *I* *can* *feel* *it.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "ry": 0.6,
+     "anim": "facepalm",
+     "face": {
+      "expr": "sad"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.8,
+      0,
+      0
+     ],
+     "ry": -0.6,
+     "anim": "point",
+     "face": {
+      "expr": "happy",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     9
+    ],
+    "to": [
+     0,
+     5.1,
+     7.2
+    ],
+    "look": [
+     0,
+     4,
+     0.3
+    ],
+    "lookTo": [
+     0,
+     4.1,
+     0.3
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true,
+    "plaza": [
+     0,
+     -1.8
+    ]
+   },
+   "text": "Day three: the big one. A dance-off at the fountain. He spun. He jumped. He tried... the *splits.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 7,
+    "area": [
+     -9,
+     9,
+     4,
+     7
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "expr": "happy"
+   },
+   "cam": {
+    "from": [
+     2,
+     6.5,
+     16
+    ],
+    "to": [
+     1,
+     6,
+     13
+    ],
+    "look": [
+     0,
+     3.4,
+     1
+    ],
+    "lookTo": [
+     0,
+     3.6,
+     1
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true,
+    "plaza": [
+     0,
+     -1.8
+    ]
+   },
+   "shake": 1.0,
+   "text": "...and fell *straight* backwards into the fountain. *SPLASH.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0.4,
+      1.1
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      -1,
+      6,
+      1.2
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      1.1,
+      6.4,
+      1.2
+     ],
+     "at": 0.35
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     5.4,
+     8.5
+    ],
+    "to": [
+     0.5,
+     5.1,
+     7
+    ],
+    "look": [
+     0,
+     3.6,
+     0.5
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     0.5
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Milo filmed the whole thing. By morning? *Ten* *million* views. Dad was finally famous. Just... not for *dancing.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "ry": 0.4,
+     "anim": "laugh",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.6,
+      0,
+      0.2
+     ],
+     "ry": -0.4,
+     "anim": "facepalm",
+     "face": {
+      "expr": "sad",
+      "mustache": "#1f1a1a"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "$",
+     "pos": [
+      -1.4,
+      6.6,
+      0.6
+     ],
+     "at": 0.4
+    },
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      0.1,
+      7.2,
+      0.4
+     ],
+     "at": 0.55
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     11
+    ],
+    "to": [
+     0,
+     5.1,
+     9
+    ],
+    "look": [
+     0,
+     4,
+     0.4
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.4
+    ],
+    "fov": 44
+   }
+  }
+ ]
+}

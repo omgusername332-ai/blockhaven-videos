@@ -1,0 +1,533 @@
+{
+ "title": "Rex vs Grandpa Gus",
+ "mood": "funny",
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Rex was the biggest prankster in Blockhaven. *Thirty-two* pranks. *Zero* failures. Then he picked his next target... Grandpa Gus.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.8,
+     8
+    ],
+    "to": [
+     0.3,
+     4.6,
+     5.5
+    ],
+    "look": [
+     0,
+     4,
+     0.4
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.4
+    ],
+    "fov": 42
+   },
+   "vo": 7.844,
+   "dur": 8.16
+  },
+  {
+   "set": "street",
+   "text": "Day one: a whoopee cushion, hidden on Gus's bench. Rex ducked behind a tree and *waited.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -3,
+      0,
+      -0.4
+     ],
+     "ry": 0.7,
+     "anim": "point",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      -1.3
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      1.5,
+      -1.1
+     ],
+     "w": 0.9,
+     "h": 0.15,
+     "d": 0.7,
+     "color": "#ff7ab0"
+    }
+   ],
+   "cam": {
+    "from": [
+     2,
+     5,
+     11
+    ],
+    "to": [
+     1,
+     4.6,
+     8.5
+    ],
+    "look": [
+     -1,
+     2.8,
+     -0.8
+    ],
+    "lookTo": [
+     -1,
+     3,
+     -0.8
+    ],
+    "fov": 44
+   },
+   "vo": 5.209,
+   "dur": 5.53
+  },
+  {
+   "set": "street",
+   "text": "Gus walked up. Stopped. Reached under the cushion... and *calmly* handed it back to Rex. Without even looking.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0.6,
+      0,
+      0.6
+     ],
+     "ry": -0.8,
+     "anim": "point",
+     "face": {
+      "expr": "smug",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -2.4,
+      0,
+      1.2
+     ],
+     "ry": 0.9,
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      -1.3
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     11
+    ],
+    "to": [
+     -0.4,
+     4.8,
+     9
+    ],
+    "look": [
+     -0.8,
+     3.6,
+     0.6
+    ],
+    "lookTo": [
+     -0.8,
+     3.8,
+     0.6
+    ],
+    "fov": 44
+   },
+   "vo": 5.779,
+   "dur": 6.1
+  },
+  {
+   "set": "street",
+   "text": "Day two: a fake spider in the bird seed. Gus just tossed it to the birds. A crow flew off with it like a *trophy.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0.45,
+      -1.0
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      -1.3
+     ]
+    },
+    {
+     "type": "seeds",
+     "pos": [
+      0,
+      0.13,
+      1.4
+     ]
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -1,
+      0.35,
+      1.5
+     ],
+     "hop": 5
+    },
+    {
+     "type": "bird",
+     "pos": [
+      1.2,
+      0.35,
+      1.2
+     ],
+     "hop": 6,
+     "color": "#ff7a1a"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0.4,
+      2.2,
+      1.4
+     ],
+     "to": [
+      3,
+      7,
+      -1
+     ],
+     "color": "#1d1630",
+     "scale": 1.4
+    }
+   ],
+   "cam": {
+    "from": [
+     3,
+     5,
+     10
+    ],
+    "to": [
+     2,
+     4.5,
+     8
+    ],
+    "look": [
+     0,
+     2.6,
+     0
+    ],
+    "lookTo": [
+     0.6,
+     3.2,
+     0
+    ],
+    "fov": 44
+   },
+   "vo": 6.668,
+   "dur": 6.99
+  },
+  {
+   "set": "street",
+   "text": "Day three, Rex went *BIG.* A bucket of ice water, balanced right above the bench. This time Gus would *never* see it coming.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      2.6,
+      0,
+      0.8
+     ],
+     "ry": -0.6,
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      -1.3
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      6.2,
+      -1.3
+     ],
+     "w": 1.2,
+     "h": 1.1,
+     "d": 1.2,
+     "color": "#3a8bff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.4,
+      -1.95
+     ],
+     "w": 0.15,
+     "h": 5.6,
+     "d": 0.15,
+     "color": "#8a5a36"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.5,
+     12
+    ],
+    "to": [
+     0,
+     5.4,
+     9.5
+    ],
+    "look": [
+     0.8,
+     4.4,
+     -0.6
+    ],
+    "lookTo": [
+     0.8,
+     4.6,
+     -0.6
+    ],
+    "fov": 46
+   },
+   "vo": 7.389,
+   "dur": 7.71
+  },
+  {
+   "set": "street",
+   "shake": 0.8,
+   "text": "Gus never sat down. He tipped his hat and said, Morning, Rex. Then a crow landed on the bucket... and *SPLASH.* Right on Rex.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      3,
+      0,
+      0.8
+     ],
+     "ry": -0.7,
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      7.2,
+      -0.6
+     ],
+     "to": [
+      0,
+      5.6,
+      -0.6
+     ],
+     "w": 1.2,
+     "h": 1.1,
+     "d": 1.2,
+     "color": "#3a8bff"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0.3,
+      7.9,
+      -0.6
+     ],
+     "color": "#1d1630",
+     "scale": 1.4
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      6.4,
+      -0.6
+     ],
+     "color": "#bfe9ff",
+     "r": 0.45,
+     "i": 4
+    },
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      -0.9,
+      6.2,
+      -0.4
+     ],
+     "at": 0.35,
+     "s": 0.8
+    },
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      0.9,
+      6.5,
+      -0.4
+     ],
+     "at": 0.45,
+     "s": 0.8
+    }
+   ],
+   "cam": {
+    "from": [
+     1.5,
+     5.5,
+     11
+    ],
+    "to": [
+     1.2,
+     5.2,
+     9
+    ],
+    "look": [
+     1.2,
+     4,
+     -0.2
+    ],
+    "lookTo": [
+     1.2,
+     4.2,
+     -0.2
+    ],
+    "fov": 46
+   },
+   "vo": 7.586,
+   "dur": 7.91
+  },
+  {
+   "set": "street",
+   "text": "Thirty-two pranks. One failure. Turns out you can't prank a man who's been awake since *5* *AM* watching *everything.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.6,
+      0,
+      0.4
+     ],
+     "ry": 0.4,
+     "anim": "facepalm",
+     "face": {
+      "expr": "sad"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "ry": -0.4,
+     "anim": "laugh",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     12
+    ],
+    "to": [
+     0,
+     5.1,
+     9.5
+    ],
+    "look": [
+     0,
+     3.8,
+     0.2
+    ],
+    "lookTo": [
+     0,
+     4,
+     0.2
+    ],
+    "fov": 44
+   },
+   "vo": 6.711,
+   "dur": 7.03
+  }
+ ]
+}

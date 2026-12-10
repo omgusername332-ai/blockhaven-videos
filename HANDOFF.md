@@ -1,0 +1,33 @@
+# Blockhaven Shorts: handoff for a new chat
+
+Read this first, then read the Hive Notes vault (the project's memory) before doing anything.
+
+## Owner's standing rules
+- Keep making Blockhaven story Shorts until tokens run out. Never stop to ask questions; pick sensible defaults.
+- Do NOT post anything to YouTube until the owner says "post". Save every finished Short with title, description and hashtags.
+- Genres in rotation: scary, funny, underdog, superpower, heartwarming. Mostly original; inspiration allowed.
+- No two stories the same (similar is fine). Check the Hive note "Story Log" before writing; add every new story to it.
+- Quality over speed: preview every story, review every finished Short, fix bad shots and re-render.
+- Stories must be detailed and complex, with a strong hook, progression, twist and payoff. Busy, detailed backgrounds, lots of expressions, fast cuts.
+- Learn from YouTube analytics (Windsor.ai connector, account "blockhaven") once videos are posted.
+- When the chat gets long, start a new chat in this repository and continue from this file and the Hive notes.
+
+## Memory
+- Hive Notes vault: https://hivenotes.omgusername332.workers.dev (API guide at /llms.txt). The bot key is a saved network credential of the "blockhaven-videos" cloud environment; send `Authorization: Bearer proxy-injected` and the proxy replaces it. Helper: `python3 pipeline/hive.py get "Story Log"`.
+- Key notes: "Blockhaven" (overview + all owner instructions), "Story Log", "Art Style", "YouTube Upload Pipeline", character notes.
+
+## Pipeline (pipeline/)
+- `setup.sh`: installs three.js, Kokoro TTS, downloads voices from Hugging Face (hosts allowed in the environment).
+- `stories/NNN-name.json`: one story = scenes with set, text (narration; *word* = emphasis), actors, props, crowd, cam/shots.
+- `tts.py` voices each scene (Kokoro am_michael, speed 1.16) and sets scene durations.
+- `make_video.js` renders 720x1280 frames with headless Chromium + three.js (`engine.html`).
+- `finish.py` adds word-by-word lime captions (ASS), music and voice; outputs out/NNN/final.mp4 (1080x1920).
+- `preview.js` renders 2 frames per scene into out/NNN/preview.jpg for framing checks.
+- `run_queue.sh` voices + renders + finishes every story without a final.mp4 and copies to /home/user/youtube/queue.
+- `build_page.py` + `queue_page.html`: the private queue page (Claude artifact "Blockhaven Shorts queue", https://claude.ai/artifact/JqmaDFhovqMfF2NjJFsztR).
+- `meta.json`: titles, descriptions, hashtags per story number.
+
+## Posting (only when the owner says "post")
+Commit the mp4 to this public repo, then Windsor.ai `upload_video` on account 176921 with video_url
+`https://raw.githubusercontent.com/omgusername332-ai/blockhaven-videos/main/NNN.mp4`, made_for_kids false, privacy public, category 1.
+Already posted once: https://www.youtube.com/watch?v=1wASU-SZUuk (old version of story 1, no voice).

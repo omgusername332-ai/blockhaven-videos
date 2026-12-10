@@ -1,0 +1,537 @@
+{
+ "title": "Grandpa Gus, Substitute Teacher",
+ "mood": "funny",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "Substitute: Mr. Gus"
+   },
+   "dur": 6.71,
+   "text": "Our teacher called in sick. The substitute walked in, and the whole class went *silent.* It was Grandpa Gus.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      7.85,
+      2.2,
+      -1.5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6.5,
+     12
+    ],
+    "to": [
+     0,
+     5.5,
+     8
+    ],
+    "look": [
+     0,
+     3.6,
+     -3.6
+    ],
+    "lookTo": [
+     0,
+     4,
+     -3.6
+    ],
+    "fov": 42
+   },
+   "vo": 6.394
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "BIRDS!!! (part 1 of 9)"
+   },
+   "dur": 6.0,
+   "text": "He wrote one word on the board. *BIRDS.* Then he talked about birds for forty-five straight minutes.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "happy",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     1.2,
+     4.8,
+     1.5
+    ],
+    "to": [
+     0.6,
+     4.6,
+     0.4
+    ],
+    "look": [
+     0,
+     4.2,
+     -3.6
+    ],
+    "lookTo": [
+     0,
+     4.3,
+     -3.6
+    ],
+    "fov": 42
+   },
+   "vo": 5.684
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "BIRDS!!! (part 1 of 9)"
+   },
+   "dur": 3.44,
+   "text": "Then, mid-sentence... he fell asleep. *Standing* *up.* Snoring.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "idle",
+     "headZ": 0.25,
+     "headX": 0.2,
+     "face": {
+      "expr": "sleep",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.6,
+     0.6
+    ],
+    "to": [
+     0.2,
+     4.5,
+     -0.2
+    ],
+    "look": [
+     0,
+     4.3,
+     -3.6
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     -3.6
+    ],
+    "fov": 40
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "zzz",
+     "pos": [
+      0.9,
+      6.2,
+      -3.6
+     ],
+     "at": 0.2
+    }
+   ],
+   "vo": 3.123
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "BIRDS!!! (part 1 of 9)"
+   },
+   "dur": 5.78,
+   "text": "So the whole class did what any class would do. We tiptoed toward the door. Freedom was *right* there...",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      1,
+      0,
+      3.2
+     ],
+     "to": [
+      5.6,
+      0,
+      0.4
+     ],
+     "ry": 2.1,
+     "anim": "walk",
+     "speed": 0.5,
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1.5,
+      0,
+      4.6
+     ],
+     "to": [
+      3.4,
+      0,
+      1.6
+     ],
+     "ry": 2.1,
+     "anim": "walk",
+     "speed": 0.5,
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      5.4
+     ],
+     "to": [
+      1,
+      0,
+      2.8
+     ],
+     "ry": 2.1,
+     "anim": "walk",
+     "speed": 0.5,
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -1,
+      0,
+      -3.8
+     ],
+     "anim": "idle",
+     "headZ": 0.25,
+     "face": {
+      "expr": "sleep",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      7.85,
+      2.2,
+      -1.5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -3,
+     8,
+     15
+    ],
+    "to": [
+     -1,
+     7,
+     12
+    ],
+    "look": [
+     2,
+     3,
+     0
+    ],
+    "lookTo": [
+     3,
+     3,
+     0
+    ],
+    "fov": 45
+   },
+   "vo": 5.464,
+   "autoShots": false
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "BIRDS!!! (part 1 of 9)"
+   },
+   "dur": 1.95,
+   "shake": 0.5,
+   "text": "...and we walked straight into the *PRINCIPAL.*",
+   "actors": [
+    {
+     "char": "teacher",
+     "pos": [
+      1.5,
+      0,
+      -1.5
+     ],
+     "ry": -0.3,
+     "anim": "idle",
+     "look": {
+      "shirt": "#2f3a5a",
+      "sleeve": "#2f3a5a"
+     },
+     "face": {
+      "expr": "angry",
+      "glasses": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "anger",
+     "pos": [
+      2.2,
+      6.2,
+      -1.5
+     ],
+     "at": 0.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.8,
+     4.5
+    ],
+    "to": [
+     0.8,
+     4.6,
+     3
+    ],
+    "look": [
+     1.5,
+     4.2,
+     -1.5
+    ],
+    "lookTo": [
+     1.5,
+     4.3,
+     -1.5
+    ],
+    "fov": 42
+   },
+   "vo": 1.625
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "POP QUIZ: BIRDS"
+   },
+   "dur": 4.73,
+   "text": "Behind us, Gus opened one eye, smiled, and said: *Pop* *quiz.* On birds.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "smug",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     4.7,
+     0.8
+    ],
+    "to": [
+     0.4,
+     4.6,
+     0
+    ],
+    "look": [
+     0,
+     4.3,
+     -3.6
+    ],
+    "lookTo": [
+     0,
+     4.3,
+     -3.6
+    ],
+    "fov": 40
+   },
+   "crowd": {
+    "n": 5,
+    "area": [
+     -5,
+     5,
+     1.5,
+     4.5
+    ],
+    "anim": "shock",
+    "ry": 3.14,
+    "icon": "!",
+    "expr": "shock"
+   },
+   "vo": 4.409
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock",
+     "plant"
+    ],
+    "boardText": "POP QUIZ: BIRDS"
+   },
+   "dur": 5.69,
+   "text": "We all failed. Gus got a perfect score on being the *sneakiest* teacher in Blockhaven history.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ry": 3.14,
+     "anim": "facepalm",
+     "face": {
+      "expr": "sad"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.9,
+      0,
+      3.6
+     ],
+     "ry": 3.14,
+     "anim": "sad",
+     "face": {
+      "expr": "sad",
+      "lashes": true
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.7,
+     5.0,
+     -5.4
+    ],
+    "to": [
+     0.7,
+     4.9,
+     -4.4
+    ],
+    "look": [
+     0.7,
+     4.7,
+     3.4
+    ],
+    "lookTo": [
+     0.7,
+     4.7,
+     3.4
+    ],
+    "fov": 50
+   },
+   "vo": 5.372,
+   "autoShots": false
+  }
+ ]
+}

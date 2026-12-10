@@ -1,0 +1,621 @@
+{
+ "title": "The Smallest Lemonade Stand",
+ "mood": "warm",
+ "scenes": [
+  {
+   "set": "street",
+   "dur": 5.97,
+   "text": "Pia saved up for three months to open her lemonade stand. Day one, she made *zero* dollars.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "sign": "PIA'S LEMONADE",
+     "price": "25\u00a2",
+     "color": "#ffe066"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.5,
+     5,
+     12
+    ],
+    "to": [
+     0.8,
+     4.6,
+     9
+    ],
+    "look": [
+     0,
+     3.2,
+     0
+    ],
+    "lookTo": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 42
+   },
+   "vo": 5.646
+  },
+  {
+   "set": "street",
+   "dur": 6.38,
+   "text": "Because across the street, Rex opened a *MEGA* stand. Bigger cups. Bigger sign. And a line down the block.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      3.4
+     ],
+     "ry": 2.6,
+     "anim": "idle"
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -4.2,
+      0,
+      4.8
+     ],
+     "ry": 2.6,
+     "anim": "idle"
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -5.8,
+      0,
+      6.2
+     ],
+     "ry": 2.6,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "big": true,
+     "sign": "MEGA LEMONADE",
+     "price": "$5",
+     "color": "#ff5a5a",
+     "signBg": "#1d1630",
+     "signInk": "#e9ff4f",
+     "cups": 6
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     7,
+     17
+    ],
+    "to": [
+     3,
+     6.5,
+     14
+    ],
+    "look": [
+     -1,
+     4,
+     1
+    ],
+    "lookTo": [
+     -1,
+     4,
+     1
+    ],
+    "fov": 45
+   },
+   "crowd": {
+    "n": 5,
+    "area": [
+     -9,
+     -3,
+     3,
+     8
+    ],
+    "anim": "idle",
+    "ry": 2.6,
+    "icon": "$"
+   },
+   "vo": 6.062
+  },
+  {
+   "set": "street",
+   "dur": 5.02,
+   "text": "By day three, Pia was ready to give up. She was packing up the cups... when she saw him.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "sign": "PIA'S LEMONADE",
+     "price": "25\u00a2",
+     "color": "#ffe066"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     5,
+     4.6
+    ],
+    "to": [
+     0.2,
+     4.8,
+     3.6
+    ],
+    "look": [
+     0,
+     4,
+     -0.8
+    ],
+    "lookTo": [
+     0,
+     3.9,
+     -0.8
+    ],
+    "fov": 40
+   },
+   "vo": 4.699
+  },
+  {
+   "set": "street",
+   "dur": 6.3,
+   "text": "Grandpa Gus, walking home in the heat. Tired. Thirsty. Rex charged him *five* *dollars* for one cup.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -7,
+      0,
+      2.2
+     ],
+     "to": [
+      -1.5,
+      0,
+      2.2
+     ],
+     "ry": 1.57,
+     "anim": "walk",
+     "speed": 0.6,
+     "face": {
+      "expr": "sad",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     -7,
+     4.9,
+     10
+    ],
+    "to": [
+     -1.5,
+     4.7,
+     9
+    ],
+    "look": [
+     -7,
+     3.6,
+     2.2
+    ],
+    "lookTo": [
+     -1.5,
+     3.7,
+     2.2
+    ],
+    "fov": 44
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      -1.5,
+      6,
+      2.2
+     ],
+     "at": 0.3,
+     "s": 0.7
+    }
+   ],
+   "vo": 5.98,
+   "autoShots": false,
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -7,
+       4.9,
+       10
+      ],
+      "to": [
+       -1.5,
+       4.7,
+       9
+      ],
+      "look": [
+       -7,
+       3.6,
+       2.2
+      ],
+      "lookTo": [
+       -1.5,
+       3.7,
+       2.2
+      ],
+      "fov": 44
+     }
+    },
+    {
+     "at": 0.6,
+     "cam": {
+      "from": [
+       -1.2,
+       4.9,
+       6.6
+      ],
+      "to": [
+       -1.4,
+       4.8,
+       5.6
+      ],
+      "look": [
+       -2,
+       4.4,
+       2.2
+      ],
+      "lookTo": [
+       -1.6,
+       4.4,
+       2.2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "dur": 5.25,
+   "text": "So Pia poured him one... for *free.* No catch. She just said, you look like you need this.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      1.2,
+      0,
+      -0.8
+     ],
+     "ry": -0.5,
+     "anim": "point",
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -1.8,
+      0,
+      2.6
+     ],
+     "ry": 2.4,
+     "anim": "idle",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      1.2,
+      0,
+      0.9
+     ],
+     "sign": "PIA'S LEMONADE",
+     "price": "25\u00a2",
+     "color": "#ffe066"
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.2,
+      2.7,
+      1.9
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     3.4,
+     5.4,
+     9.5
+    ],
+    "to": [
+     2.8,
+     5.1,
+     8
+    ],
+    "look": [
+     -0.4,
+     3.8,
+     1
+    ],
+    "lookTo": [
+     -0.4,
+     3.9,
+     1
+    ],
+    "fov": 46
+   },
+   "vo": 4.928
+  },
+  {
+   "set": "street",
+   "dur": 4.32,
+   "text": "The next morning, Gus came back. And he brought the *whole* neighborhood with him.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -2.2,
+      0,
+      3
+     ],
+     "ry": 2.8,
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3.6,
+      0,
+      4.6
+     ],
+     "ry": 2.8,
+     "anim": "idle"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -5,
+      0,
+      6.2
+     ],
+     "ry": 2.8,
+     "anim": "idle"
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -6.4,
+      0,
+      7.8
+     ],
+     "ry": 2.8,
+     "anim": "idle"
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -7.8,
+      0,
+      9.4
+     ],
+     "ry": 2.8,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "sign": "PIA'S LEMONADE",
+     "price": "25\u00a2",
+     "color": "#ffe066",
+     "cups": 6
+    }
+   ],
+   "cam": {
+    "from": [
+     6,
+     7,
+     18
+    ],
+    "to": [
+     5,
+     6.4,
+     15
+    ],
+    "look": [
+     -2.5,
+     3.4,
+     3
+    ],
+    "lookTo": [
+     -2.5,
+     3.4,
+     3
+    ],
+    "fov": 45
+   },
+   "crowd": {
+    "n": 6,
+    "area": [
+     -12,
+     -4,
+     8,
+     13
+    ],
+    "anim": "walk",
+    "ry": 2.8,
+    "to": [
+     1.5,
+     -1.5
+    ]
+   },
+   "vo": 4.002
+  },
+  {
+   "set": "street",
+   "dur": 6.27,
+   "text": "Pia sold out by noon. Rex closed his stand by Friday. Kindness is the best *business* *plan.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stand",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "sign": "SOLD OUT!",
+     "price": "thank you!",
+     "color": "#ffe066",
+     "cups": 0
+    },
+    {
+     "type": "coin",
+     "pos": [
+      -0.8,
+      2.5,
+      1.2
+     ],
+     "spin": 3
+    },
+    {
+     "type": "coin",
+     "pos": [
+      0.6,
+      2.5,
+      1.4
+     ],
+     "spin": 2.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     5.6,
+     9
+    ],
+    "to": [
+     0.3,
+     5,
+     6.5
+    ],
+    "look": [
+     0,
+     4,
+     -0.5
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     -0.5
+    ],
+    "fov": 40
+   },
+   "vo": 5.949
+  }
+ ]
+}

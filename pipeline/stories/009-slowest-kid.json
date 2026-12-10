@@ -1,0 +1,550 @@
+{
+ "title": "The Slowest Kid in the Race",
+ "mood": "warm",
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Sam was the *slowest* kid in Blockhaven. Every race, every year... dead last. Kids called him the Turtle.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     4.8,
+     7.5
+    ],
+    "to": [
+     0.3,
+     4.6,
+     5.2
+    ],
+    "look": [
+     0,
+     4,
+     0.6
+    ],
+    "lookTo": [
+     0,
+     4.1,
+     0.6
+    ],
+    "fov": 42
+   },
+   "vo": 6.291,
+   "dur": 6.61
+  },
+  {
+   "set": "street",
+   "text": "This year, the big race went down Main Street. Rex was the favorite. He'd already practiced his *winning* *speech.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2.6,
+      0,
+      1
+     ],
+     "ry": 0.5,
+     "anim": "idle"
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.6,
+      0,
+      1
+     ],
+     "ry": -0.5,
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     13
+    ],
+    "to": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     0,
+     3.8,
+     0.6
+    ],
+    "lookTo": [
+     0,
+     4,
+     0.6
+    ],
+    "fov": 44
+   },
+   "setOpts": {
+    "shops": true
+   },
+   "crowd": {
+    "n": 6,
+    "area": [
+     -9,
+     9,
+     -3.5,
+     -1.5
+    ],
+    "anim": "cheer",
+    "ry": 0,
+    "expr": "happy"
+   },
+   "vo": 6.284,
+   "dur": 6.6
+  },
+  {
+   "set": "street",
+   "text": "The whistle blew. Everyone *exploded* off the line. Sam fell behind in about... two seconds.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -6,
+      0,
+      4
+     ],
+     "to": [
+      8,
+      0,
+      4
+     ],
+     "ry": 1.57,
+     "anim": "run",
+     "toEase": false
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -7,
+      0,
+      6
+     ],
+     "to": [
+      6,
+      0,
+      6
+     ],
+     "ry": 1.57,
+     "anim": "run",
+     "toEase": false
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -7.5,
+      0,
+      2.4
+     ],
+     "to": [
+      5,
+      0,
+      2.4
+     ],
+     "ry": 1.57,
+     "anim": "run",
+     "toEase": false
+    },
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      -9,
+      0,
+      5
+     ],
+     "to": [
+      -4,
+      0,
+      5
+     ],
+     "ry": 1.57,
+     "anim": "run",
+     "speed": 0.7,
+     "toEase": false
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     6,
+     20
+    ],
+    "to": [
+     1,
+     6,
+     20
+    ],
+    "look": [
+     -4,
+     3,
+     4
+    ],
+    "lookTo": [
+     1,
+     3,
+     4
+    ],
+    "fov": 46
+   },
+   "setOpts": {
+    "shops": true
+   },
+   "vo": 5.306,
+   "dur": 5.63
+  },
+  {
+   "set": "street",
+   "shake": 0.4,
+   "text": "Then, right before the finish line, Pia *tripped.* Hard. Everyone ran right past her. Nobody stopped.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad",
+      "lashes": true
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      2,
+      0,
+      5.5
+     ],
+     "to": [
+      9,
+      0,
+      5.5
+     ],
+     "ry": 1.57,
+     "anim": "run",
+     "toEase": false
+    }
+   ],
+   "cam": {
+    "from": [
+     -3,
+     5,
+     12
+    ],
+    "to": [
+     -2,
+     4.6,
+     10
+    ],
+    "look": [
+     0.5,
+     3.4,
+     4.4
+    ],
+    "lookTo": [
+     0.5,
+     3.4,
+     4.4
+    ],
+    "fov": 44
+   },
+   "setOpts": {
+    "shops": true
+   },
+   "vo": 5.699,
+   "dur": 6.02
+  },
+  {
+   "set": "street",
+   "text": "Except the Turtle. Sam stopped running, knelt down, and said, *Come* *on.* We'll finish together.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      -1.6,
+      0,
+      4.2
+     ],
+     "ry": 1.2,
+     "anim": "talk",
+     "face": {
+      "expr": "smile"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0.6,
+      0,
+      4
+     ],
+     "ry": -1.2,
+     "anim": "idle",
+     "face": {
+      "expr": "sad",
+      "lashes": true
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10.5
+    ],
+    "to": [
+     -0.3,
+     4.8,
+     8.8
+    ],
+    "look": [
+     -0.5,
+     4,
+     4.1
+    ],
+    "lookTo": [
+     -0.5,
+     4.1,
+     4.1
+    ],
+    "fov": 42
+   },
+   "vo": 5.035,
+   "dur": 5.36
+  },
+  {
+   "set": "street",
+   "text": "They crossed the line *last.* Arm in arm. And the whole street went *crazy.* Louder than they cheered for Rex.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      -0.8,
+      0,
+      4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.4,
+      0,
+      4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      -4,
+      0,
+      0.4
+     ],
+     "ry": 0.6,
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      4.4,
+      0,
+      0.4
+     ],
+     "ry": -0.6,
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      6.5,
+      0,
+      2
+     ],
+     "ry": -1,
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.3,
+      0.08,
+      5.6
+     ],
+     "w": 9,
+     "h": 0.05,
+     "d": 0.4,
+     "color": "#ffffff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     17
+    ],
+    "to": [
+     0,
+     5.6,
+     13.5
+    ],
+    "look": [
+     0.3,
+     3.6,
+     3
+    ],
+    "lookTo": [
+     0.3,
+     3.8,
+     3
+    ],
+    "fov": 46
+   },
+   "setOpts": {
+    "shops": true
+   },
+   "crowd": {
+    "n": 8,
+    "area": [
+     -10,
+     10,
+     -3,
+     -0.5
+    ],
+    "anim": "cheer",
+    "ry": 0,
+    "expr": "joy",
+    "icon": "heart"
+   },
+   "vo": 5.983,
+   "dur": 6.3
+  },
+  {
+   "set": "street",
+   "text": "Sam never won a race. But that day, he got the only trophy that matters: *Best* *Teammate.* Forever.",
+   "actors": [
+    {
+     "char": "kid",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24"
+     },
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "coin",
+     "pos": [
+      0.9,
+      6.6,
+      1.0
+     ],
+     "spin": 2.5,
+     "scale": 1.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     5,
+     8
+    ],
+    "to": [
+     0.3,
+     4.8,
+     5.6
+    ],
+    "look": [
+     0,
+     4.3,
+     0.6
+    ],
+    "lookTo": [
+     0,
+     4.5,
+     0.6
+    ],
+    "fov": 42
+   },
+   "vo": 5.703,
+   "dur": 6.02
+  }
+ ]
+}

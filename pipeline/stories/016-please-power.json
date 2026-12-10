@@ -1,0 +1,526 @@
+{
+ "title": "The Magic Word",
+ "mood": "playful",
+ "scenes": [
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Pia found out she had super strength on a Tuesday. But there was a catch. It only worked when someone said *please.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      0,
+      6.4,
+      0.6
+     ],
+     "at": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.9,
+     7.6
+    ],
+    "to": [
+     0.3,
+     4.7,
+     5.4
+    ],
+    "look": [
+     0,
+     4.1,
+     0.6
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.6
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Milo said, Pia, could you *please* move your backpack? She picked up the *whole* *car* instead.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.6,
+      0,
+      3
+     ],
+     "ry": 0.6,
+     "anim": "cheer",
+     "face": {
+      "expr": "happy",
+      "lashes": true
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.6,
+      0,
+      1.2
+     ],
+     "ry": -0.6,
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "pos": [
+      -1.6,
+      0,
+      6
+     ],
+     "to": [
+      -1.6,
+      6.2,
+      5.4
+     ],
+     "color": "#2f9bff"
+    }
+   ],
+   "cam": {
+    "from": [
+     1,
+     5.8,
+     15
+    ],
+    "to": [
+     0.6,
+     6.2,
+     12.5
+    ],
+    "look": [
+     0,
+     3.6,
+     3.5
+    ],
+    "lookTo": [
+     0,
+     4.8,
+     3.5
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Soon the whole town was asking. Please move this tree. Please lift this piano. Blockhaven had never been so *polite.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy",
+      "lashes": true
+     }
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     -3.5,
+     3.5,
+     3,
+     6.5
+    ],
+    "anim": "talk",
+    "ry": 3.14,
+    "icon": "heart",
+    "expr": "happy"
+   },
+   "cam": {
+    "from": [
+     0,
+     6.8,
+     15
+    ],
+    "to": [
+     0,
+     6.3,
+     12.5
+    ],
+    "look": [
+     0,
+     3.6,
+     2.4
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     2.4
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Except Rex. Rex didn't say please. Not to teachers. Not to his mom. Not to *anybody.* Ever.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "anger",
+     "pos": [
+      0,
+      6.3,
+      0.6
+     ],
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.9,
+     7.6
+    ],
+    "to": [
+     0.3,
+     4.7,
+     5.4
+    ],
+    "look": [
+     0,
+     4.1,
+     0.6
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.6
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "shake": 1.2,
+   "text": "Then a huge gust of wind knocked a billboard down. *Right* on top of Rex's brand new bike.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -2.6,
+      0,
+      1.6
+     ],
+     "ry": 0.6,
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      1.4,
+      1.0,
+      0.6
+     ],
+     "rot": [
+      0,
+      0,
+      0.25
+     ],
+     "w": 5.2,
+     "h": 0.5,
+     "d": 3.2,
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.4,
+      1.3,
+      0.6
+     ],
+     "rot": [
+      0,
+      0,
+      0.25
+     ],
+     "w": 4.6,
+     "h": 0.3,
+     "d": 2.6,
+     "color": "#ffcd1f"
+    },
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      -2.6,
+      6.3,
+      1.6
+     ],
+     "at": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     7,
+     11
+    ],
+    "to": [
+     -0.6,
+     6.4,
+     9
+    ],
+    "look": [
+     0,
+     2.2,
+     1
+    ],
+    "lookTo": [
+     0,
+     2.4,
+     1
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "He pulled. He pushed. He yelled. Pia just stood there... *waiting.* Finally, Rex sighed. And very quietly whispered the magic word.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.6,
+      0,
+      1.4
+     ],
+     "ry": 0.6,
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      3.4,
+      0,
+      2.6
+     ],
+     "ry": -0.7,
+     "anim": "idle",
+     "face": {
+      "expr": "smug",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      -1.6,
+      6,
+      1.4
+     ],
+     "at": 0.3,
+     "s": 0.7
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.4,
+      1.0,
+      0.6
+     ],
+     "rot": [
+      0,
+      0,
+      0.25
+     ],
+     "w": 5.2,
+     "h": 0.5,
+     "d": 3.2,
+     "color": "#ff9ec1"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     10
+    ],
+    "to": [
+     0,
+     5.1,
+     8.2
+    ],
+    "look": [
+     0.2,
+     4,
+     1.2
+    ],
+    "lookTo": [
+     0.2,
+     4.1,
+     1.2
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "One finger. Billboard gone. And Rex has said please ever since. Even to his *cereal.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "ry": -0.4,
+     "anim": "point",
+     "face": {
+      "expr": "happy",
+      "lashes": true
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -1.8,
+      0,
+      1.6
+     ],
+     "ry": 0.5,
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.6,
+      1.0,
+      0.2
+     ],
+     "to": [
+      0.6,
+      9.5,
+      -1
+     ],
+     "rot": [
+      0,
+      0,
+      0.1
+     ],
+     "w": 5.2,
+     "h": 0.5,
+     "d": 3.2,
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      -1.8,
+      6.4,
+      1.6
+     ],
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.6,
+     12
+    ],
+    "to": [
+     0,
+     5.4,
+     9.6
+    ],
+    "look": [
+     0,
+     4,
+     1
+    ],
+    "lookTo": [
+     0,
+     4.4,
+     1
+    ],
+    "fov": 46
+   }
+  }
+ ]
+}

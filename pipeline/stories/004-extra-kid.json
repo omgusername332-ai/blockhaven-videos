@@ -1,0 +1,512 @@
+{
+ "title": "The Extra Kid in the Class Photo",
+ "mood": "spooky",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "Class photo day!"
+   },
+   "dur": 5.86,
+   "text": "There are exactly *twenty-three* kids in my class. I know, because I count them every single morning.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     4.7,
+     5.2
+    ],
+    "to": [
+     0.2,
+     4.6,
+     4
+    ],
+    "look": [
+     0,
+     4.2,
+     0
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0
+    ],
+    "fov": 40
+   },
+   "vo": 5.536
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "Class photo day!"
+   },
+   "dur": 4.36,
+   "text": "So when our class photo came back... I counted it twice. *Twenty-four.*",
+   "props": [
+    {
+     "type": "photo",
+     "pos": [
+      0,
+      4.5,
+      -5.85
+     ],
+     "w": 7,
+     "extra": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     4.5
+    ],
+    "to": [
+     0,
+     5.2,
+     1.5
+    ],
+    "look": [
+     0,
+     5,
+     -5.9
+    ],
+    "lookTo": [
+     0,
+     5.3,
+     -5.9
+    ],
+    "fov": 44
+   },
+   "vo": 4.042
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#cfc6b8",
+    "furniture": [
+     "frames"
+    ],
+    "bg": "#2a2630"
+   },
+   "dur": 6.29,
+   "shake": 0,
+   "text": "In the very back row, behind everyone... a kid with *no* *face.* Just smooth skin where a face should be.",
+   "props": [
+    {
+     "type": "photo",
+     "pos": [
+      0,
+      4.5,
+      -5.85
+     ],
+     "w": 7,
+     "extra": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.1,
+     6.1,
+     -3.2
+    ],
+    "to": [
+     0.25,
+     6.1,
+     -4.0
+    ],
+    "look": [
+     0.28,
+     6.1,
+     -5.9
+    ],
+    "lookTo": [
+     0.28,
+     6.1,
+     -5.9
+    ],
+    "fov": 40
+   },
+   "vo": 5.969,
+   "autoShots": false,
+   "actors": [
+    {
+     "char": "npc",
+     "look": {
+      "shirt": "#6a6a80",
+      "sleeve": "#6a6a80",
+      "pants": "#3a3a4a",
+      "hair": "#2a2a2a",
+      "hairType": "short",
+      "skin": "#e8dcc8"
+     },
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "blank"
+     }
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     -4,
+     4,
+     1.2,
+     2.2
+    ],
+    "anim": "idle",
+    "ry": 0,
+    "expr": "smile",
+    "clear": true
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.2,
+       5.6,
+       0.5
+      ],
+      "to": [
+       0.28,
+       5.9,
+       -1.2
+      ],
+      "look": [
+       0.28,
+       6.0,
+       -5.9
+      ],
+      "lookTo": [
+       0.28,
+       6.1,
+       -5.9
+      ],
+      "fov": 44
+     }
+    },
+    {
+     "at": 0.45,
+     "cam": {
+      "from": [
+       0,
+       4.9,
+       8
+      ],
+      "to": [
+       0,
+       4.8,
+       7
+      ],
+      "look": [
+       0,
+       4.6,
+       2.8
+      ],
+      "lookTo": [
+       0,
+       4.65,
+       2.8
+      ],
+      "fov": 40,
+      "still": true
+     }
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#fff1c9",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "Class photo day!"
+   },
+   "dur": 5.39,
+   "text": "I showed my teacher. She looked right at it and said, Pia, there's nobody there. You're *imagining* it.",
+   "actors": [
+    {
+     "char": "teacher",
+     "pos": [
+      1.4,
+      0,
+      -3.4
+     ],
+     "ry": -0.4,
+     "anim": "talk",
+     "face": {
+      "expr": "neutral",
+      "glasses": true,
+      "lashes": true
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1.8,
+      0,
+      -1.6
+     ],
+     "ry": 0.9,
+     "anim": "scared",
+     "face": {
+      "expr": "scared",
+      "lashes": true
+     }
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     5.2,
+     8
+    ],
+    "to": [
+     -0.5,
+     5,
+     6.4
+    ],
+    "look": [
+     0,
+     3.8,
+     -2.6
+    ],
+    "lookTo": [
+     0,
+     3.8,
+     -2.6
+    ],
+    "fov": 42
+   },
+   "vo": 5.066
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#9a8fb8",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "",
+    "night": true
+   },
+   "dur": 5.22,
+   "text": "The next morning, there was a brand new desk in our classroom. Nobody saw who brought it in.",
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      1.2,
+      -2
+     ],
+     "w": 3,
+     "h": 0.25,
+     "d": 1.8,
+     "color": "#d9a05b"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      3,
+      -2
+     ],
+     "color": "#8a5cff",
+     "r": 0.15,
+     "i": 10
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     8,
+     14
+    ],
+    "to": [
+     0,
+     6,
+     8
+    ],
+    "look": [
+     0,
+     2,
+     -2
+    ],
+    "lookTo": [
+     0,
+     2,
+     -2
+    ],
+    "fov": 42
+   },
+   "vo": 4.902
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#9a8fb8",
+    "furniture": [
+     "board",
+     "desks",
+     "clock"
+    ],
+    "boardText": "",
+    "night": true
+   },
+   "dur": 4.58,
+   "shake": 0.5,
+   "text": "I walked over to read the name tag. My hands were shaking. It said... *PIA.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -2.6,
+      0,
+      0.6
+     ],
+     "ry": 0.6,
+     "anim": "shock",
+     "face": {
+      "expr": "scared",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "color": "#ff2d2d",
+     "r": 0.12,
+     "i": 14
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     5,
+     6
+    ],
+    "to": [
+     -0.6,
+     4.8,
+     4.4
+    ],
+    "look": [
+     -2.6,
+     4.2,
+     0.6
+    ],
+    "lookTo": [
+     -2.6,
+     4.3,
+     0.6
+    ],
+    "fov": 40
+   },
+   "vo": 4.258
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "wall": "#3a3350",
+    "furniture": [
+     "desks"
+    ],
+    "night": true
+   },
+   "dur": 5.25,
+   "text": "Which is strange... because when I turned around, someone was already sitting at *my* desk. \ud83d\udc40",
+   "actors": [
+    {
+     "char": "shadow",
+     "pos": [
+      0,
+      0.45,
+      2.6
+     ],
+     "ry": 3.14,
+     "anim": "sit"
+    }
+   ],
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      7,
+      -1
+     ],
+     "color": "#5a4cff",
+     "r": 0.1,
+     "i": 6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     -1.2
+    ],
+    "to": [
+     0,
+     4.4,
+     -0.4
+    ],
+    "look": [
+     0,
+     3.9,
+     2.6
+    ],
+    "lookTo": [
+     0,
+     3.9,
+     2.6
+    ],
+    "fov": 40
+   },
+   "vo": 4.93
+  }
+ ]
+}

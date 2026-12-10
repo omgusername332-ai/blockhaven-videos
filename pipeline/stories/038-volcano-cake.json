@@ -1,0 +1,1559 @@
+{
+ "title": "The Volcano Cake",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "room",
+   "text": "It was Mom's birthday. And Dad had a plan. He would bake her a cake. From *scratch.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "soup",
+     "pos": [
+      0,
+      2.7,
+      -3.2
+     ],
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "on": "dad"
+    }
+   ],
+   "cards": [
+    {
+     "text": "MOM'S BIRTHDAY",
+     "at": 0,
+     "dur": 1.6,
+     "color": "#ff9ec1"
+    }
+   ],
+   "vo": 4.407,
+   "dur": 4.73
+  },
+  {
+   "set": "room",
+   "text": "Milo had one question. Dad... have you ever baked *anything?* Dad thought about it. I've *seen* it on TV.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2,
+      0,
+      1.2
+     ],
+     "anim": "facepalm",
+     "ry": -0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "soup",
+     "pos": [
+      0,
+      2.7,
+      -3.2
+     ],
+     "scale": 1.6
+    }
+   ],
+   "vo": 5.716,
+   "dur": 6.04
+  },
+  {
+   "set": "room",
+   "text": "Step one. Two eggs. Dad cracked one. It exploded. He cracked another. It exploded *harder.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "soup",
+     "pos": [
+      0,
+      2.7,
+      -3.2
+     ],
+     "scale": 1.6
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.6,
+      2.8,
+      -2.8
+     ],
+     "w": 0.3,
+     "h": 0.2,
+     "d": 0.3,
+     "color": "#ffe066",
+     "to": [
+      -2.0,
+      5,
+      1.6
+     ],
+     "arc": 1,
+     "toAt": 0.2,
+     "toEnd": 0.5
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.19999999999999996,
+      3.0999999999999996,
+      -2.8
+     ],
+     "w": 0.3,
+     "h": 0.2,
+     "d": 0.3,
+     "color": "#ffe066",
+     "to": [
+      -0.8,
+      5,
+      1.6
+     ],
+     "arc": 1,
+     "toAt": 0.30000000000000004,
+     "toEnd": 0.6
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.20000000000000007,
+      2.8,
+      -2.8
+     ],
+     "w": 0.3,
+     "h": 0.2,
+     "d": 0.3,
+     "color": "#ffe066",
+     "to": [
+      0.3999999999999999,
+      5,
+      1.6
+     ],
+     "arc": 1,
+     "toAt": 0.4,
+     "toEnd": 0.7
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.6000000000000002,
+      3.0999999999999996,
+      -2.8
+     ],
+     "w": 0.3,
+     "h": 0.2,
+     "d": 0.3,
+     "color": "#ffe066",
+     "to": [
+      1.5999999999999996,
+      5,
+      1.6
+     ],
+     "arc": 1,
+     "toAt": 0.5,
+     "toEnd": 0.8
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.0,
+      2.8,
+      -2.8
+     ],
+     "w": 0.3,
+     "h": 0.2,
+     "d": 0.3,
+     "color": "#ffe066",
+     "to": [
+      2.8,
+      5,
+      1.6
+     ],
+     "arc": 1,
+     "toAt": 0.6000000000000001,
+     "toEnd": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.45,
+     "dur": 0.1
+    },
+    {
+     "type": "flash",
+     "at": 0.7,
+     "dur": 0.1
+    }
+   ],
+   "hud": [
+    {
+     "text": "EGGS USED:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "{n}",
+     "from": 0,
+     "to": 36,
+     "pos": "top",
+     "count": 3.4,
+     "delay": 0.8,
+     "slot": 0
+    }
+   ],
+   "vo": 5.23,
+   "dur": 5.55
+  },
+  {
+   "set": "room",
+   "text": "Step two. Mix on low. Dad turned the mixer to *high.* The flour went everywhere. *Everywhere.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "dizzy"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#ffffff",
+      "pants": "#eeeeee",
+      "skin": "#f4f4f4"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      3,
+      0,
+      1.2
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e8e8f0"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "soup",
+     "pos": [
+      0,
+      2.7,
+      -3.2
+     ],
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 160
+    },
+    {
+     "type": "tint",
+     "at": 0.2,
+     "color": "#ffffff",
+     "s": 0.25
+    }
+   ],
+   "shake": 99,
+   "hud": [
+    {
+     "text": "EGGS USED:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "36",
+     "pos": "top",
+     "count": 3.4,
+     "delay": 0.8,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FLOUR ON CEILING:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}%",
+     "from": 0,
+     "to": 80,
+     "pos": "top2",
+     "count": 2,
+     "delay": 0.6,
+     "slot": 1
+    }
+   ],
+   "vo": 5.254,
+   "dur": 5.57
+  },
+  {
+   "set": "room",
+   "text": "The recipe said bake for thirty minutes at three-fifty. Dad thought: hotter is *faster.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      3,
+      1.6,
+      -3.4
+     ],
+     "w": 2,
+     "h": 2.4,
+     "d": 1.6,
+     "color": "#2a2a3a"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      3,
+      1.6,
+      -2.5
+     ],
+     "r": 0.5,
+     "color": "#ff6a1a",
+     "i": 6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.55,
+     "on": "dad",
+     "text": "HOTTER = FASTER!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "EGGS USED:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "36",
+     "pos": "top",
+     "count": 3.4,
+     "delay": 0.8,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FLOUR ON CEILING:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "80%",
+     "pos": "top2",
+     "count": 2,
+     "delay": 0.6,
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "OVEN:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "{n}\u00b0",
+     "from": 350,
+     "to": 900,
+     "pos": "top3",
+     "count": 2,
+     "delay": 1.6,
+     "slot": 2
+    }
+   ],
+   "vo": 4.994,
+   "dur": 5.31
+  },
+  {
+   "set": "room",
+   "text": "Six minutes later, the smoke alarm went off. Then the second one. Then the one in the *garage.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      3,
+      0,
+      1.2
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      3,
+      1.6,
+      -3.4
+     ],
+     "w": 2,
+     "h": 2.4,
+     "d": 1.6,
+     "color": "#2a2a3a"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      3,
+      2.4,
+      -2.5
+     ],
+     "r": 1,
+     "color": "#ff6a1a",
+     "i": 20
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.3,
+     "dur": 0.15,
+     "color": "#ff3b3b"
+    },
+    {
+     "type": "flash",
+     "at": 0.55,
+     "dur": 0.15,
+     "color": "#ff3b3b"
+    },
+    {
+     "type": "flash",
+     "at": 0.8,
+     "dur": 0.15,
+     "color": "#ff3b3b"
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "#888888",
+     "s": 0.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "FLOUR ON CEILING:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "80%",
+     "pos": "top2",
+     "count": 2,
+     "delay": 0.6,
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "OVEN:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "900\u00b0",
+     "pos": "top3",
+     "count": 2,
+     "delay": 1.6,
+     "slot": 2,
+     "carry": true
+    },
+    {
+     "text": "SMOKE ALARMS:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 0,
+     "to": 3,
+     "pos": "top",
+     "count": 2.4,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 5.415,
+   "dur": 5.73
+  },
+  {
+   "set": "street",
+   "text": "Ten minutes after that, the Blockhaven Fire Department was on the *lawn.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2,
+      0,
+      0.8
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "laughcry"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "truck",
+     "pos": [
+      9,
+      0,
+      7
+     ],
+     "text": "FIRE DEPT",
+     "color": "#e0283a",
+     "cab": "#e0283a"
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     1
+    ],
+    "anim": "laugh",
+    "lookAt": [
+     -2,
+     1
+    ],
+    "exprs": [
+     "laughcry",
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0,
+     "color": "#ff3b3b"
+    }
+   ],
+   "cam": {
+    "from": [
+     -3,
+     5,
+     17
+    ],
+    "look": [
+     2,
+     3,
+     2
+    ],
+    "fov": 42,
+    "to": [
+     -2.4,
+     4.6,
+     15
+    ]
+   },
+   "hud": [
+    {
+     "text": "SMOKE ALARMS:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3",
+     "pos": "top",
+     "count": 2.4,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FLOUR ON CEILING:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "80%",
+     "pos": "top2",
+     "count": 2,
+     "delay": 0.6,
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "OVEN:",
+     "at": 0,
+     "bg": "#ff3b3b",
+     "val": "900\u00b0",
+     "pos": "top3",
+     "count": 2,
+     "delay": 1.6,
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 3.976,
+   "dur": 4.3
+  },
+  {
+   "set": "room",
+   "text": "But the cake survived! Sort of. It was black on the outside. Raw in the middle. And it leaned like a *volcano.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.8,
+      3.3,
+      -3.2
+     ],
+     "w": 2,
+     "h": 1.2,
+     "d": 2,
+     "color": "#3a2a20",
+     "rot": [
+      0,
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.0,
+      4.3,
+      -3.2
+     ],
+     "w": 1.3,
+     "h": 1,
+     "d": 1.3,
+     "color": "#2a1a14",
+     "rot": [
+      0,
+      0,
+      0.4
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.3,
+      5.1,
+      -3.2
+     ],
+     "w": 0.7,
+     "h": 0.7,
+     "d": 0.7,
+     "color": "#ffe9a8",
+     "rot": [
+      0,
+      0,
+      0.5
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0.9,
+      5,
+      -3.2
+     ],
+     "r": 0.3,
+     "color": "#ff6a1a",
+     "i": 6
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "n": 20
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     4.6,
+     2
+    ],
+    "look": [
+     0.8,
+     3.6,
+     -3.2
+    ],
+    "fov": 42,
+    "to": [
+     0.8,
+     4.4,
+     1
+    ]
+   },
+   "autoShots": false,
+   "vo": 6.104,
+   "dur": 6.42
+  },
+  {
+   "set": "room",
+   "text": "Dad stuck forty candles in it. It's not ugly, he said. It's *rustic.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2,
+      0,
+      0.8
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.6,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.6,
+      3.3,
+      -3.2
+     ],
+     "w": 2,
+     "h": 1.2,
+     "d": 2,
+     "color": "#3a2a20",
+     "rot": [
+      0,
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.8,
+      4.3,
+      -3.2
+     ],
+     "w": 1.3,
+     "h": 1,
+     "d": 1.3,
+     "color": "#2a1a14",
+     "rot": [
+      0,
+      0,
+      0.4
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.1,
+      5.1,
+      -3.2
+     ],
+     "w": 0.7,
+     "h": 0.7,
+     "d": 0.7,
+     "color": "#ffe9a8",
+     "rot": [
+      0,
+      0,
+      0.5
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "pos": [
+      0.6,
+      4.6,
+      -3.2
+     ],
+     "r": 60,
+     "color": "#ffcd1f"
+    }
+   ],
+   "vo": 3.904,
+   "dur": 4.22
+  },
+  {
+   "set": "room",
+   "text": "Then the front door opened. Mom was home. *Early.* And she was holding a big white box.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -4,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "ry": 1.2,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#3aa7c9"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.4,
+      0,
+      0.8
+     ],
+     "anim": "shock",
+     "ry": -0.8,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -3.4,
+      3,
+      2.2
+     ],
+     "w": 1.4,
+     "h": 1,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.5,
+     "dur": 1
+    }
+   ],
+   "vo": 5.289,
+   "dur": 5.61
+  },
+  {
+   "set": "room",
+   "text": "She opened it. A perfect birthday cake. From the bakery. Happy birthday, *honey.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      1.2
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3aa7c9"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.6,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "cake",
+     "pos": [
+      -0.6,
+      3.1,
+      2.4
+     ],
+     "scale": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "pos": [
+      -0.6,
+      4,
+      2.4
+     ],
+     "r": 80
+    }
+   ],
+   "vo": 4.396,
+   "dur": 4.72
+  },
+  {
+   "set": "room",
+   "text": "Dad blinked. Honey... it's *your* birthday. Mom blinked. Honey... it's *yours.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#3aa7c9"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.6,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "cards": [
+    {
+     "text": "WAIT...",
+     "at": 0.45,
+     "dur": 1.2,
+     "color": "#ffcd1f",
+     "band": false
+    }
+   ],
+   "vo": 3.846,
+   "dur": 4.17
+  },
+  {
+   "set": "room",
+   "text": "Milo pulled out the calendar. Married for fifteen years. And neither of them ever noticed... they had the *same* *birthday.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      -5.4
+     ],
+     "lines": [
+      "DEC 10",
+      "MOM + DAD"
+     ],
+     "w": 2.6,
+     "h": 2,
+     "lift": 3.6,
+     "posts": false,
+     "bg": "#ffffff",
+     "ink": "#d9364a"
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.7
+    }
+   ],
+   "cards": [
+    {
+     "text": "SAME BIRTHDAY",
+     "at": 0.7,
+     "dur": 2,
+     "color": "#ff9ec1"
+    }
+   ],
+   "vo": 6.486,
+   "dur": 6.81
+  },
+  {
+   "set": "room",
+   "text": "They laughed until they cried. Then they ate the bakery cake. All of *it.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      1.2
+     ],
+     "anim": "laugh",
+     "ry": 0.5,
+     "face": {
+      "expr": "laughcry"
+     },
+     "look": {
+      "shirt": "#3aa7c9"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.6,
+      0,
+      0.8
+     ],
+     "anim": "laugh",
+     "ry": -0.5,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false,
+    "night": true
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.3,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 220
+    }
+   ],
+   "vo": 3.709,
+   "dur": 4.03
+  },
+  {
+   "set": "room",
+   "text": "And the volcano cake? Biscuit found it in the trash. He ate the whole thing in two bites. And then... he *burped* *smoke.*",
+   "actors": [],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "wag": 24
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.7,
+     "pos": [
+      0,
+      2.6,
+      1.6
+     ],
+     "text": "*BURP*",
+     "size": 46
+    },
+    {
+     "type": "tint",
+     "at": 0.75,
+     "color": "#888888",
+     "s": 0.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     2.8,
+     6
+    ],
+    "look": [
+     0,
+     2,
+     1.2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     2.6,
+     5
+    ]
+   },
+   "autoShots": false,
+   "vo": 6.684,
+   "dur": 7.0
+  },
+  {
+   "set": "room",
+   "text": "Best birthday ever, Mom said. Dad already has a plan for next year. Mom already has the fire department on *speed* *dial.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#3aa7c9"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.6,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "ry": -0.5,
+     "face": {
+      "expr": "star"
+     },
+     "id": "dad",
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#f08a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9",
+    "lampX": -6.5,
+    "cakes": false,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      -1,
+      3.6,
+      2
+     ],
+     "screen": "#e0283a"
+    }
+   ],
+   "hud": [
+    {
+     "text": "NEXT YEAR'S EGGS:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "72",
+     "slot": 0
+    }
+   ],
+   "vo": 7.17,
+   "dur": 7.49
+  }
+ ]
+}

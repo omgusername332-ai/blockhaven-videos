@@ -42,6 +42,7 @@ Already posted once: https://www.youtube.com/watch?v=1wASU-SZUuk (old version of
 
 ## Posting (owner said "post" on 2026-12-10)
 - Windsor.ai free plan allows only **1 YouTube upload per day** (resets midnight Pacific). Paid Basic plan = 100/day.
-- Queue + log: `pipeline/posting.json`. A daily scheduled task posts the next queued video and commits the log.
+- Queue + log: `pipeline/posting.json`. Post the next queued video once per day when the owner asks (no auto-post task exists; creating one was denied).
+- Owner (2026-12-10): make MORE SUPERNATURAL videos; owner will post them later. Do not post unless asked again.
 - Posted: 002 https://www.youtube.com/watch?v=NL1A_lBJiJQ (2026-12-10). 001 remake not posted (old 001 already up).
 - New approved videos: copy master to repo root as NNN.mp4, commit, append NNN to `queue`.

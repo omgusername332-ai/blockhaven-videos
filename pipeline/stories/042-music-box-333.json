@@ -1,0 +1,1821 @@
+{
+ "title": "The 3:33 Music Box",
+ "mood": "spooky",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Milo was staying a whole week at Grandma June's house. Cookies. Puzzles. Bed by nine. And one strange *rule.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      2
+     ],
+     "anim": "wave",
+     "ry": 0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "mom",
+     "pos": [
+      1.6,
+      0,
+      1.6
+     ],
+     "anim": "wave",
+     "ry": -0.4,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "cards": [
+    {
+     "text": "GRANDMA'S HOUSE",
+     "at": 0.2,
+     "dur": 1.6,
+     "sub": "7 NIGHTS"
+    }
+   ],
+   "vo": 6.937,
+   "dur": 7.26
+  },
+  {
+   "set": "room",
+   "text": "On the shelf sat a tiny silver music box. Never wind that, Grandma said softly. It was my sister *Rose's.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      0.4
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.8,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 2.4,
+     "dur": 1.2,
+     "x": 0.5,
+     "y": 0.42,
+     "color": "#ffcd1f"
+    }
+   ],
+   "vo": 6.856,
+   "dur": 7.18
+  },
+  {
+   "set": "room",
+   "text": "What happened to Rose? But Grandma just smiled... and changed the *subject.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 1.4
+    }
+   ],
+   "vo": 4.122,
+   "dur": 4.44
+  },
+  {
+   "set": "room",
+   "text": "That night, Milo woke up to music. Tiny, tinkly music. The clock said *three* *thirty-three.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "sleep"
+     },
+     "id": "milo",
+     "animAt": [
+      [
+       1.6,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "clock",
+     "poster"
+    ],
+    "blanket": "#5a8ad6"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "bubble",
+     "at": 0.8,
+     "pos": [
+      0,
+      7,
+      -2
+     ],
+     "text": "\u266a \u266b \u266a",
+     "size": 46
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "1",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.311,
+   "dur": 5.63
+  },
+  {
+   "set": "room",
+   "text": "He tiptoed downstairs. The music box was open. Playing. *All* *by* *itself.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.5,
+     "y": 0.55,
+     "r": 100
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     5.0,
+     -0.39999999999999947
+    ],
+    "look": [
+     0,
+     3.9,
+     -4.6
+    ],
+    "fov": 38,
+    "to": [
+     0.2,
+     4.8,
+     -1.1999999999999997
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.676,
+   "dur": 5.0
+  },
+  {
+   "set": "room",
+   "text": "Then it snapped shut. *Click.* Silence.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "anim": "scared",
+     "ry": 3.14,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.15
+    },
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 0.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 1.912,
+   "dur": 2.23
+  },
+  {
+   "set": "room",
+   "text": "Night two. Three thirty-three. Music again. But this time... the box wasn't on the shelf. It was on the *table.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      2.2,
+      1
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "w": 3,
+     "h": 2,
+     "d": 2,
+     "color": "#7a4a2a"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 1.8,
+     "dur": 1.2,
+     "x": 0.5,
+     "y": 0.6,
+     "color": "#ff3b3b"
+    }
+   ],
+   "cam": {
+    "from": [
+     3,
+     5,
+     6
+    ],
+    "look": [
+     0,
+     2.6,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     2.4,
+     4.4,
+     5
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "2",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.294,
+   "dur": 6.61
+  },
+  {
+   "set": "room",
+   "text": "Night three. On the floor. By the *hallway.* And the little dancer inside was pointing toward the *kitchen.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      4,
+      0.2,
+      2.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "speed",
+     "at": 1.8,
+     "dur": 1.4,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.4,
+     2.6,
+     6
+    ],
+    "look": [
+     4,
+     0.6,
+     2.6
+    ],
+    "fov": 38,
+    "to": [
+     2,
+     2.2,
+     5.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "3",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.701,
+   "dur": 6.02
+  },
+  {
+   "set": "room",
+   "text": "So Milo set up his phone to film the shelf all night. Whatever was moving it... he'd *see* *it.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": 3.14,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0,
+      3.6,
+      -1.6
+     ]
+    },
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "3",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.133,
+   "dur": 5.45
+  },
+  {
+   "set": "room",
+   "text": "In the morning he pressed play. Three thirty-two. Nothing. Three thirty-three...",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "rug"
+    ],
+    "tvX": 0
+   },
+   "props": [
+    {
+     "type": "tv",
+     "pos": [
+      0,
+      4.6,
+      -5.7
+     ],
+     "lines": [
+      "REC 3:32 AM",
+      "..."
+     ],
+     "bg": "#1d1630",
+     "ink": "#ffffff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:3{n} AM",
+     "from": 1,
+     "to": 3,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 3.953,
+   "dur": 4.27
+  },
+  {
+   "set": "room",
+   "text": "A girl. Glowing. Pigtails. Winding the music box with tiny see-through *hands.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0.5,
+      -2.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "rose",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 0.2,
+     "dur": 0.5
+    },
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 170
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.2,
+     3.6
+    ],
+    "look": [
+     0,
+     4.4,
+     -2.6
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     2.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.962,
+   "dur": 5.28
+  },
+  {
+   "set": "room",
+   "text": "Milo showed Grandma. Her hands started to *shake.* That's Rose, she whispered. Age ten. *Exactly* *like* *I* *remember* *her.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "anim": "shock",
+     "ry": 0.5,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.8,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.8
+    }
+   ],
+   "vo": 6.818,
+   "dur": 7.14
+  },
+  {
+   "set": "room",
+   "text": "When we were little, Rose played that box to wake me up for school. Every morning. Until the winter she got *sick.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      -2.4,
+      3.6,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(120,90,60,.22)"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "vo": 6.106,
+   "dur": 6.43
+  },
+  {
+   "set": "room",
+   "text": "So why is she waking us up *now?*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1
+    }
+   ],
+   "vo": 1.747,
+   "dur": 2.07
+  },
+  {
+   "set": "room",
+   "text": "Night four. Three thirty-three. The music wasn't tinkly anymore. It was *LOUD.* Like the box was *screaming.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "clock"
+    ],
+    "blanket": "#5a8ad6"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.4,
+     "pos": "milo",
+     "text": "\u266a\u266b\u266a\u266b\u266a!!",
+     "size": 52
+    },
+    {
+     "type": "glitch",
+     "at": 0.6,
+     "dur": 0.6
+    },
+    {
+     "type": "zoom",
+     "at": 0.4,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "4",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.883,
+   "dur": 6.2
+  },
+  {
+   "set": "room",
+   "text": "It was in the kitchen doorway now. Lid snapping open and shut. Open and shut. *Follow* *me.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -2.6,
+      0.5,
+      -1
+     ],
+     "anim": "point",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "rose",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#e8d8a8",
+    "floor": "#b8b0a0",
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      0.2,
+      2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.12
+    },
+    {
+     "type": "flash",
+     "at": 1.4,
+     "dur": 0.12
+    },
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.3,
+     "y": 0.45,
+     "r": 120
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "4",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.232,
+   "dur": 5.55
+  },
+  {
+   "set": "room",
+   "text": "Then Milo smelled it. Like rotten eggs. The old stove knob was turned on just a crack. *Gas.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#e8d8a8",
+    "floor": "#b8b0a0",
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(120,200,60,.16)"
+    },
+    {
+     "type": "ring",
+     "at": 1.8,
+     "dur": 1.4,
+     "x": 0.5,
+     "y": 0.6,
+     "color": "#ff3b3b"
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "4",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "GAS LEVEL:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}%",
+     "from": 12,
+     "to": 78,
+     "delay": 0.4,
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 5.792,
+   "dur": 6.11
+  },
+  {
+   "set": "room",
+   "text": "GRANDMA! WAKE UP! He grabbed her hand and they ran out the front door in their *pajamas.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      6,
+      0,
+      1
+     ],
+     "id": "milo"
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -5.4,
+      0,
+      1.2
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      3.6,
+      0,
+      1.2
+     ],
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2,
+     "dur": 2.2,
+     "dir": "h"
+    },
+    {
+     "type": "bubble",
+     "at": 0.4,
+     "pos": "milo",
+     "text": "WAKE UP!",
+     "size": 44
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     0,
+     4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0.6,
+     5,
+     9
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "4",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "GAS LEVEL:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "78%",
+     "delay": 0.4,
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 4.862,
+   "dur": 5.18
+  },
+  {
+   "set": "street",
+   "text": "The fire truck came in four minutes. The firefighter shook his head. Another hour... and this house wouldn't be *here.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.2,
+      0,
+      1.4
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "look": {
+      "shirt": "#2a2a3a",
+      "cap": "#e0283a"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -4,
+      0,
+      1.8
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -5.8,
+      0,
+      2.2
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "truck",
+     "pos": [
+      6,
+      0,
+      -1
+     ],
+     "color": "#e0283a",
+     "rot": [
+      0,
+      -1.57,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "at": 0,
+     "color": "rgba(255,40,40,.18)"
+    }
+   ],
+   "cam": {
+    "from": [
+     -3,
+     5.4,
+     12
+    ],
+    "look": [
+     1.6,
+     3,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     -2,
+     5,
+     10.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GAS LEVEL:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0% \u2713",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 6.243,
+   "dur": 6.56
+  },
+  {
+   "set": "street",
+   "text": "Grandma looked back at the house. In the window, a little glowing girl was *waving.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      3.6,
+      -2
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "rose",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0,
+     "x": 0.5,
+     "y": 0.42,
+     "r": 170
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     6
+    ],
+    "look": [
+     0,
+     6.6,
+     -2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     6.2,
+     4.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GAS LEVEL:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0% \u2713",
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 4.525,
+   "dur": 4.85
+  },
+  {
+   "set": "street",
+   "text": "Still waking me up, Rosie, Grandma laughed through her tears. Sixty-five years... and you're still *never* *late.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.6,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 1.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "GAS LEVEL:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0% \u2713",
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 5.896,
+   "dur": 6.22
+  },
+  {
+   "set": "room",
+   "text": "Grandma got a brand-new stove. And a gas detector. And the music box never played at three thirty-three *again.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.6,
+      0,
+      1.2
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#e8d8a8",
+    "floor": "#b8b0a0",
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHTS SILENT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 0,
+     "to": 30,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 6.608,
+   "dur": 6.93
+  },
+  {
+   "set": "room",
+   "text": "Except once. On Grandma's birthday. At *noon.* Playing Happy Birthday... a song that box was never *built* *to* *play.*",
+   "actors": [],
+   "setOpts": {
+    "night": false,
+    "wall": "#e8d8a8",
+    "floor": "#b8b0a0",
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      0,
+      2.2,
+      1
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "w": 3,
+     "h": 2,
+     "d": 2,
+     "color": "#7a4a2a"
+    },
+    {
+     "type": "cake",
+     "pos": [
+      1.8,
+      2.2,
+      1
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.6,
+     "r": 140
+    },
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "pos": [
+      0,
+      4.4,
+      1
+     ],
+     "text": "\u266a Happy Birthday \u266a",
+     "size": 36
+    }
+   ],
+   "cards": [
+    {
+     "text": "HAPPY BIRTHDAY",
+     "at": 4.2,
+     "dur": 2.2,
+     "sub": "LOVE, ROSE",
+     "color": "#b0c4ff"
+    }
+   ],
+   "cam": {
+    "from": [
+     3,
+     5,
+     6
+    ],
+    "look": [
+     0,
+     2.6,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     2.2,
+     4.2,
+     4.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHTS SILENT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "30",
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.884,
+   "dur": 7.2
+  }
+ ]
+}

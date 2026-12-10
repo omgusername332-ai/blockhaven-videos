@@ -1,0 +1,2176 @@
+{
+ "title": "Messages in the Snow",
+ "mood": "warm",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "park",
+   "text": "On the first snow day of the year, Theo took the sled down Dead Man's Hill. He did *not* make it to the bottom.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      3,
+      -4
+     ],
+     "anim": "scared",
+     "ry": 0.9,
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      4,
+      0,
+      2
+     ],
+     "id": "theo0"
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "morning",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -6,
+      2.6,
+      -4
+     ],
+     "w": 2.6,
+     "h": 0.3,
+     "d": 1.2,
+     "color": "#e0483c",
+     "to": [
+      4,
+      -0.4,
+      2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    },
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    },
+    {
+     "type": "flash",
+     "at": 0.85,
+     "dur": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     9,
+     5,
+     14
+    ],
+    "look": [
+     -1,
+     2.4,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     8,
+     4.6,
+     12.4
+    ]
+   },
+   "autoShots": false,
+   "shake": 0,
+   "vo": 6.053,
+   "dur": 6.37
+  },
+  {
+   "set": "room",
+   "text": "Broken leg. Three weeks in the hospital. He'd miss the Winter Festival. The *whole* thing.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "noClose": false
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 30
+    }
+   ],
+   "cards": [
+    {
+     "text": "WINTER FESTIVAL: 14 DAYS",
+     "at": 0.55,
+     "dur": 2,
+     "color": "#7fd4ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 1,
+     "to": 1,
+     "slot": 0
+    }
+   ],
+   "vo": 4.551,
+   "dur": 4.87
+  },
+  {
+   "set": "room",
+   "text": "Nobody visited. His friends were all out sledding. All he could see was the empty park below his *window.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "theo",
+     "noClose": false
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     5.4,
+     5
+    ],
+    "look": [
+     -4.5,
+     4,
+     -1.8
+    ],
+    "fov": 42,
+    "to": [
+     -1.6,
+     5,
+     3.6
+    ]
+   },
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 1,
+     "to": 3,
+     "count": 1.4,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 6.201,
+   "dur": 6.52
+  },
+  {
+   "set": "park",
+   "text": "Then, on the third morning, Theo looked out the window... and *froze.*",
+   "actors": [],
+   "setOpts": {
+    "theme": "snow",
+    "time": "morning",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "snowtext",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "text": "HI\nTHEO",
+     "w": 8,
+     "h": 7
+    }
+   ],
+   "fx": [
+    {
+     "type": "window",
+     "at": 0
+    },
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 50
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     15,
+     15
+    ],
+    "look": [
+     0,
+     0,
+     -1.5
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     14.4,
+     13.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3",
+     "count": 1.4,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.469,
+   "dur": 3.79
+  },
+  {
+   "set": "room",
+   "text": "Someone had stamped giant letters in the snow. HI THEO. Thirty feet *wide.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "animAt": [
+      [
+       2.6,
+       "sit",
+       {
+        "expr": "star"
+       }
+      ]
+     ],
+     "noClose": false
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "on": "theo"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 3,
+     "to": 3,
+     "slot": 0
+    },
+    {
+     "text": "SNOW MESSAGES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "pos": "top2",
+     "delay": 1,
+     "slot": 1
+    }
+   ],
+   "vo": 4.503,
+   "dur": 4.82
+  },
+  {
+   "set": "park",
+   "text": "The next morning, a new one. GET WELL SOON. With a snowman army *waving.*",
+   "actors": [],
+   "setOpts": {
+    "theme": "snow",
+    "time": "morning",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "snowtext",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "text": "GET\nWELL",
+     "w": 8,
+     "h": 7
+    },
+    {
+     "type": "snowman",
+     "pos": [
+      -8,
+      0,
+      -6
+     ]
+    },
+    {
+     "type": "snowman",
+     "pos": [
+      -5,
+      0,
+      -7
+     ]
+    },
+    {
+     "type": "snowman",
+     "pos": [
+      5,
+      0,
+      -7
+     ]
+    },
+    {
+     "type": "snowman",
+     "pos": [
+      8,
+      0,
+      -6
+     ]
+    },
+    {
+     "type": "snowman",
+     "pos": [
+      -11,
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "snowman",
+     "pos": [
+      11,
+      0,
+      -4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "window",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     15,
+     15
+    ],
+    "look": [
+     0,
+     0,
+     -1.5
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     14.4,
+     13.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 4,
+     "to": 4,
+     "slot": 0
+    },
+    {
+     "text": "SNOW MESSAGES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 1,
+     "to": 2,
+     "pos": "top2",
+     "delay": 0.4,
+     "slot": 1
+    }
+   ],
+   "vo": 4.005,
+   "dur": 4.32
+  },
+  {
+   "set": "park",
+   "text": "Then a giant sled. Then a smiley face. Then the words: *Don't* *give* *up.*",
+   "actors": [],
+   "setOpts": {
+    "theme": "snow",
+    "time": "afternoon",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "snowtext",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "text": "DON'T\nGIVE UP",
+     "w": 8,
+     "h": 6
+    }
+   ],
+   "fx": [
+    {
+     "type": "window",
+     "at": 0
+    },
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 40
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     15,
+     15
+    ],
+    "look": [
+     0,
+     0,
+     -1.5
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     14.4,
+     13.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 4,
+     "to": 9,
+     "count": 2.4,
+     "delay": 0.2,
+     "slot": 0
+    },
+    {
+     "text": "SNOW MESSAGES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "{n}",
+     "from": 2,
+     "to": 7,
+     "pos": "top2",
+     "count": 2.4,
+     "delay": 0.2,
+     "slot": 1
+    }
+   ],
+   "vo": 3.81,
+   "dur": 4.13
+  },
+  {
+   "set": "room",
+   "text": "Every morning, Theo woke up early just to see the snow. The nurses started coming to look *too.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "noClose": false
+    },
+    {
+     "char": "mom",
+     "pos": [
+      1.8,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "love"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "sleeve": "#ffffff",
+      "hairType": "bun",
+      "hair": "#3a2a20"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      3.6,
+      0,
+      0.2
+     ],
+     "anim": "point",
+     "ry": -1.2,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#9fd4ff",
+      "sleeve": "#9fd4ff",
+      "hairType": "short",
+      "hair": "#8a4a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.4,
+     "x": 0.6,
+     "y": 0.45,
+     "r": 200
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "9",
+     "count": 2.4,
+     "delay": 0.2,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SNOW MESSAGES:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "7",
+     "pos": "top2",
+     "count": 2.4,
+     "delay": 0.2,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.266,
+   "dur": 5.59
+  },
+  {
+   "set": "room",
+   "text": "When Milo finally visited, Theo asked: Who is *doing* this? Milo had no idea.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "theo",
+     "noClose": false
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 10,
+     "to": 10,
+     "slot": 0
+    }
+   ],
+   "vo": 4.983,
+   "dur": 5.3
+  },
+  {
+   "set": "park",
+   "text": "So that night, Milo hid behind a tree in the park. And waited. Eleven. Twelve. *Two* *A.M.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -5.6,
+      0,
+      -3
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 40
+    }
+   ],
+   "cam": {
+    "from": [
+     -9,
+     3.4,
+     4
+    ],
+    "look": [
+     -4,
+     3,
+     -4
+    ],
+    "fov": 42,
+    "to": [
+     -8.4,
+     3.4,
+     3
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "11:00 PM",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0.33,
+     "bg": "#1d1630",
+     "val": "12:00 AM",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0.66,
+     "bg": "#d9364a",
+     "val": "2:00 AM",
+     "slot": 0
+    }
+   ],
+   "vo": 5.265,
+   "dur": 5.58
+  },
+  {
+   "set": "park",
+   "text": "A figure in a dark hoodie stomped into the park with a shovel. And started *writing.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      -1
+     ],
+     "anim": "walk",
+     "ry": -0.8,
+     "to": [
+      -2,
+      0,
+      1
+     ],
+     "id": "hood",
+     "look": {
+      "shirt": "#2a2a3a",
+      "hood": "#1d1d2a",
+      "pants": "#2a2a3a"
+     },
+     "noClose": true
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -5.6,
+      0,
+      -3
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2,
+      1.8,
+      -1.6
+     ],
+     "w": 0.2,
+     "h": 3.2,
+     "d": 0.2,
+     "color": "#8a5a36",
+     "to": [
+      -1,
+      1.8,
+      0.4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -9,
+     3.4,
+     4
+    ],
+    "look": [
+     -1,
+     3,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     -8.4,
+     3.4,
+     3
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "11:00 PM",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.386,
+   "dur": 4.71
+  },
+  {
+   "set": "park",
+   "text": "Milo tiptoed closer. The hood fell back. Spiky red hair. It was *Rex.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "shock",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.8
+     ],
+     "anim": "shock",
+     "ry": 1.2,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "snowtext",
+     "pos": [
+      2,
+      0,
+      -3
+     ],
+     "text": "7 MORE\nDAYS",
+     "w": 7,
+     "h": 5
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1.2
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "11:00 PM",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.522,
+   "dur": 4.84
+  },
+  {
+   "set": "park",
+   "text": "Rex looked at his boots. I dared him to take that hill. I pushed his sled. It's my *fault.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "talk": [
+      0,
+      5
+     ]
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.8
+     ],
+     "anim": "idle",
+     "ry": 1.2,
+     "face": {
+      "expr": "sad"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 40
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "11:00 PM",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.104,
+   "dur": 5.42
+  },
+  {
+   "set": "park",
+   "text": "I was too scared to visit. So I just... wrote. Every night. Since day *one.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "snowtext",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "text": "7 MORE\nDAYS",
+     "w": 7,
+     "h": 5
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     7
+    ],
+    "look": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "11:00 PM",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.798,
+   "dur": 4.12
+  },
+  {
+   "set": "park",
+   "text": "Milo thought for a moment. Then he grabbed a shovel. The festival's in seven days, he said. Let's make it *big.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.4,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.6,
+      1.8,
+      0.6
+     ],
+     "w": 0.2,
+     "h": 3.2,
+     "d": 0.2,
+     "color": "#8a5a36"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.6,
+     "dur": 1.6,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "11:00 PM",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.296,
+   "dur": 6.62
+  },
+  {
+   "set": "room",
+   "text": "Festival night. Theo sat alone, listening to the music far away. Then the nurse turned off his *lights.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "noClose": false
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "fade",
+     "at": 0.8,
+     "dur": 0.7,
+     "out": true,
+     "color": "#000"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 17,
+     "to": 17,
+     "slot": 0
+    }
+   ],
+   "vo": 6.156,
+   "dur": 6.48
+  },
+  {
+   "set": "park",
+   "text": "Outside, three hundred lanterns lit up all at once. Spelling one *word.*",
+   "actors": [],
+   "setOpts": {
+    "theme": "snow",
+    "time": "night",
+    "playground": false
+   },
+   "props": [
+    {
+     "type": "snowtext",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "text": "THEO",
+     "w": 8,
+     "h": 4,
+     "color": "rgba(255,210,120,.35)",
+     "glowc": "#ffb040"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.4,
+      0.3,
+      -5.0
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.4,
+      0.3,
+      -4.3
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.4,
+      0.3,
+      -3.6
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.4,
+      0.3,
+      -2.9000000000000004
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.4,
+      0.3,
+      -2.2
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.95,
+      0.3,
+      -5.0
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -2.8499999999999996,
+      0.3,
+      -5.0
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -1.7499999999999998,
+      0.3,
+      -5.0
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -1.7499999999999998,
+      0.3,
+      -4.3
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -1.7499999999999998,
+      0.3,
+      -3.6
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -1.7499999999999998,
+      0.3,
+      -2.9000000000000004
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -1.7499999999999998,
+      0.3,
+      -2.2
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -1.1999999999999997,
+      0.3,
+      -3.6
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -0.6499999999999999,
+      0.3,
+      -5.0
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -0.6499999999999999,
+      0.3,
+      -4.3
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -0.6499999999999999,
+      0.3,
+      -3.6
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -0.6499999999999999,
+      0.3,
+      -2.9000000000000004
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -0.6499999999999999,
+      0.3,
+      -2.2
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.4500000000000006,
+      0.3,
+      -5.0
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.4500000000000006,
+      0.3,
+      -4.3
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.4500000000000006,
+      0.3,
+      -3.6
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.4500000000000006,
+      0.3,
+      -2.9000000000000004
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.4500000000000006,
+      0.3,
+      -2.2
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.0000000000000004,
+      0.3,
+      -5.0
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.0000000000000004,
+      0.3,
+      -3.6
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.0000000000000004,
+      0.3,
+      -2.2
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.1,
+      0.3,
+      -5.0
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.1,
+      0.3,
+      -4.3
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.1,
+      0.3,
+      -3.6
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.1,
+      0.3,
+      -2.9000000000000004
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.1,
+      0.3,
+      -2.2
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.650000000000001,
+      0.3,
+      -5.0
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.650000000000001,
+      0.3,
+      -2.2
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3.2000000000000006,
+      0.3,
+      -5.0
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3.2000000000000006,
+      0.3,
+      -4.3
+     ],
+     "color": "#ff9ec1"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3.2000000000000006,
+      0.3,
+      -3.6
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3.2000000000000006,
+      0.3,
+      -2.9000000000000004
+     ],
+     "color": "#ffd27a"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3.2000000000000006,
+      0.3,
+      -2.2
+     ],
+     "color": "#ff9ec1"
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -16,
+     16,
+     -14,
+     -9
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "happy",
+     "joy"
+    ],
+    "lookAt": [
+     0,
+     40
+    ]
+   },
+   "fx": [
+    {
+     "type": "window",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     15,
+     15
+    ],
+    "look": [
+     0,
+     0,
+     -1.5
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     14.4,
+     13.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "17",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "LANTERNS:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 0,
+     "to": 312,
+     "count": 2.6,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.997,
+   "dur": 4.32
+  },
+  {
+   "set": "park",
+   "text": "The whole town was down there. Waving up at one window. Singing so loud, Theo could hear every *word.*",
+   "actors": [],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "playground": false
+   },
+   "crowd": {
+    "n": 24,
+    "area": [
+     -14,
+     14,
+     -4,
+     6
+    ],
+    "anim": "wave",
+    "exprs": [
+     "happy",
+     "love",
+     "joy"
+    ],
+    "lookAt": [
+     0,
+     40
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.3
+    },
+    {
+     "type": "snow",
+     "at": 0,
+     "n": 40
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4,
+     12
+    ],
+    "look": [
+     0,
+     6,
+     -4
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     4.4,
+     10
+    ]
+   },
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "17",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "LANTERNS:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "312",
+     "count": 2.6,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.015,
+   "dur": 6.34
+  },
+  {
+   "set": "room",
+   "text": "Theo pressed his face to the glass. And cried the *happy* kind of tears.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "theo",
+     "noClose": false
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5,
+    "night": true
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      3.5,
+      5,
+      -5.2
+     ],
+     "r": 0.8,
+     "color": "#ffb040",
+     "i": 20
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.3,
+     "on": "theo"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAYS IN HOSPITAL:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "17",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "LANTERNS:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "312",
+     "count": 2.6,
+     "delay": 1,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.766,
+   "dur": 4.09
+  },
+  {
+   "set": "room",
+   "text": "The next morning, someone knocked on his door. Rex. Holding two hot cocoas. I'm sorry, he said. It was *me.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "noClose": false
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -1,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.3,
+      2.8,
+      1.6
+     ],
+     "w": 0.4,
+     "h": 0.5,
+     "d": 0.4,
+     "color": "#ffffff"
+    }
+   ],
+   "vo": 6.374,
+   "dur": 6.69
+  },
+  {
+   "set": "room",
+   "text": "Theo was quiet for a long time. Then he held out a marker. Sign my *cast?*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo",
+     "noClose": false
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -2.6,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": -0.9,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -3.8,
+      2.6,
+      0.6
+     ],
+     "r": 0.1,
+     "color": "#3a8bff",
+     "i": 1
+    }
+   ],
+   "vo": 4.566,
+   "dur": 4.89
+  },
+  {
+   "set": "room",
+   "text": "Rex wrote one word: *Sorry.* And Theo laughed. Next winter, he said, I'm pushing *you* down the hill.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4.5,
+      1.0,
+      -1.8
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "theo",
+     "noClose": false
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -2.6,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "ry": -0.9,
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "blanket": "#9fd4ff",
+    "wall": "#e8f4f4",
+    "floor": "#b8c8d8",
+    "bedX": -4.5,
+    "winX": 3.5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -4.1,
+      1.75,
+      -0.1
+     ],
+     "w": 0.6,
+     "h": 0.6,
+     "d": 1.8,
+     "color": "#ffffff"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      -4.1,
+      2.1,
+      0.5
+     ],
+     "lines": [
+      "SORRY - REX"
+     ],
+     "w": 1.2,
+     "h": 0.4,
+     "lift": 0,
+     "posts": false,
+     "bg": "#ffffff",
+     "ink": "#3a8bff",
+     "border": "#ffffff",
+     "frame": "#ffffff",
+     "rot": [
+      -1.2,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.5,
+     "x": 0.5,
+     "y": 0.5,
+     "r": 200
+    }
+   ],
+   "cards": [
+    {
+     "text": "BEST FRIENDS SINCE",
+     "at": 0.75,
+     "dur": 2.4,
+     "sub": "THE WORST SLED RIDE EVER",
+     "color": "#ffcd1f"
+    }
+   ],
+   "vo": 5.57,
+   "dur": 5.89
+  }
+ ]
+}

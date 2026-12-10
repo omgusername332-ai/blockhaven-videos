@@ -115,6 +115,7 @@ class Story:
                     if k in c and isinstance(c[k], str): c[k] = c[k].replace('{n}', str(c['to']))
                 c.pop('from'); c.pop('to')
             self.hud[slot] = c
+        items += s.pop('extraHud', [])
         if items: s['hud'] = items
         self.scenes.append(s)
         return s

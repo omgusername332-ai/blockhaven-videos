@@ -1,0 +1,2024 @@
+{
+ "title": "Biscuit for Mayor",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Mayor Grumble had been mayor of Blockhaven for twenty years. Nobody ever ran against him. Nobody *dared.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "angry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -4,
+      0,
+      -2.4
+     ],
+     "lines": [
+      "VOTE",
+      "GRUMBLE"
+     ],
+     "w": 2.4,
+     "h": 3,
+     "lift": 2.2,
+     "bg": "#2b3a7a",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "sign",
+     "pos": [
+      4,
+      0,
+      -2.4
+     ],
+     "lines": [
+      "NO",
+      "CHANGES"
+     ],
+     "w": 2.4,
+     "h": 3,
+     "lift": 2.2,
+     "bg": "#2b3a7a",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "CANDIDATES:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "1",
+     "slot": 0
+    }
+   ],
+   "vo": 6.424,
+   "dur": 6.74
+  },
+  {
+   "set": "street",
+   "text": "The rules said anyone could run. You just needed ten signatures. So Milo had an idea. A *terrible* idea.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.4,
+      0,
+      0.8
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "evil"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      -1.4,
+      3.2,
+      1.8
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      0.4,
+      0,
+      2.2
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.5,
+     "on": "milo"
+    }
+   ],
+   "hud": [
+    {
+     "text": "CANDIDATES:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.691,
+   "dur": 7.01
+  },
+  {
+   "set": "street",
+   "text": "One hour later, Grandpa Gus's dog Biscuit was officially running for *mayor.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -2.6,
+      0,
+      0.6
+     ],
+     "anim": "facepalm",
+     "ry": 0.5,
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.2,
+     "hat": "#d9364a"
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.45
+    }
+   ],
+   "cards": [
+    {
+     "text": "BISCUIT FOR MAYOR",
+     "at": 0.45,
+     "dur": 2,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3,
+     9
+    ],
+    "look": [
+     0,
+     2.2,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     2.8,
+     7
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CANDIDATES:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}",
+     "from": 1,
+     "to": 2,
+     "delay": 2,
+     "slot": 0
+    }
+   ],
+   "vo": 4.572,
+   "dur": 4.89
+  },
+  {
+   "set": "street",
+   "text": "The first poll came out. Grumble ninety-nine percent. Biscuit... *one.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2,
+      0,
+      0.8
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smug",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -4.5,
+      0,
+      -2.4
+     ],
+     "lines": [
+      "VOTE",
+      "GRUMBLE"
+     ],
+     "w": 2.4,
+     "h": 3,
+     "lift": 2.2,
+     "bg": "#2b3a7a",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "sign",
+     "pos": [
+      4.5,
+      0,
+      -2.4
+     ],
+     "lines": [
+      "VOTE",
+      "BISCUIT"
+     ],
+     "w": 2.4,
+     "h": 3,
+     "lift": 2.2,
+     "bg": "#e0a050",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      2,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "99%",
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "1%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.025,
+   "dur": 4.35
+  },
+  {
+   "set": "stage",
+   "text": "Then came the big debate. Mayor Grumble spoke for forty-five minutes. About *parking.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2.4,
+      1.2,
+      -5
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "neutral",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "MAYOR DEBATE",
+    "seats": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      2.4,
+      1.2,
+      -5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.4,
+      2.1,
+      -4
+     ],
+     "w": 1.6,
+     "h": 1.8,
+     "d": 0.8,
+     "color": "#8a5a36"
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "sad",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "sleep",
+     "neutral"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.2,
+     "dur": 3,
+     "on": "grumble",
+     "text": "...AND SECTION 4B OF\nTHE PARKING CODE..."
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE DEBATE",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "99%",
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "1%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.71,
+   "dur": 5.03
+  },
+  {
+   "set": "stage",
+   "text": "The crowd fell asleep. Then Biscuit stood up... and *sneezed.*",
+   "actors": [],
+   "setOpts": {
+    "banner": "MAYOR DEBATE",
+    "seats": true
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "zzz",
+     "pos": [
+      -4,
+      5,
+      4
+     ],
+     "at": 0.1
+    },
+    {
+     "type": "icon",
+     "icon": "zzz",
+     "pos": [
+      3,
+      5,
+      6
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "icon",
+     "icon": "!",
+     "pos": [
+      2.4,
+      5,
+      -5
+     ],
+     "at": 0.75
+    },
+    {
+     "type": "dog",
+     "pos": [
+      2.4,
+      1.2,
+      -5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "sad",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "sleep"
+    ]
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.78,
+     "dur": 0.2
+    },
+    {
+     "type": "bubble",
+     "at": 0.78,
+     "pos": [
+      2.4,
+      3.6,
+      -5
+     ],
+     "text": "ACHOO!",
+     "size": 48
+    }
+   ],
+   "cam": {
+    "from": [
+     2.4,
+     4,
+     2
+    ],
+    "look": [
+     2.4,
+     2.6,
+     -5
+    ],
+    "fov": 40,
+    "to": [
+     2.4,
+     3.4,
+     -0.6
+    ]
+   },
+   "autoShots": false,
+   "shake": 0,
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "99%",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "1%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.269,
+   "dur": 3.59
+  },
+  {
+   "set": "stage",
+   "text": "The whole room went *wild.* Best speech of the night.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2.4,
+      1.2,
+      -5
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "angry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "MAYOR DEBATE",
+    "seats": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      2.4,
+      1.2,
+      -5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1,
+     "wag": 24
+    }
+   ],
+   "crowd": {
+    "n": 22,
+    "area": [
+     -11,
+     11,
+     3.2,
+     11
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "laughcry",
+     "joy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     11,
+     21
+    ],
+    "look": [
+     0,
+     2,
+     -5
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     10,
+     18
+    ]
+   },
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "{n}%",
+     "from": 99,
+     "to": 50,
+     "count": 2.4,
+     "delay": 0.6,
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}%",
+     "from": 1,
+     "to": 50,
+     "pos": "top2",
+     "count": 2.4,
+     "delay": 0.6,
+     "slot": 1
+    }
+   ],
+   "vo": 2.794,
+   "dur": 3.11
+  },
+  {
+   "set": "street",
+   "text": "Biscuit's campaign was simple. He fetched every newspaper on Maple Street. Every. Single. *Morning.*",
+   "actors": [],
+   "setOpts": {
+    "time": "morning"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -4,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "tongue": true,
+     "s": 1,
+     "to": [
+      4,
+      0,
+      1
+     ],
+     "walk": 1
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -3.6,
+      0.15,
+      1.6
+     ],
+     "rot": [
+      -1.57,
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "letter",
+     "pos": [
+      -1.6,
+      0.15,
+      2.0
+     ],
+     "rot": [
+      -1.57,
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.3999999999999999,
+      0.15,
+      1.6
+     ],
+     "rot": [
+      -1.57,
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "letter",
+     "pos": [
+      2.4,
+      0.15,
+      2.0
+     ],
+     "rot": [
+      -1.57,
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "letter",
+     "pos": [
+      4.4,
+      0.15,
+      1.6
+     ],
+     "rot": [
+      -1.57,
+      0,
+      0.3
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 8,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     -1
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "love",
+     "happy"
+    ],
+    "lookAt": [
+     0,
+     1
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h",
+     "n": 20
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4,
+     15
+    ],
+    "look": [
+     0,
+     2,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.8,
+     13.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "{n}%",
+     "from": 50,
+     "to": 38,
+     "count": 2,
+     "delay": 1.2,
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}%",
+     "from": 50,
+     "to": 62,
+     "pos": "top2",
+     "count": 2,
+     "delay": 1.2,
+     "slot": 1
+    }
+   ],
+   "vo": 5.808,
+   "dur": 6.13
+  },
+  {
+   "set": "park",
+   "text": "He found Mrs. Rosa's lost cat. He stopped a toddler from eating a crayon. He gave out *fourteen* *hundred* high fives.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      0,
+      1.2
+     ],
+     "anim": "cheer",
+     "ry": -0.7,
+     "face": {
+      "expr": "joy"
+     },
+     "scale": 0.7,
+     "look": {
+      "shirt": "#ffcd1f"
+     },
+     "noClose": true
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -2.6,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "love"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "hairType": "bun",
+      "hair": "#5a3a24"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.2,
+     "x": 0.5,
+     "y": 0.55,
+     "r": 220
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "{n}%",
+     "from": 38,
+     "to": 20,
+     "count": 2,
+     "delay": 1.2,
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}%",
+     "from": 62,
+     "to": 80,
+     "pos": "top2",
+     "count": 2,
+     "delay": 1.2,
+     "slot": 1
+    },
+    {
+     "text": "HIGH FIVES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 0,
+     "to": 1400,
+     "count": 3,
+     "delay": 1,
+     "pos": "tl2",
+     "slot": 2
+    }
+   ],
+   "vo": 7.441,
+   "dur": 7.76
+  },
+  {
+   "set": "street",
+   "text": "Mayor Grumble panicked. He hung a giant poster: *Biscuit* *can't* *even* *read.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -2.4,
+      0,
+      0.8
+     ],
+     "anim": "point",
+     "ry": 0.4,
+     "face": {
+      "expr": "evil",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      1.6,
+      0,
+      -2
+     ],
+     "lines": [
+      "BISCUIT",
+      "CAN'T",
+      "READ"
+     ],
+     "w": 2.4,
+     "h": 3,
+     "lift": 1.6,
+     "bg": "#d9364a",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "80%",
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "20%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.258,
+   "dur": 4.58
+  },
+  {
+   "set": "street",
+   "text": "Biscuit walked up to the poster. Sniffed it. And then... he lifted one *leg.*",
+   "actors": [],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0.4,
+      0,
+      0.2
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "tongue": true,
+     "s": 1.1
+    },
+    {
+     "type": "sign",
+     "pos": [
+      1.6,
+      0,
+      -2
+     ],
+     "lines": [
+      "BISCUIT",
+      "CAN'T",
+      "READ"
+     ],
+     "w": 2.4,
+     "h": 3,
+     "lift": 1.6,
+     "bg": "#d9364a",
+     "ink": "#ffffff",
+     "border": "#ffffff",
+     "frame": "#555566",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 14,
+    "area": [
+     -12,
+     12,
+     -1,
+     4
+    ],
+    "anim": "laugh",
+    "lookAt": [
+     1,
+     -1
+    ],
+    "exprs": [
+     "laughcry",
+     "joy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 0.7,
+     "dur": 0.3
+    }
+   ],
+   "cards": [
+    {
+     "text": "[CENSORED]",
+     "at": 0.72,
+     "dur": 1.6,
+     "color": "#ff3b3b",
+     "tilt": -0.12
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "80%",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "20%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.169,
+   "dur": 4.49
+  },
+  {
+   "set": "street",
+   "text": "The poster had to be replaced. Grumble's poll numbers dropped to *eight* *percent.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "#3a4aff",
+     "s": 0.14
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "{n}%",
+     "from": 20,
+     "to": 8,
+     "count": 2,
+     "delay": 1.4,
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}%",
+     "from": 80,
+     "to": 92,
+     "pos": "top2",
+     "count": 2,
+     "delay": 1.4,
+     "slot": 1
+    }
+   ],
+   "vo": 4.327,
+   "dur": 4.65
+  },
+  {
+   "set": "room",
+   "text": "Election night. The whole town packed into the library to watch the *count.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "shelf",
+     "banner",
+     "lamp",
+     "plant"
+    ],
+    "bannerText": "ELECTION NIGHT"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      2,
+      -2.4
+     ],
+     "w": 2,
+     "h": 1.6,
+     "d": 1.6,
+     "color": "#3a8bff"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      -2.4
+     ],
+     "lines": [
+      "VOTES"
+     ],
+     "w": 1.6,
+     "h": 0.5,
+     "lift": 3.1,
+     "bg": "#ffffff",
+     "ink": "#3a8bff",
+     "posts": false
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -7,
+     7,
+     0.5,
+     5
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "exprs": [
+     "worried"
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     9,
+     12
+    ],
+    "look": [
+     0,
+     2.4,
+     -2.4
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     8.4,
+     10
+    ]
+   },
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "0",
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.957,
+   "dur": 4.28
+  },
+  {
+   "set": "room",
+   "text": "Biscuit, one. Biscuit, two. Biscuit, three hundred. Biscuit, *one* *thousand.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -3,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "shelf",
+     "banner",
+     "lamp",
+     "plant"
+    ],
+    "bannerText": "ELECTION NIGHT"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      2.4,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1,
+     "wag": 24
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.3
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "0",
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}",
+     "from": 0,
+     "to": 1000,
+     "count": 4.6,
+     "delay": 0.2,
+     "pos": "top2",
+     "size": 50,
+     "slot": 1
+    }
+   ],
+   "vo": 4.171,
+   "dur": 4.49
+  },
+  {
+   "set": "room",
+   "text": "Final count. Biscuit, one thousand two hundred and three. Grumble... one. His own.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "shelf",
+     "banner",
+     "lamp",
+     "plant"
+    ],
+    "bannerText": "ELECTION NIGHT"
+   },
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 3.4,
+     "slot": 0
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "{n}",
+     "from": 1000,
+     "to": 1203,
+     "count": 2,
+     "delay": 0.4,
+     "pos": "top2",
+     "size": 50,
+     "slot": 1
+    }
+   ],
+   "vo": 4.514,
+   "dur": 4.83
+  },
+  {
+   "set": "room",
+   "text": "Biscuit was the new mayor of Blockhaven. The crowd chanted his name until *midnight.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "shelf",
+     "banner",
+     "lamp",
+     "plant",
+     "string"
+    ],
+    "bannerText": "MAYOR BISCUIT"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 1.2,
+     "hat": "#2b3a7a",
+     "wag": 26
+    },
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      2.4,
+      0.4
+     ],
+     "s": 12
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -7,
+     7,
+     -1,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     1
+    ],
+    "exprs": [
+     "star",
+     "joy",
+     "love"
+    ],
+    "clearW": 2.2
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "burst",
+     "at": 0.2,
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "cards": [
+    {
+     "text": "MAYOR BISCUIT",
+     "at": 0.3,
+     "dur": 2.2,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3.4,
+     9
+    ],
+    "look": [
+     0,
+     2.6,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.2,
+     7.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "1",
+     "delay": 3.4,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "1203",
+     "count": 2,
+     "delay": 0.4,
+     "pos": "top2",
+     "size": 50,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.816,
+   "dur": 5.14
+  },
+  {
+   "set": "park",
+   "text": "Grumble sat alone on a bench. Then Biscuit walked over... and put his head on Grumble's *knee.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0.2,
+      -2.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sad",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -1,
+      0,
+      -2.7
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      1.4,
+      0,
+      -0.8
+     ],
+     "rot": [
+      0,
+      2.6,
+      0
+     ],
+     "tongue": true,
+     "s": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.6,
+     "x": 0.5,
+     "y": 0.5,
+     "r": 160
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3.6,
+     7
+    ],
+    "look": [
+     0,
+     2.8,
+     -1.6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.4,
+     5.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "1",
+     "delay": 3.4,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "1203",
+     "count": 2,
+     "delay": 0.4,
+     "pos": "top2",
+     "size": 50,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.045,
+   "dur": 5.37
+  },
+  {
+   "set": "park",
+   "text": "Honestly? Grumble whispered. I've been tired for twenty years. I just never had anyone to hand it *to.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1,
+      0.2,
+      -2.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "cry",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "talk": [
+      0,
+      5
+     ],
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -1,
+      0,
+      -2.7
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      1.4,
+      0,
+      -0.8
+     ],
+     "rot": [
+      0,
+      2.6,
+      0
+     ],
+     "tongue": true,
+     "s": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "GRUMBLE:",
+     "at": 0,
+     "bg": "#2b3a7a",
+     "val": "1",
+     "delay": 3.4,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BISCUIT:",
+     "at": 0,
+     "bg": "#e0a050",
+     "val": "1203",
+     "count": 2,
+     "delay": 0.4,
+     "pos": "top2",
+     "size": 50,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.928,
+   "dur": 6.25
+  },
+  {
+   "set": "park",
+   "text": "Mayor Biscuit's first law? Mandatory nap day. Signed with one *paw.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.8,
+      0.2,
+      -2.2
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sleep",
+      "mustache": "#cfcfd8",
+      "glasses": true
+     },
+     "id": "grumble",
+     "look": {
+      "shirt": "#2b3a7a",
+      "sleeve": "#2b3a7a",
+      "hair": "#cfcfd8",
+      "hairType": "short",
+      "pants": "#2a2a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "zzz",
+     "pos": [
+      -1.5,
+      3.8,
+      -2
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "sign",
+     "pos": [
+      3.4,
+      0,
+      -2.8
+     ],
+     "lines": [
+      "LAW #1",
+      "NAP DAY"
+     ],
+     "w": 2.2,
+     "h": 1.6,
+     "lift": 1.4,
+     "bg": "#fff6dc",
+     "ink": "#1d1630"
+    },
+    {
+     "type": "bench",
+     "pos": [
+      -1,
+      0,
+      -2.7
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      0.4,
+      1.4,
+      -2.5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "s": 0.8,
+     "wag": 4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4,
+     6
+    ],
+    "look": [
+     0,
+     2,
+     -2.4
+    ],
+    "fov": 42,
+    "to": [
+     0.4,
+     3.6,
+     4.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "APPROVAL:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}%",
+     "from": 0,
+     "to": 100,
+     "count": 2,
+     "delay": 1.4,
+     "slot": 0
+    }
+   ],
+   "vo": 4.052,
+   "dur": 4.37
+  }
+ ]
+}

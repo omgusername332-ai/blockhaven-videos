@@ -1,33 +1,661 @@
-{"title":"Grandpa Gus Gets a Smartphone","mood":"funny",
-"scenes":[
-{"set":"room","setOpts":{"furniture":["table","shelf"],"wall":"#d7f0d0","tableZ":-0.8},"text":"For his eightieth birthday, the neighborhood kids gave Grandpa Gus his very first *smartphone.* That was their *first* mistake.",
- "actors":[{"char":"gus","pos":[0,0,0.8],"anim":"idle","face":{"expr":"shock","glasses":true,"mustache":"#eeeef3"}}],
- "props":[{"type":"phone","pos":[0.8,3.6,1.9],"rot":[0,-0.4,0],"screen":"#9ad6ff"},{"type":"icon","icon":"?","pos":[0,6.4,0.8],"at":0.6}],
- "cam":{"from":[0.6,4.9,7.6],"to":[0.4,4.7,5.6],"look":[0,4.1,0.8],"lookTo":[0,4.2,0.8],"fov":42}},
-{"set":"street","setOpts":{"shops":true},"text":"Day one, he video-called the entire town. At *five* in the morning. Holding the phone so close you could only see his *nostrils.*",
- "actors":[{"char":"gus","pos":[0,0,0],"anim":"talk","face":{"expr":"happy","glasses":true,"mustache":"#eeeef3"}}],
- "props":[{"type":"phone","pos":[0.1,4.6,0.9],"rot":[0,0,0],"screen":"#ffffff"}],
- "crowd":{"n":4,"area":[-7,7,2.5,5],"anim":"idle","ry":3.14,"icon":"zzz","expr":"sleep"},
- "cam":{"from":[0,4.8,3.2],"to":[0,4.75,2.4],"look":[0,4.6,0],"lookTo":[0,4.6,0],"fov":44}},
-{"set":"street","setOpts":{"shops":true},"text":"Day two, he discovered the camera. By lunch, everyone in Blockhaven had received three hundred and twelve photos of *birds.*",
- "actors":[{"char":"milo","pos":[-1.8,0,1],"ry":0.5,"anim":"shock","face":{"expr":"shock"}},{"char":"pia","pos":[1.8,0,0.8],"ry":-0.5,"anim":"facepalm","face":{"expr":"dizzy","lashes":true}}],
- "props":[{"type":"phone","pos":[-1.1,3.9,2],"screen":"#4aa3ff"},{"type":"bird","pos":[-4,8,-2],"to":[5,9,-3]},{"type":"bird","pos":[5,7.5,-2],"to":[-5,8.5,-3],"color":"#ff7a1a"},{"type":"bird","pos":[0,9.5,-3],"to":[3,10,-5],"color":"#ffd23f"}],
- "cam":{"from":[0,5.4,10.5],"to":[0,5.1,8.6],"look":[0,4,0.8],"lookTo":[0,4.1,0.8],"fov":44}},
-{"set":"room","setOpts":{"furniture":["table","shelf"],"wall":"#d7f0d0","tableZ":-0.8},"text":"Day three, he found the voice assistant. He asked it, very politely, to *please* *order* *birdseed.* It ordered nine hundred pounds.",
- "actors":[{"char":"gus","pos":[0,0,0.8],"anim":"point","face":{"expr":"joy","glasses":true,"mustache":"#eeeef3"}}],
- "props":[{"type":"phone","pos":[0.9,3.7,1.9],"screen":"#ffcd1f"},{"type":"icon","icon":"$","pos":[0,6.4,0.8],"at":0.7}],
- "cam":{"from":[0.6,4.9,7.6],"to":[0.4,4.7,5.6],"look":[0,4.1,0.8],"lookTo":[0,4.2,0.8],"fov":42}},
-{"set":"street","setOpts":{"shops":true},"shake":1.0,"text":"The delivery truck took *six* trips. The whole street was buried in seed. And every bird in the county showed up for the party.",
- "actors":[{"char":"gus","pos":[0,0,1],"anim":"cheer","face":{"expr":"star","glasses":true,"mustache":"#eeeef3"}}],
- "props":[{"type":"box","pos":[-3,0.8,1],"w":2,"h":1.6,"d":1.6,"color":"#c48a52"},{"type":"box","pos":[3,0.8,0.6],"w":2,"h":1.6,"d":1.6,"color":"#c48a52"},{"type":"box","pos":[-2.6,2.4,1.2],"w":1.6,"h":1.4,"d":1.4,"color":"#b5733a"},{"type":"seeds","pos":[0,0.13,2.6]},{"type":"bird","pos":[-1,0.35,2.6],"hop":5},{"type":"bird","pos":[1,0.35,3],"hop":6,"color":"#ff7a1a"},{"type":"bird","pos":[0.3,0.35,3.6],"hop":5.5,"color":"#ffd23f"},{"type":"bird","pos":[-2,6,1],"color":"#4aa3ff"},{"type":"bird","pos":[2.4,7,0.4],"color":"#ff7a1a"}],
- "cam":{"from":[0,6,13],"to":[0,5.6,10.5],"look":[0,3.4,1],"lookTo":[0,3.6,1],"fov":46}},
-{"set":"street","setOpts":{"shops":true},"text":"Milo filmed it and posted it under Gus's name. BirdMan Gus. By Friday? *One* *million* *followers.*",
- "actors":[{"char":"milo","pos":[-1.6,0,0.6],"ry":0.4,"anim":"laugh","face":{"expr":"laughcry"}},{"char":"gus","pos":[1.6,0,0.2],"ry":-0.4,"anim":"wave","face":{"expr":"love","glasses":true,"mustache":"#eeeef3"}}],
- "props":[{"type":"icon","icon":"heart","pos":[1.6,6.6,0.2],"at":0.3},{"type":"icon","icon":"$","pos":[-1.6,6.6,0.6],"at":0.6}],
- "crowd":{"n":5,"area":[-8,8,2.5,5.5],"anim":"cheer","ry":3.14,"expr":"happy"},
- "cam":{"from":[0,5.6,12],"to":[0,5.3,9.6],"look":[0,4,0.4],"lookTo":[0,4.2,0.4],"fov":46}},
-{"set":"room","setOpts":{"furniture":["table","shelf"],"wall":"#d7f0d0","tableZ":-0.8},"text":"He still can't figure out how to hang up a call. But honestly? He's the most famous man in Blockhaven. And he did it *by* *accident.*",
- "actors":[{"char":"gus","pos":[0,0,0.8],"anim":"laugh","face":{"expr":"joy","glasses":true,"mustache":"#eeeef3"}}],
- "props":[{"type":"phone","pos":[0.9,3.7,1.9],"screen":"#9ad6ff"},{"type":"icon","icon":"heart","pos":[0,6.4,0.8],"at":0.5}],
- "cam":{"from":[0.6,4.9,7.6],"to":[0.4,4.7,5.6],"look":[0,4.1,0.8],"lookTo":[0,4.2,0.8],"fov":42}}
-]}
+{
+ "title": "Grandpa Gus Gets a Smartphone",
+ "mood": "funny",
+ "scenes": [
+  {
+   "set": "room",
+   "setOpts": {
+    "furniture": [
+     "table",
+     "shelf"
+    ],
+    "wall": "#d7f0d0",
+    "tableZ": -0.8
+   },
+   "text": "For his eightieth birthday, the neighborhood kids gave Grandpa Gus his very first *smartphone.* That was their *first* mistake.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.8,
+      3.6,
+      1.9
+     ],
+     "rot": [
+      0,
+      -0.4,
+      0
+     ],
+     "screen": "#9ad6ff"
+    },
+    {
+     "type": "icon",
+     "icon": "?",
+     "pos": [
+      0,
+      6.4,
+      0.8
+     ],
+     "at": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.9,
+     7.6
+    ],
+    "to": [
+     0.4,
+     4.7,
+     5.6
+    ],
+    "look": [
+     0,
+     4.1,
+     0.8
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.8
+    ],
+    "fov": 42
+   },
+   "vo": 7.035,
+   "dur": 7.35
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Day one, he video-called the entire town. At *five* in the morning. Holding the phone so close you could only see his *nostrils.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "happy",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.1,
+      4.6,
+      0.9
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "screen": "#ffffff"
+    }
+   ],
+   "crowd": {
+    "n": 4,
+    "area": [
+     -7,
+     7,
+     2.5,
+     5
+    ],
+    "anim": "idle",
+    "ry": 3.14,
+    "icon": "zzz",
+    "expr": "sleep"
+   },
+   "cam": {
+    "from": [
+     0,
+     4.8,
+     3.2
+    ],
+    "to": [
+     0,
+     4.75,
+     2.4
+    ],
+    "look": [
+     0,
+     4.6,
+     0
+    ],
+    "lookTo": [
+     0,
+     4.6,
+     0
+    ],
+    "fov": 44
+   },
+   "vo": 7.684,
+   "dur": 8.0
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Day two, he discovered the camera. By lunch, everyone in Blockhaven had received three hundred and twelve photos of *birds.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.8,
+      0,
+      1
+     ],
+     "ry": 0.5,
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.8,
+      0,
+      0.8
+     ],
+     "ry": -0.5,
+     "anim": "facepalm",
+     "face": {
+      "expr": "dizzy",
+      "lashes": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      -1.1,
+      3.9,
+      2
+     ],
+     "screen": "#4aa3ff"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -4,
+      8,
+      -2
+     ],
+     "to": [
+      5,
+      9,
+      -3
+     ]
+    },
+    {
+     "type": "bird",
+     "pos": [
+      5,
+      7.5,
+      -2
+     ],
+     "to": [
+      -5,
+      8.5,
+      -3
+     ],
+     "color": "#ff7a1a"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0,
+      9.5,
+      -3
+     ],
+     "to": [
+      3,
+      10,
+      -5
+     ],
+     "color": "#ffd23f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     10.5
+    ],
+    "to": [
+     0,
+     5.1,
+     8.6
+    ],
+    "look": [
+     0,
+     4,
+     0.8
+    ],
+    "lookTo": [
+     0,
+     4.1,
+     0.8
+    ],
+    "fov": 44
+   },
+   "vo": 7.269,
+   "dur": 7.59
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "furniture": [
+     "table",
+     "shelf"
+    ],
+    "wall": "#d7f0d0",
+    "tableZ": -0.8
+   },
+   "text": "Day three, he found the voice assistant. He asked it, very politely, to *please* *order* *birdseed.* It ordered nine hundred pounds.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "joy",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.9,
+      3.7,
+      1.9
+     ],
+     "screen": "#ffcd1f"
+    },
+    {
+     "type": "icon",
+     "icon": "$",
+     "pos": [
+      0,
+      6.4,
+      0.8
+     ],
+     "at": 0.7
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.9,
+     7.6
+    ],
+    "to": [
+     0.4,
+     4.7,
+     5.6
+    ],
+    "look": [
+     0,
+     4.1,
+     0.8
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.8
+    ],
+    "fov": 42
+   },
+   "vo": 7.435,
+   "dur": 7.75
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "shake": 1.0,
+   "text": "The delivery truck took *six* trips. The whole street was buried in seed. And every bird in the county showed up for the party.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -3,
+      0.8,
+      1
+     ],
+     "w": 2,
+     "h": 1.6,
+     "d": 1.6,
+     "color": "#c48a52"
+    },
+    {
+     "type": "box",
+     "pos": [
+      3,
+      0.8,
+      0.6
+     ],
+     "w": 2,
+     "h": 1.6,
+     "d": 1.6,
+     "color": "#c48a52"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.6,
+      2.4,
+      1.2
+     ],
+     "w": 1.6,
+     "h": 1.4,
+     "d": 1.4,
+     "color": "#b5733a"
+    },
+    {
+     "type": "seeds",
+     "pos": [
+      0,
+      0.13,
+      2.6
+     ]
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -1,
+      0.35,
+      2.6
+     ],
+     "hop": 5
+    },
+    {
+     "type": "bird",
+     "pos": [
+      1,
+      0.35,
+      3
+     ],
+     "hop": 6,
+     "color": "#ff7a1a"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0.3,
+      0.35,
+      3.6
+     ],
+     "hop": 5.5,
+     "color": "#ffd23f"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2,
+      6,
+      1
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2.4,
+      7,
+      0.4
+     ],
+     "color": "#ff7a1a"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     13
+    ],
+    "to": [
+     0,
+     5.6,
+     10.5
+    ],
+    "look": [
+     0,
+     3.4,
+     1
+    ],
+    "lookTo": [
+     0,
+     3.6,
+     1
+    ],
+    "fov": 46
+   },
+   "vo": 6.922,
+   "dur": 7.24
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "shops": true
+   },
+   "text": "Milo filmed it and posted it under Gus's name. BirdMan Gus. By Friday? *One* *million* *followers.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "ry": 0.4,
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      1.6,
+      0,
+      0.2
+     ],
+     "ry": -0.4,
+     "anim": "wave",
+     "face": {
+      "expr": "love",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      1.6,
+      6.6,
+      0.2
+     ],
+     "at": 0.3
+    },
+    {
+     "type": "icon",
+     "icon": "$",
+     "pos": [
+      -1.6,
+      6.6,
+      0.6
+     ],
+     "at": 0.6
+    }
+   ],
+   "crowd": {
+    "n": 5,
+    "area": [
+     -8,
+     8,
+     2.5,
+     5.5
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "expr": "happy"
+   },
+   "cam": {
+    "from": [
+     0,
+     5.6,
+     12
+    ],
+    "to": [
+     0,
+     5.3,
+     9.6
+    ],
+    "look": [
+     0,
+     4,
+     0.4
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.4
+    ],
+    "fov": 46
+   },
+   "vo": 6.361,
+   "dur": 6.68
+  },
+  {
+   "set": "room",
+   "setOpts": {
+    "furniture": [
+     "table",
+     "shelf"
+    ],
+    "wall": "#d7f0d0",
+    "tableZ": -0.8
+   },
+   "text": "He still can't figure out how to hang up a call. But honestly? He's the most famous man in Blockhaven. And he did it *by* *accident.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "joy",
+      "glasses": true,
+      "mustache": "#eeeef3"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.9,
+      3.7,
+      1.9
+     ],
+     "screen": "#9ad6ff"
+    },
+    {
+     "type": "icon",
+     "icon": "heart",
+     "pos": [
+      0,
+      6.4,
+      0.8
+     ],
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.9,
+     7.6
+    ],
+    "to": [
+     0.4,
+     4.7,
+     5.6
+    ],
+    "look": [
+     0,
+     4.1,
+     0.8
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     0.8
+    ],
+    "fov": 42
+   },
+   "vo": 7.584,
+   "dur": 7.9
+  }
+ ]
+}

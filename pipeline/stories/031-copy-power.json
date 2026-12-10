@@ -1,0 +1,2075 @@
+{
+ "title": "The Kid With No Power",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "court",
+   "text": "At Blockhaven Hero Academy, on the first day, every kid steps into the power *scanner.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -5,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": 1.0,
+     "face": {
+      "expr": "star"
+     },
+     "id": "speed"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": 0.52,
+     "face": {
+      "expr": "star"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": -0.52,
+     "face": {
+      "expr": "star"
+     },
+     "id": "ice",
+     "look": {
+      "shirt": "#7fd4ff",
+      "hair": "#ffffff",
+      "hairType": "long",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": -1.0,
+     "face": {
+      "expr": "star"
+     },
+     "id": "fly",
+     "look": {
+      "shirt": "#c9a6ff",
+      "hair": "#3a2a20",
+      "hairType": "buns",
+      "skin": "#9c6a46"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.2,
+      -4
+     ],
+     "w": 3,
+     "h": 6.4,
+     "d": 3,
+     "color": "#bfe6ff"
+    },
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      3.5,
+      -4.6
+     ],
+     "s": 12,
+     "o": 0.5
+    }
+   ],
+   "crowds": [
+    {
+     "n": 9,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "idle",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "star"
+     ],
+     "seed": 3,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 9,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "idle",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "star"
+     ],
+     "seed": 4,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "cards": [
+    {
+     "text": "HERO ACADEMY",
+     "at": 0.1,
+     "dur": 1.8,
+     "color": "#7fd4ff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     16
+    ],
+    "look": [
+     0,
+     3.4,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.4,
+     13
+    ]
+   },
+   "vo": 5.066,
+   "dur": 5.39
+  },
+  {
+   "set": "court",
+   "text": "Pia: super speed. Ollie: super strength. Frost: ice. Wren: flight. Every scan lit up the *board.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -5,
+      0,
+      0.6
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "star"
+     },
+     "to": [
+      -1,
+      0,
+      0.6
+     ],
+     "id": "speed"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      1.4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "ice",
+     "look": {
+      "shirt": "#7fd4ff",
+      "hair": "#ffffff",
+      "hairType": "long",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      2,
+      0.8
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "fly",
+     "look": {
+      "shirt": "#c9a6ff",
+      "hair": "#3a2a20",
+      "hairType": "buns",
+      "skin": "#9c6a46"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dur": 1.2,
+     "dir": "h"
+    },
+    {
+     "type": "sparkle",
+     "at": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "POWERS FOUND:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 0,
+     "to": 4,
+     "count": 3,
+     "delay": 0.3,
+     "slot": 0
+    }
+   ],
+   "vo": 6.114,
+   "dur": 6.43
+  },
+  {
+   "set": "court",
+   "text": "Then Milo stepped in. The machine beeped. Buzzed. And printed... a giant question *mark.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.2,
+      -4.4
+     ],
+     "w": 3,
+     "h": 6.4,
+     "d": 0.3,
+     "color": "#bfe6ff"
+    },
+    {
+     "type": "icon",
+     "pos": [
+      0,
+      8,
+      -4
+     ],
+     "icon": "?",
+     "at": 0.6,
+     "s": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 0.4,
+     "dur": 0.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0.55,
+     "bg": "#d9364a",
+     "val": "???",
+     "slot": 0
+    }
+   ],
+   "vo": 5.12,
+   "dur": 5.44
+  },
+  {
+   "set": "court",
+   "text": "Zero class. Back row. And for the whole year, Milo came in last in *everything.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "bully",
+     "pos": [
+      3,
+      0,
+      1.4
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "evil"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "RANKING",
+     "MILO #40/40"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "???",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "CLASS RANK:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}/40",
+     "from": 1,
+     "to": 40,
+     "count": 1.8,
+     "delay": 0.5,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.595,
+   "dur": 4.92
+  },
+  {
+   "set": "court",
+   "text": "But Milo was a good friend. Every time someone won a race or lifted a car... he was first in line to give them a high *five.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.2,
+      0,
+      1
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1.2
+     ],
+     "anim": "wave",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.7,
+     "dur": 1.2,
+     "x": 0.5,
+     "y": 0.35
+    }
+   ],
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "???",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 7.229,
+   "dur": 7.55
+  },
+  {
+   "set": "court",
+   "text": "One day, right after a high five with Pia, Milo tripped. And ran three hundred feet in one *second.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -5,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      5,
+      0,
+      1
+     ],
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h",
+     "speed": 2
+    },
+    {
+     "type": "zoom",
+     "at": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4,
+     14
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.6,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "COPIED:",
+     "at": 0.1,
+     "bg": "#ffcd1f",
+     "val": "SUPER SPEED",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "TIMER:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0:{n}",
+     "from": 59,
+     "to": 50,
+     "count": 9,
+     "delay": 0.1,
+     "pos": "top3",
+     "slot": 2
+    },
+    {
+     "text": "MILO'S POWER:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "???",
+     "slot": 0
+    }
+   ],
+   "vo": 5.831,
+   "dur": 6.15
+  },
+  {
+   "set": "court",
+   "text": "Sixty seconds later, it was gone. He tested it. High five Ollie... he could lift a *bus.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4,
+      0,
+      1.2
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      0,
+      5.4,
+      -1.4
+     ],
+     "scale": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.3,
+     "dur": 1.6,
+     "on": "milo",
+     "dy": 5
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     16
+    ],
+    "look": [
+     0,
+     5,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5,
+     13
+    ]
+   },
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "???",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "COPIED:",
+     "at": 0.2,
+     "bg": "#ff8a1a",
+     "val": "SUPER STRENGTH",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "TIMER:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0:{n}",
+     "from": 59,
+     "to": 50,
+     "count": 9,
+     "delay": 0.2,
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 4.987,
+   "dur": 5.31
+  },
+  {
+   "set": "court",
+   "text": "Milo didn't have no power. He had *every* power. For one minute. With one high five.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      4,
+      -0.2
+     ],
+     "s": 16
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0
+    },
+    {
+     "type": "ring",
+     "at": 0.45,
+     "dur": 1.4,
+     "on": "milo",
+     "dy": 2.5,
+     "color": "#e9ff4f"
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE COPYCAT",
+     "at": 0.55,
+     "dur": 2,
+     "color": "#e9ff4f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0.5,
+     "bg": "#3ecf6e",
+     "val": "COPY",
+     "size": 50,
+     "slot": 0
+    }
+   ],
+   "vo": 4.92,
+   "dur": 5.24
+  },
+  {
+   "set": "court",
+   "text": "He told no one. Not yet. Because the final exam was *tomorrow.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a",
+    "lightsN": 0.7,
+    "bg": "#0c0a18"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "COPY",
+     "size": 50,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.03,
+   "dur": 4.35
+  },
+  {
+   "set": "court",
+   "text": "Final exam. One giant training robot. Ten thousand pounds of *metal.* The whole school watching.",
+   "actors": [],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "ROBOT HP 100"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "scale": 3.2,
+     "color": "#9aa0b4",
+     "eye": "#ff2d2d"
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star"
+     ],
+     "seed": 3,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star"
+     ],
+     "seed": 4,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "cards": [
+    {
+     "text": "FINAL EXAM",
+     "at": 0,
+     "dur": 1.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     20
+    ],
+    "look": [
+     0,
+     6,
+     -4
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     6,
+     16
+    ]
+   },
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "100",
+     "slot": 0
+    }
+   ],
+   "vo": 6.005,
+   "dur": 6.32
+  },
+  {
+   "set": "court",
+   "text": "But Rex had messed with the controls. The robot's eyes turned red. And it *broke* *loose.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      6,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "ry": -0.8,
+     "face": {
+      "expr": "evil"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ERROR",
+     "ERROR"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "scale": 3.2,
+     "color": "#9aa0b4",
+     "eye": "#ff2d2d",
+     "rot": [
+      0,
+      0.3,
+      0
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "scared",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "scared",
+      "shock"
+     ],
+     "seed": 3,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "scared",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "scared",
+      "shock"
+     ],
+     "seed": 4,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.45,
+     "dur": 0.25,
+     "color": "#ff0030"
+    },
+    {
+     "type": "glitch",
+     "at": 0.45,
+     "dur": 1
+    },
+    {
+     "type": "tint",
+     "at": 0.5,
+     "color": "#ff0030",
+     "s": 0.15
+    }
+   ],
+   "shake": 99,
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "100",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.187,
+   "dur": 5.51
+  },
+  {
+   "set": "court",
+   "text": "It swatted Pia into the bleachers. Ollie bounced off its leg. Frost's ice just *melted.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -6,
+      0,
+      2
+     ],
+     "anim": "scared",
+     "ry": 0.6,
+     "face": {
+      "expr": "dizzy"
+     },
+     "id": "speed"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      0,
+      1.6
+     ],
+     "anim": "scared",
+     "ry": -0.6,
+     "face": {
+      "expr": "dizzy"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      3
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "ice",
+     "look": {
+      "shirt": "#7fd4ff",
+      "hair": "#ffffff",
+      "hairType": "long",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ERROR",
+     "ERROR"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "scale": 3.2,
+     "color": "#9aa0b4",
+     "eye": "#ff2d2d",
+     "to": [
+      2,
+      0,
+      -2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.3,
+     "dur": 0.15
+    },
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.15
+    }
+   ],
+   "shake": 99,
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "100",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "HEROES DOWN:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}/4",
+     "from": 0,
+     "to": 3,
+     "count": 3,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.343,
+   "dur": 5.66
+  },
+  {
+   "set": "court",
+   "text": "Every hero was down. And the robot turned toward the bleachers. Toward the *crowd.*",
+   "actors": [],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ERROR",
+     "ERROR"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "scale": 3.2,
+     "color": "#9aa0b4",
+     "eye": "#ff2d2d",
+     "rot": [
+      0,
+      3.14,
+      0
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "scared",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "scared"
+     ],
+     "seed": 3,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "scared",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "scared"
+     ],
+     "seed": 4,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "bars",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     7,
+     3,
+     12
+    ],
+    "look": [
+     0,
+     6,
+     -3
+    ],
+    "fov": 46,
+    "to": [
+     6,
+     3.2,
+     10.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "100",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "HEROES DOWN:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3/4",
+     "count": 3,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.847,
+   "dur": 5.17
+  },
+  {
+   "set": "court",
+   "text": "Then a voice from the back row. Everybody! *High* *five* *me!*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ERROR",
+     "ERROR"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.2,
+     "dur": 1.2
+    }
+   ],
+   "cards": [
+    {
+     "text": "HIGH FIVE ME!",
+     "at": 0.3,
+     "dur": 1.6,
+     "color": "#e9ff4f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "100",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "HEROES DOWN:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "3/4",
+     "count": 3,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.14,
+   "dur": 3.46
+  },
+  {
+   "set": "court",
+   "text": "Pia. Ollie. Frost. Wren. Slap, slap, slap, *slap.* Four powers. At the same time.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2.4,
+      0,
+      1.4
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "speed"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      0,
+      1.4
+     ],
+     "anim": "wave",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3.6,
+      0,
+      3
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "ice",
+     "look": {
+      "shirt": "#7fd4ff",
+      "hair": "#ffffff",
+      "hairType": "long",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.6,
+      0,
+      3
+     ],
+     "anim": "wave",
+     "ry": -0.6,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "fly",
+     "look": {
+      "shirt": "#c9a6ff",
+      "hair": "#3a2a20",
+      "hairType": "buns",
+      "skin": "#9c6a46"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ERROR",
+     "ERROR"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.25,
+     "dur": 0.12
+    },
+    {
+     "type": "flash",
+     "at": 0.45,
+     "dur": 0.12
+    },
+    {
+     "type": "flash",
+     "at": 0.65,
+     "dur": 0.12
+    },
+    {
+     "type": "flash",
+     "at": 0.85,
+     "dur": 0.12
+    },
+    {
+     "type": "burst",
+     "at": 0.85,
+     "on": "milo",
+     "dy": 4
+    }
+   ],
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "100",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "POWERS COPIED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 0,
+     "to": 4,
+     "count": 2.8,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "TIMER:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0:60",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 4.993,
+   "dur": 5.31
+  },
+  {
+   "set": "court",
+   "text": "Milo flew up with Wren's wings. Froze the robot's legs with Frost's ice. Then, with Pia's speed and Ollie's *strength...*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      6,
+      1
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      0,
+      9,
+      1
+     ],
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ERROR",
+     "ERROR"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "scale": 3.2,
+     "color": "#9aa0b4",
+     "eye": "#ff2d2d"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      0.6,
+      -4
+     ],
+     "w": 6,
+     "h": 1.2,
+     "d": 4,
+     "color": "#bfe9ff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0
+    },
+    {
+     "type": "snow",
+     "at": 0.3,
+     "n": 60
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     16
+    ],
+    "look": [
+     0,
+     7,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     7,
+     13
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "POWERS COPIED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4",
+     "count": 2.8,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIMER:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0:60",
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    },
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 100,
+     "to": 40,
+     "count": 3,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 7.376,
+   "dur": 7.7
+  },
+  {
+   "set": "court",
+   "text": "...he punched it *once.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "ROBOT HP 0",
+     "K.O."
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "robot",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "scale": 3.2,
+     "color": "#9aa0b4",
+     "eye": "#ff2d2d",
+     "to": [
+      0,
+      -1,
+      -10
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "rotTo": [
+      -1.2,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.1,
+     "dur": 0.3
+    },
+    {
+     "type": "burst",
+     "at": 0.15,
+     "dur": 1.5,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "shake": 0.5,
+   "hud": [
+    {
+     "text": "POWERS COPIED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "4",
+     "count": 2.8,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIMER:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "0:60",
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    },
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0",
+     "size": 50,
+     "slot": 0
+    }
+   ],
+   "vo": 0.974,
+   "dur": 1.29
+  },
+  {
+   "set": "court",
+   "text": "The gym went silent. Then it *exploded.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -3,
+      0,
+      2
+     ],
+     "anim": "cheer",
+     "ry": 0.6000000000000001,
+     "face": {
+      "expr": "star"
+     },
+     "id": "speed"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      2
+     ],
+     "anim": "cheer",
+     "ry": -0.6000000000000001,
+     "face": {
+      "expr": "star"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1.6,
+      0,
+      3.4
+     ],
+     "anim": "cheer",
+     "ry": 0.32000000000000006,
+     "face": {
+      "expr": "star"
+     },
+     "id": "ice",
+     "look": {
+      "shirt": "#7fd4ff",
+      "hair": "#ffffff",
+      "hairType": "long",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      3.4
+     ],
+     "anim": "cheer",
+     "ry": -0.32000000000000006,
+     "face": {
+      "expr": "star"
+     },
+     "id": "fly",
+     "look": {
+      "shirt": "#c9a6ff",
+      "hair": "#3a2a20",
+      "hairType": "buns",
+      "skin": "#9c6a46"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "HERO OF THE YEAR",
+     "MILO"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy",
+      "love"
+     ],
+     "seed": 3,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy",
+      "love"
+     ],
+     "seed": 4,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "ROBOT HP:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0",
+     "size": 50,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.367,
+   "dur": 2.69
+  },
+  {
+   "set": "court",
+   "text": "The scanner was updated that afternoon. Milo's power finally had a *name.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "star"
+     },
+     "id": "milo"
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.2,
+      -4.4
+     ],
+     "w": 3,
+     "h": 6.4,
+     "d": 0.3,
+     "color": "#bfe6ff"
+    },
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      4,
+      -4.6
+     ],
+     "s": 14
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0.5,
+     "bg": "#3ecf6e",
+     "val": "TEAMWORK",
+     "size": 52,
+     "slot": 0
+    }
+   ],
+   "vo": 4.289,
+   "dur": 4.61
+  },
+  {
+   "set": "court",
+   "text": "Turns out the kid with no power... just needed his *friends.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "milo"
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2.6,
+      0,
+      1.4
+     ],
+     "anim": "wave",
+     "ry": 0.52,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "speed"
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      1.4
+     ],
+     "anim": "wave",
+     "ry": -0.52,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "strong",
+     "look": {
+      "shirt": "#ff8a1a",
+      "hair": "#1f1a1a",
+      "hairType": "spiky"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "HERO ACADEMY",
+    "score": [
+     "FINAL EXAM",
+     "READY"
+    ],
+    "wall": "#1d3a6a"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.3,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 220
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     10
+    ],
+    "look": [
+     0,
+     4,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.4,
+     8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MILO'S POWER:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "TEAMWORK",
+     "size": 52,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.385,
+   "dur": 3.7
+  }
+ ]
+}

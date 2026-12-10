@@ -1,0 +1,2420 @@
+{
+ "title": "The Benchwarmer",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "court",
+   "text": "Ben was the smallest kid on the Blockhaven Bears. Forty-seven games. Forty-seven games on the *bench.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.2,
+      1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sad",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      0.4
+     ],
+     "anim": "cheer",
+     "ry": -0.3,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "ry": 0.3,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#1f1a1a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 31 - 20 AWAY",
+     "Q3 4:12"
+    ]
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      1.1
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star",
+      "joy"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star",
+      "joy"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4,
+     11
+    ],
+    "look": [
+     0,
+     2.8,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.8,
+     9
+    ]
+   },
+   "hud": [
+    {
+     "text": "GAMES ON BENCH:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}",
+     "from": 0,
+     "to": 47,
+     "count": 2.4,
+     "delay": 1.8,
+     "slot": 0
+    }
+   ],
+   "vo": 6.214,
+   "dur": 6.53
+  },
+  {
+   "set": "court",
+   "text": "Points scored all season? *Zero.* The other kids called him the Water Boy.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.2,
+      1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "sad",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      3.4,
+      0,
+      2.4
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#e0283a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "FINAL 0:03"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -1.4,
+      1.6,
+      1.4
+     ],
+     "w": 0.4,
+     "h": 0.7,
+     "d": 0.4,
+     "color": "#7fd4ff"
+    },
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      1.1
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "GAMES ON BENCH:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}",
+     "from": 47,
+     "to": 47,
+     "slot": 0
+    },
+    {
+     "text": "POINTS:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.417,
+   "dur": 4.74
+  },
+  {
+   "set": "court",
+   "text": "Coach only kept him for one reason. Ben never, ever missed *practice.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      2,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "look": {
+      "shirt": "#2a2a3a",
+      "sleeve": "#2a2a3a",
+      "cap": "#7a4cff",
+      "capLogo": "#ffcd1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "PRACTICE",
+     ""
+    ]
+   },
+   "hud": [
+    {
+     "text": "GAMES ON BENCH:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PRACTICES MISSED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.095,
+   "dur": 4.42
+  },
+  {
+   "set": "court",
+   "text": "What nobody knew was this. Every night at nine, the janitor unlocked the gym. *Just* for Ben.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -6,
+      0,
+      2
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "gus",
+     "look": {
+      "shirt": "#5a7a8a",
+      "sleeve": "#5a7a8a",
+      "pants": "#3a4a5a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "happy",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "lightsN": 0.75,
+    "bg": "#0c0a18",
+    "score": [
+     "HOME 0 - 0 AWAY",
+     "-:--"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "9:00 PM",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "vo": 5.475,
+   "dur": 5.8
+  },
+  {
+   "set": "court",
+   "text": "The janitor was Grandpa Gus. And every night, Ben shot free throws. Five hundred. *Every* *night.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      9.6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "neutral",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "lightsN": 0.75,
+    "bg": "#0c0a18",
+    "score": [
+     "HOME 0 - 0 AWAY",
+     "-:--"
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      10.2,
+      3.6,
+      0
+     ],
+     "to": [
+      14.3,
+      6.6,
+      0
+     ],
+     "arc": 2.4,
+     "toAt": 0.15,
+     "toEnd": 0.45
+    },
+    {
+     "type": "ball",
+     "pos": [
+      10.2,
+      3.6,
+      0.1
+     ],
+     "to": [
+      14.3,
+      6.6,
+      0
+     ],
+     "arc": 2.4,
+     "toAt": 0.55,
+     "toEnd": 0.85
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     4.6,
+     4.6,
+     8
+    ],
+    "look": [
+     11.4,
+     4.6,
+     0
+    ],
+    "fov": 46,
+    "to": [
+     5.4,
+     4.6,
+     7
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "FREE THROWS MADE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 0,
+     "to": 9998,
+     "count": 4,
+     "delay": 0.3,
+     "slot": 0
+    }
+   ],
+   "vo": 5.664,
+   "dur": 5.98
+  },
+  {
+   "set": "court",
+   "text": "Gus sat on the bleachers and said the same thing every night. Bend your knees. Breathe. Then *let* *go.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -3,
+      0.9,
+      -9.4
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "gus",
+     "talk": [
+      0,
+      6
+     ],
+     "look": {
+      "shirt": "#5a7a8a",
+      "sleeve": "#5a7a8a",
+      "pants": "#3a4a5a"
+     }
+    }
+   ],
+   "setOpts": {
+    "lightsN": 0.75,
+    "bg": "#0c0a18",
+    "score": [
+     "HOME 0 - 0 AWAY",
+     "-:--"
+    ]
+   },
+   "cam": {
+    "from": [
+     -2,
+     4.4,
+     -3
+    ],
+    "look": [
+     -3,
+     3.8,
+     -9.4
+    ],
+    "fov": 42,
+    "to": [
+     -2.4,
+     4.4,
+     -4.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "FREE THROWS MADE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "9998",
+     "slot": 0
+    }
+   ],
+   "vo": 5.816,
+   "dur": 6.14
+  },
+  {
+   "set": "court",
+   "text": "Then came the championship. Bears versus the Ridgeview Rockets. The biggest crowd in *history.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      -1
+     ],
+     "anim": "run",
+     "ry": -1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#e0283a",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      2
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "run",
+     "ry": -1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#e0283a",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      6,
+      0,
+      -1
+     ],
+     "anim": "run",
+     "ry": -1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#e0283a",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      3
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#e8b030"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 40 - 44 AWAY",
+     "Q4 2:10"
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      -2,
+      2,
+      0
+     ],
+     "to": [
+      4,
+      2,
+      1
+     ],
+     "arc": 1.5
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star",
+      "joy"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star",
+      "joy"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h",
+     "n": 20
+    }
+   ],
+   "cards": [
+    {
+     "text": "CHAMPIONSHIP",
+     "at": 0.05,
+     "dur": 1.6,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9,
+     18
+    ],
+    "look": [
+     0,
+     2,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     8,
+     15
+    ]
+   },
+   "hud": [
+    {
+     "text": "FREE THROWS MADE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "9998",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.363,
+   "dur": 5.68
+  },
+  {
+   "set": "court",
+   "text": "The Bears fought back. But one by one, they fouled out. Or got *hurt.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      1.2
+     ],
+     "anim": "sad",
+     "ry": 0.4,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#8a4a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "ry": -0.4,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#8a4a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "Q4 0:20"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "shock",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "shock",
+      "worried"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "shock",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "shock",
+      "worried"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "BEARS PLAYERS LEFT:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}",
+     "from": 5,
+     "to": 4,
+     "delay": 1.6,
+     "slot": 0
+    }
+   ],
+   "vo": 3.554,
+   "dur": 3.87
+  },
+  {
+   "set": "court",
+   "text": "Three seconds left. Down by one. And Coach looked down the bench. There was only one player *left.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.2,
+      1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "shock",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "FINAL 0:03"
+    ]
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      1.1
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.55,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0:03",
+     "slot": 0
+    },
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "48 - 49",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.736,
+   "dur": 6.06
+  },
+  {
+   "set": "court",
+   "text": "The whole gym groaned. Rex laughed so loud everyone heard it. *The* *Water* *Boy?*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#e0283a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "FINAL 0:03"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "facepalm",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "sad",
+      "neutral"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "facepalm",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "sad",
+      "neutral"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.6,
+     "on": "bully",
+     "text": "THE WATER BOY?!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0:03",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "48 - 49",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.571,
+   "dur": 4.89
+  },
+  {
+   "set": "court",
+   "text": "Ben ran for the hoop. Rex slammed into him. *Whistle.* Foul. Two free throws.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      4,
+      0,
+      0.6
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared",
+      "glasses": true
+     },
+     "to": [
+      8,
+      0,
+      0.6
+     ],
+     "id": "ben",
+     "animAt": [
+      [
+       2.2,
+       "shock",
+       {
+        "expr": "dizzy"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      10,
+      0,
+      0.4
+     ],
+     "anim": "run",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "to": [
+      8.6,
+      0,
+      0.4
+     ],
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#e0283a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "FINAL 0:03"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "shock",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "shock"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "shock",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "shock"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.5,
+     "dur": 0.2
+    },
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h",
+     "n": 24
+    }
+   ],
+   "cards": [
+    {
+     "text": "FOUL!",
+     "at": 0.55,
+     "dur": 1.4,
+     "color": "#ff3b3b"
+    }
+   ],
+   "shake": 0,
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "0:03",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "48 - 49",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.576,
+   "dur": 4.9
+  },
+  {
+   "set": "court",
+   "text": "Two shots. Make both, the Bears win. Miss one... they *lose.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      9.6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "FINAL 0:03"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "scared",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "worried",
+      "scared"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "scared",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "worried",
+      "scared"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     6,
+     3.6,
+     3
+    ],
+    "look": [
+     12,
+     5,
+     0
+    ],
+    "fov": 44,
+    "to": [
+     6.8,
+     3.8,
+     2.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "48 - 49",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "FREE THROWS NEEDED:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "2",
+     "slot": 0
+    }
+   ],
+   "vo": 3.28,
+   "dur": 3.6
+  },
+  {
+   "set": "court",
+   "text": "The gym went silent. And then, from the top row, one old voice. Bend your knees, *Ben.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      2.7,
+      -13.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "gus",
+     "talk": [
+      0,
+      5
+     ],
+     "look": {
+      "shirt": "#5a7a8a",
+      "sleeve": "#5a7a8a",
+      "pants": "#3a4a5a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 48 - 49 AWAY",
+     "FINAL 0:03"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "idle",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "worried"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "idle",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "worried"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.55,
+     "on": "gus",
+     "text": "BEND YOUR KNEES."
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     8.4,
+     -5.6
+    ],
+    "look": [
+     0,
+     6.4,
+     -13.2
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     8,
+     -6.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "FREE THROWS NEEDED:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "2",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "48 - 49",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.937,
+   "dur": 5.26
+  },
+  {
+   "set": "court",
+   "text": "Ben breathed. First shot... *swish.* Forty-nine, forty-nine.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      9.6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "neutral",
+      "glasses": true
+     },
+     "id": "ben",
+     "animAt": [
+      [
+       2.2,
+       "cheer",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 49 - 49 AWAY",
+     "0:03"
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      10.2,
+      3.6,
+      0
+     ],
+     "to": [
+      14.3,
+      6.6,
+      0
+     ],
+     "arc": 2.4,
+     "toAt": 0.15,
+     "toEnd": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.5,
+     "dur": 1,
+     "x": 0.8,
+     "y": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     4.6,
+     4.6,
+     8
+    ],
+    "look": [
+     11.4,
+     4.6,
+     0
+    ],
+    "fov": 46,
+    "to": [
+     5.4,
+     4.6,
+     7
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "FREE THROWS MADE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 9998,
+     "to": 9999,
+     "delay": 1.8,
+     "slot": 0
+    },
+    {
+     "text": "SCORE:",
+     "at": 0.55,
+     "bg": "#1d1630",
+     "val": "49 - 49",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.39,
+   "dur": 3.71
+  },
+  {
+   "set": "court",
+   "text": "Second shot. Ten thousand free throws. Every single night. It all came down to *this.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      9.6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "neutral",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 49 - 49 AWAY",
+     "0:03"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "scared",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "scared"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "scared",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "scared"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "bars",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     13,
+     5,
+     3.6
+    ],
+    "look": [
+     9.6,
+     4.6,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     12.4,
+     4.9,
+     3
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "FREE THROWS MADE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "9999",
+     "delay": 1.8,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "49 - 49",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.977,
+   "dur": 5.3
+  },
+  {
+   "set": "court",
+   "text": "He let go. The ball spun. Hit the rim... rolled around once... and dropped. *SWISH.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      9.6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "neutral",
+      "glasses": true
+     },
+     "id": "ben",
+     "animAt": [
+      [
+       3.6,
+       "cheer",
+       {
+        "expr": "star"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 50 - 49 AWAY",
+     "FINAL"
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      10.2,
+      3.6,
+      0
+     ],
+     "to": [
+      14.3,
+      6.6,
+      0
+     ],
+     "arc": 2.4,
+     "toAt": 0.1,
+     "toEnd": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.72,
+     "dur": 0.3
+    },
+    {
+     "type": "burst",
+     "at": 0.72,
+     "x": 0.65,
+     "y": 0.35
+    }
+   ],
+   "cam": {
+    "from": [
+     11,
+     5.6,
+     5
+    ],
+    "look": [
+     14,
+     6.2,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     12,
+     6,
+     3.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SCORE:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "49 - 49",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "FREE THROWS MADE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 9999,
+     "to": 10000,
+     "delay": 3.4,
+     "size": 50,
+     "slot": 0
+    }
+   ],
+   "vo": 4.456,
+   "dur": 4.78
+  },
+  {
+   "set": "court",
+   "text": "Fifty to forty-nine. The Bears won. And the gym *exploded.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "laughcry",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      1.6
+     ],
+     "anim": "cheer",
+     "ry": 0.44999999999999996,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      1.6
+     ],
+     "anim": "cheer",
+     "ry": -0.44999999999999996,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#1f1a1a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1.6,
+      0,
+      3
+     ],
+     "anim": "cheer",
+     "ry": 0.24,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#e8b030"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      3
+     ],
+     "anim": "cheer",
+     "ry": -0.24,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#e8b030"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 50 - 49 AWAY",
+     "FINAL"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy",
+      "love"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy",
+      "love"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "burst",
+     "at": 0.2,
+     "on": "ben",
+     "dy": 4
+    }
+   ],
+   "cards": [
+    {
+     "text": "CHAMPIONS",
+     "at": 0.3,
+     "dur": 2,
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "BEN'S POINTS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 0,
+     "to": 2,
+     "count": 0.6,
+     "delay": 0.4,
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "WINNER:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "BEARS",
+     "slot": 0
+    }
+   ],
+   "vo": 3.392,
+   "dur": 3.71
+  },
+  {
+   "set": "court",
+   "text": "The team lifted him on their shoulders. But Ben was looking at the top row. At an old man in a janitor's *uniform.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      2.4,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "love",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#e8b030"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#e8b030"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      2.7,
+      -13.2
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "gus",
+     "look": {
+      "shirt": "#5a7a8a",
+      "sleeve": "#5a7a8a",
+      "pants": "#3a4a5a"
+     }
+    }
+   ],
+   "setOpts": {
+    "score": [
+     "HOME 50 - 49 AWAY",
+     "FINAL"
+    ]
+   },
+   "crowds": [
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star",
+      "joy"
+     ],
+     "seed": 1,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "star",
+      "joy"
+     ],
+     "seed": 2,
+     "clearW": 2.2,
+     "gap": 1.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0,
+       4.4,
+       10
+      ],
+      "look": [
+       0,
+       5,
+       0.6
+      ],
+      "fov": 42,
+      "to": [
+       0,
+       4.8,
+       8.4
+      ]
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       0,
+       5,
+       -5
+      ],
+      "look": [
+       0,
+       6.6,
+       -13.2
+      ],
+      "fov": 40,
+      "to": [
+       0,
+       5.6,
+       -6.6
+      ]
+     }
+    }
+   ],
+   "hud": [
+    {
+     "text": "WINNER:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "BEARS",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BEN'S POINTS:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "2",
+     "count": 0.6,
+     "delay": 0.4,
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.597,
+   "dur": 6.92
+  },
+  {
+   "set": "court",
+   "text": "That night, Ben walked the game ball up the bleachers. And gave it to the man who unlocked the door. *Every* *night.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0.9,
+      -9.6
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "cry",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      1.2,
+      0.9,
+      -9.6
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "gus",
+     "look": {
+      "shirt": "#5a7a8a",
+      "sleeve": "#5a7a8a",
+      "pants": "#3a4a5a"
+     }
+    }
+   ],
+   "setOpts": {
+    "lightsN": 0.75,
+    "bg": "#0c0a18",
+    "score": [
+     "HOME 0 - 0 AWAY",
+     "-:--"
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      0.2,
+      4.6,
+      -8.8
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 200
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.6,
+     -4
+    ],
+    "look": [
+     0,
+     4.4,
+     -9.6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.4,
+     -5.2
+    ]
+   },
+   "autoShots": false,
+   "vo": 5.736,
+   "dur": 6.06
+  },
+  {
+   "set": "court",
+   "text": "Turns out, the smallest player had the biggest coach in Blockhaven. He just carried a *mop.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0.9,
+      -9.6
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy",
+      "glasses": true
+     },
+     "id": "ben",
+     "look": {
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#7a4cff",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      1.2,
+      0.9,
+      -9.6
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "gus",
+     "look": {
+      "shirt": "#5a7a8a",
+      "sleeve": "#5a7a8a",
+      "pants": "#3a4a5a"
+     }
+    }
+   ],
+   "setOpts": {
+    "lightsN": 0.75,
+    "bg": "#0c0a18",
+    "score": [
+     "HOME 0 - 0 AWAY",
+     "-:--"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2.6,
+      2.4,
+      -9.2
+     ],
+     "w": 0.15,
+     "h": 3,
+     "d": 0.15,
+     "color": "#8a5a36"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.4,
+     -3
+    ],
+    "look": [
+     0,
+     4.4,
+     -9.6
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     5.2,
+     -4.4
+    ]
+   },
+   "autoShots": false,
+   "vo": 4.956,
+   "dur": 5.28
+  }
+ ]
+}

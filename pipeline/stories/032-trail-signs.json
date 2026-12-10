@@ -1,0 +1,2013 @@
+{
+ "title": "The Trail That Counted Backwards",
+ "mood": "spooky",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "forest",
+   "text": "Four scouts. One trail. And one easy rule. Stay with your leader, and you'll reach camp before *dark.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "smile",
+      "mustache": "#5a3a24"
+     },
+     "to": [
+      0,
+      0,
+      6
+     ],
+     "id": "leader",
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      -1.0
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "happy"
+     },
+     "to": [
+      -3,
+      0,
+      2.0
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      -0.4
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "happy"
+     },
+     "to": [
+      -1,
+      0,
+      2.6
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      -1.0
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "happy"
+     },
+     "to": [
+      1,
+      0,
+      2.0
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      -0.4
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "happy"
+     },
+     "to": [
+      3,
+      0,
+      2.6
+     ],
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "cards": [
+    {
+     "text": "SCOUT TRIP",
+     "at": 0,
+     "dur": 1.4,
+     "color": "#a6e3a1"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     16
+    ],
+    "look": [
+     0,
+     3,
+     2
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     14
+    ]
+   },
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#3a6a3a",
+     "val": "1 MILE",
+     "slot": 0
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.933,
+   "dur": 6.25
+  },
+  {
+   "set": "forest",
+   "text": "The first sign said: Camp, one mile. Easy, said their leader, Mr. Pine. Almost *there.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "smile",
+      "mustache": "#5a3a24"
+     },
+     "id": "leader",
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      3.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      3.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      3.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      3.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      2.6,
+      0,
+      -1.6
+     ],
+     "lines": [
+      "CAMP",
+      "1 MILE"
+     ],
+     "w": 1.8,
+     "h": 1.4,
+     "lift": 1.8,
+     "bg": "#6b4a2a",
+     "ink": "#fff6d6",
+     "border": "#3a2a1a",
+     "frame": "#4a3420"
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#3a6a3a",
+     "val": "1 MILE",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.089,
+   "dur": 5.41
+  },
+  {
+   "set": "forest",
+   "text": "They walked for an hour. And the next sign said: Camp... two *miles.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      2.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      2.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      2.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      2.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      2.6,
+      0,
+      -1.6
+     ],
+     "lines": [
+      "CAMP",
+      "2 MILES"
+     ],
+     "w": 1.8,
+     "h": 1.4,
+     "lift": 1.8,
+     "bg": "#6b4a2a",
+     "ink": "#fff6d6",
+     "border": "#3a2a1a",
+     "frame": "#4a3420"
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     3.6,
+     4
+    ],
+    "look": [
+     2.6,
+     3.4,
+     -1.6
+    ],
+    "fov": 40,
+    "to": [
+     3.6,
+     3.6,
+     3
+    ]
+   },
+   "cam2": {
+    "from": [
+     0,
+     4,
+     10
+    ],
+    "look": [
+     0,
+     3,
+     1
+    ],
+    "fov": 42
+   },
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "CAMP:",
+     "at": 0.55,
+     "bg": "#3a6a3a",
+     "val": "2 MILES",
+     "slot": 0
+    }
+   ],
+   "vo": 3.458,
+   "dur": 3.78
+  },
+  {
+   "set": "forest",
+   "text": "Must be a typo, Mr. Pine laughed. Keep going. Almost *there.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "smile",
+      "mustache": "#5a3a24"
+     },
+     "id": "leader",
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.4,
+     "on": "leader",
+     "text": "ALMOST THERE!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#3a6a3a",
+     "val": "2 MILES",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.373,
+   "dur": 3.69
+  },
+  {
+   "set": "forest",
+   "text": "They passed a broken tree with a red mushroom. Then the same broken tree. Same red mushroom. *Again.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.6
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      -1,
+      0,
+      1.6
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      2.2
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      1,
+      0,
+      2.2
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1.6
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      3,
+      0,
+      1.6
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      2.2
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      5,
+      0,
+      2.2
+     ],
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      3,
+      1.6,
+      -2.4
+     ],
+     "w": 0.7,
+     "h": 3.2,
+     "d": 0.7,
+     "color": "#5a3a26",
+     "rot": [
+      0,
+      0,
+      0.5
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.6,
+     "dur": 1.2,
+     "x": 0.62,
+     "y": 0.62,
+     "color": "#ff3b3b"
+    }
+   ],
+   "cards": [
+    {
+     "text": "AGAIN.",
+     "at": 0.7,
+     "dur": 1.4,
+     "color": "#ff3b3b",
+     "band": false
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#3a6a3a",
+     "val": "2 MILES",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.97,
+   "dur": 6.29
+  },
+  {
+   "set": "forest",
+   "text": "Five miles. Then eight. Every sign was *farther* than the last.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      2.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      3.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      2.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      3.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      2.6,
+      0,
+      -1.6
+     ],
+     "lines": [
+      "CAMP",
+      "8 MILES"
+     ],
+     "w": 1.8,
+     "h": 1.4,
+     "lift": 1.8,
+     "bg": "#6b4a2a",
+     "ink": "#fff6d6",
+     "border": "#3a2a1a",
+     "frame": "#4a3420"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.3
+    }
+   ],
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n} MILES",
+     "from": 5,
+     "to": 8,
+     "count": 1.8,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 3.727,
+   "dur": 4.05
+  },
+  {
+   "set": "forest",
+   "text": "Pia noticed something else. Every sign had the *same* scratch on it. They were walking in a circle.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      3.4,
+      0,
+      -1.6
+     ],
+     "lines": [
+      "CAMP",
+      "8 MILES"
+     ],
+     "w": 1.8,
+     "h": 1.4,
+     "lift": 1.8,
+     "bg": "#6b4a2a",
+     "ink": "#fff6d6",
+     "border": "#3a2a1a",
+     "frame": "#4a3420"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.6,
+     "dur": 1.2,
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#ff3b3b"
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     3.6,
+     2
+    ],
+    "look": [
+     3.4,
+     3.2,
+     -1.6
+    ],
+    "fov": 38,
+    "to": [
+     3.8,
+     3.4,
+     1.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "8 MILES",
+     "count": 1.8,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.144,
+   "dur": 5.46
+  },
+  {
+   "set": "forest",
+   "text": "The sun went down. Milo looked at Mr. Pine's feet. The moon was behind him. But he had no *shadow.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      2,
+      0,
+      -1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "mustache": "#5a3a24"
+     },
+     "id": "leader",
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -8,
+      0,
+      2.6
+     ],
+     "anim": "idle",
+     "ry": 2.6,
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -6,
+      0,
+      3.2
+     ],
+     "anim": "idle",
+     "ry": 2.6,
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      2.6
+     ],
+     "anim": "idle",
+     "ry": 2.6,
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      3.2
+     ],
+     "anim": "idle",
+     "ry": 2.6,
+     "face": {
+      "expr": "scared"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "toTime": "night"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       2,
+       5,
+       12
+      ],
+      "look": [
+       0,
+       3,
+       -1
+      ],
+      "fov": 42,
+      "to": [
+       2,
+       4.6,
+       10
+      ]
+     }
+    },
+    {
+     "at": 0.55,
+     "cam": {
+      "from": [
+       2.4,
+       5,
+       3.4
+      ],
+      "look": [
+       2,
+       4.6,
+       -1
+      ],
+      "fov": 40,
+      "to": [
+       2.2,
+       4.9,
+       2.4
+      ]
+     }
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "8 MILES",
+     "count": 1.8,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.082,
+   "dur": 6.4
+  },
+  {
+   "set": "forest",
+   "text": "Then the walkie-talkie on Milo's belt *crackled.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.7,
+      2.4,
+      1.6
+     ],
+     "screen": "#3ecf6e"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ring",
+     "at": 0.3,
+     "dur": 1.4,
+     "x": 0.62,
+     "y": 0.62,
+     "color": "#3ecf6e"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "8 MILES",
+     "count": 1.8,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.609,
+   "dur": 2.93
+  },
+  {
+   "set": "forest",
+   "text": "Scouts? This is Mr. Pine. Where *are* you? I've been at camp all day. I never *left.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "phone",
+     "pos": [
+      0.7,
+      3.2,
+      1.8
+     ],
+     "screen": "#3ecf6e"
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.15,
+     "pos": [
+      0.7,
+      3.6,
+      1.8
+     ],
+     "text": "WHERE ARE YOU?\nI NEVER LEFT CAMP.",
+     "color": "#2a8a4a"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "WHO IS LEADING US?",
+     "at": 0.75,
+     "dur": 1.8,
+     "color": "#ff3b3b"
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "8 MILES",
+     "count": 1.8,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.6,
+   "dur": 4.92
+  },
+  {
+   "set": "forest",
+   "text": "Slowly, all four scouts turned around. The man in the ranger hat was smiling. Wider. And *wider.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "mustache": "#5a3a24"
+     },
+     "id": "leader",
+     "animAt": [
+      [
+       2.4,
+       "idle",
+       {
+        "expr": "creepy"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.2,
+     "color": "#ff0030"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.8,
+     3.6
+    ],
+    "look": [
+     0,
+     4.6,
+     -2
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     4.8,
+     2.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAMP:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "8 MILES",
+     "count": 1.8,
+     "delay": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.953,
+   "dur": 6.27
+  },
+  {
+   "set": "forest",
+   "text": "Almost there, it whispered. *RUN!* Pia screamed.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.0
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      -3,
+      0,
+      13.0
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      1.6
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      -1,
+      0,
+      13.6
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1.0
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      1,
+      0,
+      13.0
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      1.6
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      3,
+      0,
+      13.6
+     ],
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.35
+    },
+    {
+     "type": "glitch",
+     "at": 0.3,
+     "dur": 0.4
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4,
+     16
+    ],
+    "look": [
+     0,
+     3,
+     4
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3.6,
+     18
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.678,
+   "dur": 3.0
+  },
+  {
+   "set": "forest",
+   "text": "They ran through the dark. Branches grabbing at their sleeves. Behind them, footsteps. *Calm.* *Slow.* *Following.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      4.0
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      -3,
+      0,
+      12.0
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      4.6
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      -1,
+      0,
+      12.6
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      4.0
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      1,
+      0,
+      12.0
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      4.6
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      3,
+      0,
+      12.6
+     ],
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "creepy",
+      "mustache": "#5a3a24"
+     },
+     "to": [
+      0,
+      0,
+      -2
+     ],
+     "id": "leader",
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "path": true
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "v",
+     "n": 30
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     18
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     16
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.971,
+   "dur": 6.29
+  },
+  {
+   "set": "forest",
+   "text": "Then, a light. A campfire. The *real* Mr. Pine, waving his flashlight.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "real",
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      1.6,
+      0.6,
+      -1
+     ],
+     "r": 0.5,
+     "color": "#ff9a3a",
+     "i": 30
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -0.6,
+      3,
+      -1.4
+     ],
+     "r": 0.2,
+     "color": "#fff6c8",
+     "i": 10
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.3,
+     "dur": 1.6,
+     "on": "real",
+     "dy": 3
+    }
+   ],
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.831,
+   "dur": 4.15
+  },
+  {
+   "set": "forest",
+   "text": "He counted them. One. Two. Three. Four. *Everyone's* here. Then he frowned. And counted again.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "worried"
+     },
+     "look": {
+      "shirt": "#5a7a3a",
+      "sleeve": "#5a7a3a",
+      "pants": "#6a5a3a",
+      "hair": "#5a3a24",
+      "hairType": "short",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      2.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      2.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      3,
+      0.6,
+      -1
+     ],
+     "r": 0.5,
+     "color": "#ff9a3a",
+     "i": 30
+    }
+   ],
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "{n}",
+     "from": 1,
+     "to": 4,
+     "count": 2.4,
+     "delay": 1.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.996,
+   "dur": 5.32
+  },
+  {
+   "set": "forest",
+   "text": "Five, he said. Who's the *fifth* scout?",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      2.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      2.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5.4,
+      0,
+      3.6
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "fifth",
+     "look": {
+      "shirt": "#5a7a3a",
+      "hair": "#5a3a24"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "dur": 1.2
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "5",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 1.887,
+   "dur": 2.21
+  },
+  {
+   "set": "forest",
+   "text": "At the edge of the firelight stood a kid in a tiny ranger hat. Smiling. Wider. And wider. *Almost* *there.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "animAt": [
+      [
+       2.8,
+       "idle",
+       {
+        "expr": "creepy"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#5a7a3a",
+      "hair": "#5a3a24",
+      "cap": "#8a6a3a",
+      "capLogo": "#ffcd1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "glitch",
+     "at": 0.75,
+     "dur": 0.5
+    }
+   ],
+   "cards": [
+    {
+     "text": "DO NOT FOLLOW",
+     "at": 0.8,
+     "dur": 1.6,
+     "sub": "THE SIGNS",
+     "color": "#ff3b3b"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     5
+    ],
+    "look": [
+     0,
+     4.4,
+     0
+    ],
+    "fov": 38,
+    "to": [
+     0,
+     4.6,
+     3.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "5",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.429,
+   "dur": 6.75
+  },
+  {
+   "set": "forest",
+   "text": "Mr. Pine grabbed the scouts and ran for the van. Behind them, the campfire went out. And every sign on the trail flipped. Camp: zero miles. You're already *here.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "lines": [
+      "CAMP",
+      "0 MILES"
+     ],
+     "w": 1.8,
+     "h": 1.4,
+     "lift": 1.8,
+     "bg": "#6b4a2a",
+     "ink": "#fff6d6",
+     "border": "#3a2a1a",
+     "frame": "#4a3420"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "glitch",
+     "at": 0.6,
+     "dur": 0.5
+    },
+    {
+     "type": "fade",
+     "at": 0.88,
+     "dur": 0.5,
+     "out": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3.6,
+     5
+    ],
+    "look": [
+     0,
+     3.4,
+     -1
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     3.6,
+     3.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SCOUTS:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "5",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "CAMP:",
+     "at": 0.6,
+     "bg": "#d9364a",
+     "val": "0 MILES",
+     "slot": 0
+    }
+   ],
+   "vo": 9.424,
+   "dur": 9.74
+  }
+ ]
+}

@@ -80,7 +80,7 @@ st.sc('room', "Honey? Why are you calling so late? I'm in *bed.*",
 st.sc('room', "Milo backed away from the door. The knocking stopped. Then a tiny voice whispered through the keyhole. *You* *counted* *us.*",
       A('milo', 2, 3, 'scared', 'scared', ry=-1.2, to=(3, 4.2)), *dolls(13, floor=[(3, 0, -2.6)]), props=SHELVES,
       o=SHOP, fx=[FX('bubble', 0.72, pos=[-7.6, 4, 1], text='you counted us.', size=34, color='#d9364a'), FX('tint', 0.7, color='#ff0030', s=.18), FX('vignette', 0)],
-      hud={2: H("RULES BROKEN:", "1/5", bg='#1d1630', pos='tl2')}, cam=cam((1, 4.4, 9), (-4, 3.4, 0.5), to=(0.4, 4.2, 7.6)), autoShots=False)
+      hud={2: H("RULES BROKEN:", "1/5", bg='#1d1630', pos='tl2')}, cam=cam((7, 4.6, 11), (-1.5, 3.4, 1.5), to=(6.4, 4.4, 9.6), fov=44), autoShots=False)
 
 # ---------- ACT 4: escalation ----------
 st.sc('room', "And the dolls were getting closer. Fourteen. Fifteen. Every time he blinked... *one* *more.*",

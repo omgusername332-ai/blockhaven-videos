@@ -1,0 +1,2023 @@
+{
+ "title": "The 30-Minute Pizza",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Milo's first day at Blockhaven Pizza. The sign on the wall had one rule. Thirty minutes... or it's *free.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "star"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.1,
+      1.6
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      0,
+      0,
+      -5.4
+     ],
+     "lines": [
+      "30 MIN",
+      "OR IT'S FREE"
+     ],
+     "w": 3.6,
+     "h": 1.6,
+     "lift": 1.4,
+     "posts": false,
+     "bg": "#ffffff",
+     "ink": "#e0283a"
+    }
+   ],
+   "cards": [
+    {
+     "text": "DAY 1",
+     "at": 0,
+     "dur": 1.2
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "30:00",
+     "slot": 0
+    }
+   ],
+   "vo": 6.342,
+   "dur": 6.66
+  },
+  {
+   "set": "street",
+   "text": "The boss handed him one pizza. One address. And one warning. If it's late... it comes out of *your* paycheck.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      2,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": -0.6,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#ffffff",
+      "capLogo": "#ffffff"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -1.6,
+      3.1,
+      1.6
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "30:00",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "100%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.024,
+   "dur": 6.34
+  },
+  {
+   "set": "street",
+   "text": "Milo jumped on his bike. *Go.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -6,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      8,
+      0,
+      1
+     ],
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -6,
+      3.1,
+      1.6
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff",
+     "to": [
+      8,
+      3.1,
+      1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     -6,
+     3.6,
+     11
+    ],
+    "look": [
+     -6,
+     3,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     8,
+     3.4,
+     10
+    ],
+    "lookTo": [
+     8,
+     3,
+     1
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "100%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 30,
+     "to": 29,
+     "delay": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 1.835,
+   "dur": 2.16
+  },
+  {
+   "set": "street",
+   "text": "Problem one. Every sprinkler on Maple Street turned on. At *once.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      0.8
+     ],
+     "anim": "scared",
+     "ry": 1.57,
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      3,
+      0,
+      0.8
+     ],
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -3,
+      3.1,
+      1.4
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff",
+     "to": [
+      3,
+      3.1,
+      1.4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "n": 200
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 29,
+     "to": 25,
+     "count": 2,
+     "slot": 0
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "{n}%",
+     "from": 100,
+     "to": 80,
+     "pos": "top2",
+     "count": 2,
+     "delay": 1.2,
+     "slot": 1
+    }
+   ],
+   "vo": 3.997,
+   "dur": 4.32
+  },
+  {
+   "set": "street",
+   "text": "Problem two. The Blockhaven Founders Day parade. Two hundred people. One street. Milo was going the *wrong* *way.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "run",
+     "ry": -1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "crowd": {
+    "n": 22,
+    "area": [
+     -12,
+     12,
+     -2.6,
+     4
+    ],
+    "anim": "walk",
+    "ry": 1.57,
+    "to": [
+     3,
+     0
+    ],
+    "exprs": [
+     "happy",
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9,
+     18
+    ],
+    "look": [
+     0,
+     2,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     8,
+     15
+    ]
+   },
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 25,
+     "to": 19,
+     "count": 2.6,
+     "slot": 0
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "{n}%",
+     "from": 80,
+     "to": 66,
+     "pos": "top2",
+     "count": 2,
+     "delay": 1,
+     "slot": 1
+    }
+   ],
+   "vo": 6.889,
+   "dur": 7.21
+  },
+  {
+   "set": "park",
+   "text": "Problem three. Grandpa Gus, feeding the pigeons. Four hundred *pigeons.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -2,
+      0.2,
+      -1.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      3,
+      0,
+      0.8
+     ],
+     "anim": "scared",
+     "ry": -1.2,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      -2,
+      0,
+      -2.1
+     ]
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -6.0,
+      0.3,
+      0.4
+     ],
+     "to": [
+      -4.0,
+      3.0,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -4.4,
+      0.3,
+      -0.6
+     ],
+     "to": [
+      -2.4000000000000004,
+      3.0,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2.8,
+      0.3,
+      -1.6
+     ],
+     "to": [
+      -0.7999999999999998,
+      3.0,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -1.1999999999999993,
+      0.3,
+      0.4
+     ],
+     "to": [
+      0.8000000000000007,
+      3.0,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0.40000000000000036,
+      0.3,
+      -0.6
+     ],
+     "to": [
+      2.4000000000000004,
+      3.0,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2.0,
+      0.3,
+      -1.6
+     ],
+     "to": [
+      4.0,
+      3.0,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      3.6000000000000014,
+      0.3,
+      0.4
+     ],
+     "to": [
+      5.600000000000001,
+      3.0,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      5.200000000000001,
+      0.3,
+      -0.6
+     ],
+     "to": [
+      7.200000000000001,
+      3.0,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -6.0,
+      1.7,
+      -1.6
+     ],
+     "to": [
+      -4.0,
+      4.6,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -4.4,
+      1.7,
+      0.4
+     ],
+     "to": [
+      -2.4000000000000004,
+      4.6,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2.8,
+      1.7,
+      -0.6
+     ],
+     "to": [
+      -0.7999999999999998,
+      4.6,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -1.1999999999999993,
+      1.7,
+      -1.6
+     ],
+     "to": [
+      0.8000000000000007,
+      4.6,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0.40000000000000036,
+      1.7,
+      0.4
+     ],
+     "to": [
+      2.4000000000000004,
+      4.6,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2.0,
+      1.7,
+      -0.6
+     ],
+     "to": [
+      4.0,
+      4.6,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      3.6000000000000014,
+      1.7,
+      -1.6
+     ],
+     "to": [
+      5.600000000000001,
+      4.6,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      5.200000000000001,
+      1.7,
+      0.4
+     ],
+     "to": [
+      7.200000000000001,
+      4.6,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -6.0,
+      3.0999999999999996,
+      -0.6
+     ],
+     "to": [
+      -4.0,
+      6.2,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -4.4,
+      3.0999999999999996,
+      -1.6
+     ],
+     "to": [
+      -2.4000000000000004,
+      6.2,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2.8,
+      3.0999999999999996,
+      0.4
+     ],
+     "to": [
+      -0.7999999999999998,
+      6.2,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -1.1999999999999993,
+      3.0999999999999996,
+      -0.6
+     ],
+     "to": [
+      0.8000000000000007,
+      6.2,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0.40000000000000036,
+      3.0999999999999996,
+      -1.6
+     ],
+     "to": [
+      2.4000000000000004,
+      6.2,
+      -3
+     ],
+     "color": "#7a8090"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2.0,
+      3.0999999999999996,
+      0.4
+     ],
+     "to": [
+      4.0,
+      6.2,
+      -1
+     ],
+     "color": "#9aa0b4"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      3.6000000000000014,
+      3.0999999999999996,
+      -0.6
+     ],
+     "to": [
+      5.600000000000001,
+      6.2,
+      -2
+     ],
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "bird",
+     "pos": [
+      5.200000000000001,
+      3.0999999999999996,
+      -1.6
+     ],
+     "to": [
+      7.200000000000001,
+      6.2,
+      -3
+     ],
+     "color": "#7a8090"
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.15
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 19,
+     "to": 14,
+     "count": 2.4,
+     "slot": 0
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "{n}%",
+     "from": 66,
+     "to": 40,
+     "pos": "top2",
+     "count": 2,
+     "delay": 1.4,
+     "slot": 1
+    }
+   ],
+   "vo": 4.321,
+   "dur": 4.64
+  },
+  {
+   "set": "street",
+   "text": "Problem five. Biscuit. Grandpa Gus's dog. He smelled pepperoni... and chased Milo for six *blocks.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      2,
+      0,
+      0.8
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      9,
+      0,
+      0.8
+     ],
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      2,
+      3.1,
+      1.6
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff",
+     "to": [
+      9,
+      3.1,
+      1.6
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      -6,
+      0,
+      1.2
+     ],
+     "to": [
+      4,
+      0,
+      1.2
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "tongue": true,
+     "walk": 1,
+     "wag": 24
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3.6,
+     13
+    ],
+    "look": [
+     0,
+     2.4,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     7,
+     3.4,
+     12
+    ],
+    "lookTo": [
+     7,
+     2.4,
+     1
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 14,
+     "to": 12,
+     "count": 2,
+     "slot": 0
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "{n}%",
+     "from": 40,
+     "to": 35,
+     "pos": "top2",
+     "count": 1.4,
+     "delay": 1,
+     "slot": 1
+    }
+   ],
+   "vo": 6.688,
+   "dur": 7.01
+  },
+  {
+   "set": "beach",
+   "text": "Problem four. A wrong turn. Somehow, he was at the *beach.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "dizzy"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.3,
+      2.8
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     -6,
+     0
+    ],
+    "anim": "idle",
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.3,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "35%",
+     "pos": "top2",
+     "count": 1.4,
+     "delay": 1,
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 12,
+     "to": 10,
+     "count": 2,
+     "slot": 0
+    }
+   ],
+   "vo": 3.37,
+   "dur": 3.69
+  },
+  {
+   "set": "beach",
+   "text": "He asked the lifeguard for directions. The lifeguard pointed at the *ocean.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "facepalm"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.8,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": 3,
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#ff3b3b",
+      "hairType": "short",
+      "hair": "#e8b030"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.4,
+     "dur": 2,
+     "pos": [
+      1.8,
+      6.2,
+      0.6
+     ],
+     "text": "THAT WAY!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "10:00",
+     "count": 2,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "35%",
+     "pos": "top2",
+     "count": 1.4,
+     "delay": 1,
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.021,
+   "dur": 4.34
+  },
+  {
+   "set": "street",
+   "text": "He pedaled so fast the speed camera took his picture. Fifty-two miles an hour. On a *bicycle.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -8,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "to": [
+      8,
+      0,
+      1
+     ],
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -8,
+      3.1,
+      1.6
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff",
+     "to": [
+      8,
+      3.1,
+      1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     -8,
+     3.6,
+     10
+    ],
+    "look": [
+     -8,
+     3,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     8,
+     3.4,
+     9
+    ],
+    "lookTo": [
+     8,
+     3,
+     1
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "35%",
+     "pos": "top2",
+     "count": 1.4,
+     "delay": 1,
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}:00",
+     "from": 10,
+     "to": 3,
+     "count": 3,
+     "slot": 0
+    },
+    {
+     "text": "SPEED:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "{n} MPH",
+     "from": 10,
+     "to": 52,
+     "count": 2,
+     "delay": 0.4,
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 5.624,
+   "dur": 5.94
+  },
+  {
+   "set": "street",
+   "text": "Twenty-nine minutes and fifty-nine seconds. He skidded up the driveway. Rang the bell. *Made* *it!*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.1,
+      1.4
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.5,
+     "on": "milo",
+     "dy": 4
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "40%",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.11,
+   "dur": 5.43
+  },
+  {
+   "set": "street",
+   "text": "The door opened. It was... his *mom.* The address was his own house.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.4,
+     "dur": 1.2
+    }
+   ],
+   "cards": [
+    {
+     "text": "HIS OWN HOUSE",
+     "at": 0.55,
+     "dur": 1.6,
+     "color": "#ffcd1f"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "40%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.748,
+   "dur": 4.07
+  },
+  {
+   "set": "street",
+   "text": "I ordered it, Mom smiled. Only way to get you home on time for *dinner.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "joy"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.5,
+     "on": "mom"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "40%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.304,
+   "dur": 4.62
+  },
+  {
+   "set": "street",
+   "text": "Milo laughed so hard he almost cried. All that... for a pizza he was going to *eat* anyway.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      3.1,
+      1.4
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "40%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.264,
+   "dur": 5.58
+  },
+  {
+   "set": "street",
+   "text": "He set the pizza on the porch to take off his helmet. *One* *second.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      0.4,
+      0.8
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     2.4,
+     5
+    ],
+    "look": [
+     0,
+     1,
+     0.8
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     2.2,
+     4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "40%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.478,
+   "dur": 3.8
+  },
+  {
+   "set": "street",
+   "text": "That was all Biscuit needed.",
+   "actors": [],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -6,
+      0,
+      1.2
+     ],
+     "to": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "tongue": true,
+     "walk": 1,
+     "wag": 22
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      0.4,
+      0.8
+     ],
+     "w": 1.4,
+     "h": 0.25,
+     "d": 1.4,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.2,
+     "dir": "h",
+     "n": 20
+    }
+   ],
+   "cam": {
+    "from": [
+     -5,
+     2.6,
+     7
+    ],
+    "look": [
+     -6,
+     1.4,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     2.4,
+     6
+    ],
+    "lookTo": [
+     -0.4,
+     1.2,
+     1
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#ff8a1a",
+     "val": "40%",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 1.423,
+   "dur": 1.74
+  },
+  {
+   "set": "street",
+   "text": "Gone. The whole pizza. In four bites. Biscuit burped. And *wagged.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2.4,
+      0,
+      0.4
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "milo",
+     "look": {
+      "shirt": "#e0283a",
+      "sleeve": "#e0283a",
+      "cap": "#e0283a",
+      "capLogo": "#ffffff"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      2.4,
+      0,
+      0.2
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "tongue": true,
+     "wag": 26,
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.62,
+     "pos": [
+      0,
+      3,
+      1.2
+     ],
+     "text": "BURP.",
+     "size": 44
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME LEFT:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0:01",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "PIZZA:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n}%",
+     "from": 40,
+     "to": 0,
+     "count": 1.2,
+     "delay": 0.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.615,
+   "dur": 3.94
+  },
+  {
+   "set": "room",
+   "text": "So the family had cereal for dinner. And Milo learned the most important rule of pizza delivery.",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "laughcry"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      1.6,
+      0,
+      1.2
+     ],
+     "anim": "laugh",
+     "ry": -0.4,
+     "face": {
+      "expr": "joy"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "wall": "#fff1c9",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0,
+      2.2
+     ]
+    }
+   ],
+   "vo": 5.568,
+   "dur": 5.89
+  },
+  {
+   "set": "room",
+   "text": "Never. Ever. Put the pizza *down.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "fridge",
+     "plant",
+     "frames",
+     "lamp"
+    ],
+    "wall": "#fff1c9",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      3,
+      0,
+      1.6
+     ],
+     "rot": [
+      0,
+      -2.2,
+      0
+     ],
+     "tongue": true,
+     "wag": 24
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.5
+    }
+   ],
+   "cards": [
+    {
+     "text": "RULE #1",
+     "at": 0.3,
+     "dur": 2.4,
+     "sub": "NEVER PUT THE PIZZA DOWN",
+     "color": "#ffcd1f"
+    }
+   ],
+   "vo": 1.767,
+   "dur": 2.09
+  }
+ ]
+}

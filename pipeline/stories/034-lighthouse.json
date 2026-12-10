@@ -1,0 +1,2685 @@
+{
+ "title": "The Lighthouse That Never Went Dark",
+ "mood": "warm",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "beach",
+   "text": "Every sunset for fifty-two years, old Mr. Oakes climbed the lighthouse at the end of Blockhaven Beach... and turned on the *light.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      6,
+      0,
+      -5
+     ],
+     "anim": "walk",
+     "ry": 1.3,
+     "face": {
+      "expr": "neutral",
+      "mustache": "#eeeef3"
+     },
+     "to": [
+      9,
+      0,
+      -6.4
+     ],
+     "id": "oakes",
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -6,
+     6,
+     14
+    ],
+    "look": [
+     8,
+     9,
+     -8
+    ],
+    "fov": 42,
+    "to": [
+     -4,
+     5.4,
+     12
+    ]
+   },
+   "hud": [
+    {
+     "text": "NIGHTS LIT:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 18000,
+     "to": 18980,
+     "count": 2.4,
+     "delay": 1.4,
+     "slot": 0
+    }
+   ],
+   "vo": 7.375,
+   "dur": 7.7
+  },
+  {
+   "set": "beach",
+   "text": "The kids thought he was the grumpiest man in town. Stay off my rocks! he'd yell. Every. Single. *Day.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      4,
+      0,
+      -5
+     ],
+     "anim": "point",
+     "ry": -0.8,
+     "face": {
+      "expr": "angry",
+      "mustache": "#eeeef3"
+     },
+     "id": "oakes",
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      0.0
+     ],
+     "anim": "scared",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      0.5
+     ],
+     "anim": "scared",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      0.0
+     ],
+     "anim": "scared",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.35,
+     "on": "oakes",
+     "text": "STAY OFF MY ROCKS!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "NIGHTS LIT:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "18980",
+     "count": 2.4,
+     "delay": 1.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.678,
+   "dur": 6.0
+  },
+  {
+   "set": "beach",
+   "text": "Rex threw pebbles at the lighthouse windows just to make him *yell.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      4,
+      0,
+      -3
+     ],
+     "anim": "laugh",
+     "ry": 1.6,
+     "face": {
+      "expr": "evil"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      6,
+      3,
+      -4.4
+     ],
+     "w": 0.2,
+     "h": 0.2,
+     "d": 0.2,
+     "color": "#8a8a9a",
+     "to": [
+      9,
+      6,
+      -7
+     ],
+     "arc": 2
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     4,
+     7
+    ],
+    "look": [
+     6,
+     4,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4,
+     6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHTS LIT:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "18980",
+     "count": 2.4,
+     "delay": 1.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.396,
+   "dur": 3.72
+  },
+  {
+   "set": "beach",
+   "text": "Then came the storm. The worst in thirty years. And one fishing boat was still out on the *water.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "boat",
+     "pos": [
+      0,
+      0,
+      -36
+     ],
+     "bob": 0.6,
+     "rot": [
+      0,
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "lightning",
+     "at": 0.2
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE STORM",
+     "at": 0,
+     "dur": 1.4,
+     "color": "#7fd4ff"
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     6,
+     8
+    ],
+    "look": [
+     0,
+     2,
+     -30
+    ],
+    "fov": 42,
+    "to": [
+     -3,
+     5.6,
+     6
+    ]
+   },
+   "shake": 99,
+   "autoShots": false,
+   "vo": 5.438,
+   "dur": 5.76
+  },
+  {
+   "set": "beach",
+   "text": "Rex's dad's boat. The *Lucky* *Sally.* And Rex was standing on the shore, screaming his name.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "scared",
+     "ry": 3,
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "boat",
+     "pos": [
+      0,
+      0,
+      -36
+     ],
+     "bob": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.6,
+       4.8,
+       -5
+      ],
+      "look": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 42,
+      "to": [
+       0.4,
+       4.7,
+       -4
+      ]
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       2.4,
+       5.4,
+       4
+      ],
+      "look": [
+       0,
+       3,
+       -36
+      ],
+      "fov": 42,
+      "to": [
+       2,
+       5.2,
+       3
+      ]
+     }
+    }
+   ],
+   "vo": 5.191,
+   "dur": 5.51
+  },
+  {
+   "set": "beach",
+   "text": "Without the lighthouse, he'd hit the rocks. And tonight... the lighthouse was *dark.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": false
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "lightning",
+     "at": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     -2,
+     5,
+     10
+    ],
+    "look": [
+     10,
+     10,
+     -9
+    ],
+    "fov": 42,
+    "to": [
+     -1,
+     5.4,
+     8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "OFF",
+     "slot": 0
+    }
+   ],
+   "vo": 4.138,
+   "dur": 4.46
+  },
+  {
+   "set": "beach",
+   "text": "Milo and Pia found Mr. Oakes at the bottom of the stairs. His knee had given out. He couldn't *stand.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      8,
+      0.1,
+      -4.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "cry",
+      "mustache": "#eeeef3"
+     },
+     "id": "oakes",
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      4,
+      0,
+      -3.0
+     ],
+     "anim": "shock",
+     "ry": 1.2,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      6,
+      0,
+      -2.5
+     ],
+     "anim": "shock",
+     "ry": 1.2,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      8,
+      0,
+      -3.0
+     ],
+     "anim": "shock",
+     "ry": 1.2,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": false
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "OFF",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.842,
+   "dur": 6.16
+  },
+  {
+   "set": "beach",
+   "text": "Two hundred and fourteen stairs, he groaned. And the lamp is old. You have to crank it by hand. *All* *night.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      8,
+      0.1,
+      -4.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "worried",
+      "mustache": "#eeeef3"
+     },
+     "id": "oakes",
+     "talk": [
+      0,
+      6
+     ],
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "OFF",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "STAIRS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "214",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.001,
+   "dur": 6.32
+  },
+  {
+   "set": "room",
+   "text": "Milo looked at Pia. Pia looked at Milo. And they started *climbing.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -2,
+      0.4,
+      -3
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      1.6,
+      4.2,
+      -1.4
+     ]
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -3.4,
+      0,
+      -2
+     ],
+     "anim": "run",
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      0.4,
+      3.6,
+      -1.6
+     ]
+    }
+   ],
+   "setOpts": {
+    "furniture": [],
+    "bare": true,
+    "wall": "#c8beb0",
+    "floor": "#6a5a4a",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -2.0,
+      0.2,
+      -3.0
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.1,
+      0.6000000000000001,
+      -3.0
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.19999999999999996,
+      1.0,
+      -3.0
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.7000000000000002,
+      1.4000000000000001,
+      -3.0
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.6,
+      1.8,
+      -3.0
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.5,
+      2.2,
+      -3.0
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.0,
+      2.6000000000000005,
+      -1.4
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.1,
+      3.0000000000000004,
+      -1.4
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.19999999999999996,
+      3.4000000000000004,
+      -1.4
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.7000000000000002,
+      3.8000000000000003,
+      -1.4
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.6,
+      4.2,
+      -1.4
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.5,
+      4.6000000000000005,
+      -1.4
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.0,
+      5.000000000000001,
+      0.20000000000000018
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.1,
+      5.4,
+      0.20000000000000018
+     ],
+     "w": 1.4,
+     "h": 0.4,
+     "d": 1.4,
+     "color": "#8a6a4a"
+    }
+   ],
+   "cam": {
+    "from": [
+     4,
+     5,
+     7
+    ],
+    "look": [
+     0,
+     3,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     4,
+     7,
+     6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "OFF",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "STAIRS:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "{n}",
+     "from": 214,
+     "to": 0,
+     "count": 4,
+     "delay": 0.2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.645,
+   "dur": 3.96
+  },
+  {
+   "set": "room",
+   "text": "At the top, a lamp the size of a car. And an iron crank. They grabbed it and *turned.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      1.4
+     ],
+     "anim": "scared",
+     "ry": 0.5,
+     "face": {
+      "expr": "angry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "anim": "scared",
+     "ry": -0.5,
+     "face": {
+      "expr": "angry"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [],
+    "bare": true,
+    "wall": "#c8beb0",
+    "floor": "#6a5a4a",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4,
+      -2
+     ],
+     "r": 1.6,
+     "color": "#fff6c8",
+     "i": 4
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      2,
+      0.6
+     ],
+     "w": 0.3,
+     "h": 2.2,
+     "d": 0.3,
+     "color": "#555566",
+     "spin": 3
+    }
+   ],
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}%",
+     "from": 0,
+     "to": 30,
+     "count": 3,
+     "delay": 1.4,
+     "slot": 0
+    }
+   ],
+   "vo": 4.705,
+   "dur": 5.03
+  },
+  {
+   "set": "beach",
+   "text": "The light flickered... and *blazed* across the water.",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "flash",
+     "at": 0.3,
+     "dur": 0.4,
+     "color": "#fff6c8"
+    },
+    {
+     "type": "burst",
+     "at": 0.32,
+     "dur": 2,
+     "x": 0.75,
+     "y": 0.32
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     6,
+     14
+    ],
+    "look": [
+     10,
+     12,
+     -9
+    ],
+    "fov": 42,
+    "to": [
+     -2,
+     6.4,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "ON",
+     "slot": 0
+    }
+   ],
+   "vo": 2.569,
+   "dur": 2.89
+  },
+  {
+   "set": "room",
+   "text": "But the crank was heavy. After ten minutes their arms were burning. After an hour, they could barely *move.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -1.6,
+      0,
+      1.4
+     ],
+     "anim": "sad",
+     "ry": 0.5,
+     "face": {
+      "expr": "cry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "anim": "sad",
+     "ry": -0.5,
+     "face": {
+      "expr": "dizzy"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [],
+    "bare": true,
+    "wall": "#c8beb0",
+    "floor": "#6a5a4a",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4,
+      -2
+     ],
+     "r": 1.6,
+     "color": "#fff6c8",
+     "i": 30
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "ON",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "CRANKS:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}",
+     "from": 0,
+     "to": 900,
+     "count": 4,
+     "delay": 0.3,
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 5.747,
+   "dur": 6.07
+  },
+  {
+   "set": "room",
+   "text": "Then footsteps on the stairs. Rex. Soaking wet. My turn, he said. That's *my* dad out there.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#3a4a6a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -3,
+      0,
+      1.0
+     ],
+     "anim": "sad",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -1,
+      0,
+      1.5
+     ],
+     "anim": "sad",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1.0
+     ],
+     "anim": "sad",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [],
+    "bare": true,
+    "wall": "#c8beb0",
+    "floor": "#6a5a4a",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4,
+      -2
+     ],
+     "r": 1.6,
+     "color": "#fff6c8",
+     "i": 30
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.6,
+     "dur": 1.4,
+     "on": "bully",
+     "dy": 4
+    }
+   ],
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "ON",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "CRANKS:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "900",
+     "count": 4,
+     "delay": 0.3,
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 5.242,
+   "dur": 5.56
+  },
+  {
+   "set": "room",
+   "text": "They took turns all night. Milo. Pia. Rex. Ivy came. Then Theo. Then half the kids on Maple *Street.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      -5.0,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "ry": 0.3,
+     "face": {
+      "expr": "angry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2.8,
+      0,
+      2.2
+     ],
+     "anim": "cheer",
+     "ry": 0.15,
+     "face": {
+      "expr": "angry"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -0.5999999999999996,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "angry"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6000000000000005,
+      0,
+      2.2
+     ],
+     "anim": "cheer",
+     "ry": -0.15,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.8000000000000007,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "ry": -0.3,
+     "face": {
+      "expr": "angry"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [],
+    "bare": true,
+    "wall": "#c8beb0",
+    "floor": "#6a5a4a",
+    "night": true
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4.6,
+      -3.4
+     ],
+     "r": 1.6,
+     "color": "#fff6c8",
+     "i": 30
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5.6,
+     11
+    ],
+    "look": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.2,
+     9
+    ]
+   },
+   "hud": [
+    {
+     "text": "LIGHTHOUSE:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "ON",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "CRANKS:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}",
+     "from": 900,
+     "to": 7200,
+     "count": 4,
+     "delay": 0.2,
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 6.348,
+   "dur": 6.67
+  },
+  {
+   "set": "beach",
+   "text": "At four A.M., out in the dark... a little light blinked *back.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "shops": false,
+    "fog": [
+     10,
+     70
+    ]
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "boat",
+     "pos": [
+      -6,
+      0,
+      -40
+     ],
+     "to": [
+      -4,
+      0,
+      -22
+     ],
+     "bob": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "n": 60
+    },
+    {
+     "type": "ring",
+     "at": 0.5,
+     "dur": 1.6,
+     "x": 0.38,
+     "y": 0.42,
+     "color": "#ffe066"
+    }
+   ],
+   "cam": {
+    "from": [
+     -2,
+     5,
+     10
+    ],
+    "look": [
+     -4,
+     2,
+     -26
+    ],
+    "fov": 42,
+    "to": [
+     -2,
+     4.6,
+     8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CRANKS:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "7200",
+     "count": 4,
+     "delay": 0.2,
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4:00 AM",
+     "slot": 0
+    }
+   ],
+   "vo": 3.433,
+   "dur": 3.75
+  },
+  {
+   "set": "beach",
+   "text": "The Lucky Sally limped into the harbor. Rex's dad stepped onto the sand. And Rex ran straight into his *arms.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -0.8,
+      0,
+      0.6
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "laughcry"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "sleeve": "#ffcd1f",
+      "hair": "#c0392b",
+      "hairType": "spiky"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "boat",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "rot": [
+      0,
+      0.3,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 220
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4:00 AM",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "CRANKS:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "7200",
+     "count": 4,
+     "delay": 0.2,
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 6.381,
+   "dur": 6.7
+  },
+  {
+   "set": "beach",
+   "text": "In the morning, Mr. Oakes was waiting at the bottom of the lighthouse. Arms crossed. Grumpy as *ever.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "angry",
+      "mustache": "#eeeef3"
+     },
+     "id": "oakes",
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      -4,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2,
+      0,
+      1.9
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      1.6,
+      1.2,
+      -1.6
+     ],
+     "w": 0.2,
+     "h": 2.6,
+     "d": 0.2,
+     "color": "#8a5a36"
+    }
+   ],
+   "vo": 5.573,
+   "dur": 5.89
+  },
+  {
+   "set": "beach",
+   "text": "Then he did something nobody had ever seen. He *smiled.* And handed Rex a key.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "joy",
+      "mustache": "#eeeef3"
+     },
+     "id": "oakes",
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      1.6,
+      0,
+      -0.6
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "star"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "key",
+     "pos": [
+      0.8,
+      3.2,
+      -0.8
+     ],
+     "scale": 1.2,
+     "spin": 2
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.5,
+     "x": 0.5,
+     "y": 0.5,
+     "r": 140
+    }
+   ],
+   "vo": 4.489,
+   "dur": 4.81
+  },
+  {
+   "set": "beach",
+   "text": "Now, every sunset, the Lighthouse Club climbs two hundred and fourteen stairs. And Mr. Oakes watches from his chair. With *cocoa.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      6,
+      0.1,
+      -4
+     ],
+     "anim": "sit",
+     "ry": 0.5,
+     "face": {
+      "expr": "joy",
+      "mustache": "#eeeef3"
+     },
+     "id": "oakes",
+     "look": {
+      "shirt": "#2b3a5a",
+      "sleeve": "#2b3a5a",
+      "pants": "#3a3a4a",
+      "hair": "#eeeef3",
+      "hairType": "short",
+      "cap": "#1d2a4a",
+      "capLogo": "#ffcd1f",
+      "skin": "#e8b48a"
+     }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      8.0,
+      0,
+      -6.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      9.6,
+      0,
+      -6.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      11.2,
+      0,
+      -6.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "happy"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     -6,
+     6,
+     14
+    ],
+    "look": [
+     8,
+     8,
+     -7
+    ],
+    "fov": 42,
+    "to": [
+     -4,
+     5.4,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHTS LIT:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "{n}",
+     "from": 18980,
+     "to": 18981,
+     "delay": 2,
+     "slot": 0
+    }
+   ],
+   "vo": 7.662,
+   "dur": 7.98
+  },
+  {
+   "set": "beach",
+   "text": "Fifty-two years, one light. And it has never gone *dark.*",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      10,
+      0,
+      -9
+     ],
+     "on": true
+    },
+    {
+     "type": "box",
+     "pos": [
+      7,
+      0.6,
+      -7
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      13,
+      0.6,
+      -6.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      7.4,
+      0.6,
+      -11
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      12.6,
+      0.6,
+      -11.6
+     ],
+     "w": 2.4,
+     "h": 1.4,
+     "d": 2,
+     "color": "#8a8a9a",
+     "rot": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.2,
+     "x": 0.72,
+     "y": 0.3
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE LIGHTHOUSE CLUB",
+     "at": 0.5,
+     "dur": 2.2,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     -8,
+     4,
+     16
+    ],
+    "look": [
+     10,
+     14,
+     -9
+    ],
+    "fov": 42,
+    "to": [
+     -6,
+     4.4,
+     14
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHTS LIT:",
+     "at": 0,
+     "bg": "#ffb020",
+     "val": "18981",
+     "delay": 2,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.165,
+   "dur": 3.48
+  }
+ ]
+}

@@ -1,0 +1,2902 @@
+{
+ "title": "Picked Last",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "court",
+   "text": "Every Friday, the gym teacher picked two captains. And every Friday, Sam was picked *last.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -5,
+      0,
+      -2
+     ],
+     "anim": "point",
+     "ry": 0.6,
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      -3.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      -1.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      -3.0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#8a4a2a",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      -1.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#c0392b",
+      "hairType": "long"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "PICK TEAMS",
+     ""
+    ],
+    "wall": "#3a2a5a"
+   },
+   "hud": [
+    {
+     "text": "PICKED LAST:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "{n} TIMES",
+     "from": 30,
+     "to": 40,
+     "count": 2,
+     "delay": 1.6,
+     "slot": 0
+    }
+   ],
+   "vo": 5.068,
+   "dur": 5.39
+  },
+  {
+   "set": "court",
+   "text": "Too small. Too slow. Can't throw. The captains always said it *out* *loud.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      3,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.15,
+     "dur": 2,
+     "on": "bully",
+     "text": "NOT SAM AGAIN!"
+    }
+   ],
+   "hud": [
+    {
+     "text": "PICKED LAST:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "40 TIMES",
+     "count": 2,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.399,
+   "dur": 4.72
+  },
+  {
+   "set": "room",
+   "text": "But Sam had a secret. He had five older sisters. And every night, the pillow fights were *brutal.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      -1
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#ff5fa2",
+      "hair": "#5a3a24",
+      "hairType": "long"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4,
+      0,
+      -1
+     ],
+     "anim": "cheer",
+     "ry": -0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#c9a6ff",
+      "hair": "#5a3a24",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -5,
+      0,
+      2
+     ],
+     "anim": "cheer",
+     "ry": 1,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "hair": "#5a3a24",
+      "hairType": "bun"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      0,
+      2
+     ],
+     "anim": "cheer",
+     "ry": -1,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#3ecf6e",
+      "hair": "#5a3a24",
+      "hairType": "long"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#7fd4ff",
+      "hair": "#5a3a24",
+      "hairType": "buns"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "frames"
+    ],
+    "blanket": "#ff5fa2",
+    "bedX": 5
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -3.0,
+      3,
+      0.4
+     ],
+     "w": 0.9,
+     "h": 0.5,
+     "d": 0.7,
+     "color": "#ffffff",
+     "to": [
+      -0.4,
+      3.2,
+      1
+     ],
+     "arc": 1,
+     "toAt": 0.0,
+     "toEnd": 0.4
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.5,
+      4,
+      -0.6
+     ],
+     "w": 0.9,
+     "h": 0.5,
+     "d": 0.7,
+     "color": "#ffffff",
+     "to": [
+      0.4,
+      3.2,
+      1
+     ],
+     "arc": 1,
+     "toAt": 0.1,
+     "toEnd": 0.5
+    },
+    {
+     "type": "box",
+     "pos": [
+      0.0,
+      3,
+      -1.6
+     ],
+     "w": 0.9,
+     "h": 0.5,
+     "d": 0.7,
+     "color": "#ffffff",
+     "to": [
+      -0.4,
+      3.2,
+      1
+     ],
+     "arc": 1,
+     "toAt": 0.2,
+     "toEnd": 0.6000000000000001
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.5,
+      4,
+      0.4
+     ],
+     "w": 0.9,
+     "h": 0.5,
+     "d": 0.7,
+     "color": "#ffffff",
+     "to": [
+      0.4,
+      3.2,
+      1
+     ],
+     "arc": 1,
+     "toAt": 0.30000000000000004,
+     "toEnd": 0.7000000000000001
+    },
+    {
+     "type": "box",
+     "pos": [
+      3.0,
+      3,
+      -0.6
+     ],
+     "w": 0.9,
+     "h": 0.5,
+     "d": 0.7,
+     "color": "#ffffff",
+     "to": [
+      -0.4,
+      3.2,
+      1
+     ],
+     "arc": 1,
+     "toAt": 0.4,
+     "toEnd": 0.8
+    }
+   ],
+   "cards": [
+    {
+     "text": "5 SISTERS",
+     "at": 0.5,
+     "dur": 1.6,
+     "color": "#ff5fa2"
+    }
+   ],
+   "hud": [
+    {
+     "text": "PICKED LAST:",
+     "at": 0,
+     "bg": "#d9364a",
+     "val": "40 TIMES",
+     "count": 2,
+     "delay": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.498,
+   "dur": 5.82
+  },
+  {
+   "set": "room",
+   "text": "Sam never won a pillow fight. But he never got *hit* either.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "sam",
+     "animAt": [
+      [
+       0.8,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ],
+      [
+       1.6,
+       "idle",
+       {
+        "expr": "smug"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "rug",
+     "lamp",
+     "frames"
+    ],
+    "blanket": "#ff5fa2",
+    "bedX": 5
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      -6,
+      3,
+      1
+     ],
+     "to": [
+      6,
+      3,
+      1
+     ],
+     "toAt": 0.1,
+     "toEnd": 0.4,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    },
+    {
+     "type": "ball",
+     "pos": [
+      6,
+      3,
+      1.4
+     ],
+     "to": [
+      -6,
+      3,
+      1.4
+     ],
+     "toAt": 0.5,
+     "toEnd": 0.8,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "{n}",
+     "from": 0,
+     "to": 9000,
+     "count": 3,
+     "delay": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 3.197,
+   "dur": 3.52
+  },
+  {
+   "set": "court",
+   "text": "The Blockhaven Dodgeball Final. Blue team versus Rex's Red team. Six against six. And Sam... on the bench as *backup.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -9,
+      0,
+      0.0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -7,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -5,
+      0,
+      0.0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#8a4a2a",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      0,
+      0.0
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      7,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      9,
+      0,
+      0.0
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#8a4a2a",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0.2,
+      5
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE FINAL",
+     "at": 0,
+     "dur": 1.4,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9,
+     20
+    ],
+    "look": [
+     0,
+     2,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     8,
+     17
+    ]
+   },
+   "vo": 7.901,
+   "dur": 8.22
+  },
+  {
+   "set": "court",
+   "text": "Rex threw like a cannon. One by one, the Blue team went *down.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      6,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0.0
+     ],
+     "anim": "scared",
+     "ry": 1.57,
+     "face": {
+      "expr": "dizzy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      1.2
+     ],
+     "anim": "scared",
+     "ry": 1.57,
+     "face": {
+      "expr": "dizzy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      5,
+      3,
+      0.6
+     ],
+     "to": [
+      -5,
+      3,
+      0.4
+     ],
+     "toAt": 0.1,
+     "toEnd": 0.35,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    },
+    {
+     "type": "ball",
+     "pos": [
+      5,
+      3,
+      0.6
+     ],
+     "to": [
+      -3.6,
+      3,
+      1.4
+     ],
+     "toAt": 0.55,
+     "toEnd": 0.8,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    }
+   ],
+   "crowds": [
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "shock",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 11,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "shock",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.1,
+     "dur": 0.4,
+     "dir": "h"
+    },
+    {
+     "type": "flash",
+     "at": 0.35,
+     "dur": 0.1
+    },
+    {
+     "type": "flash",
+     "at": 0.8,
+     "dur": 0.1
+    }
+   ],
+   "hud": [
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 3.558,
+   "dur": 3.88
+  },
+  {
+   "set": "court",
+   "text": "Then a teammate limped off the court. Coach pointed at the bench. *Sam.* You're in.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0.2,
+      5
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1,
+      0,
+      4
+     ],
+     "anim": "point",
+     "ry": -0.8,
+     "face": {
+      "expr": "neutral"
+     },
+     "look": {
+      "shirt": "#2a2a3a",
+      "sleeve": "#2a2a3a",
+      "cap": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.6,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2,
+     "carry": true
+    }
+   ],
+   "vo": 4.217,
+   "dur": 4.54
+  },
+  {
+   "set": "court",
+   "text": "So it was Sam. Alone. Against *six.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      -2.0
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5,
+      0,
+      -0.8
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      7,
+      0,
+      -2.0
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#8a4a2a",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4,
+      0,
+      -0.8
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#c0392b",
+      "hairType": "long"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      6,
+      0,
+      -2.0
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      8,
+      0,
+      -0.8
+     ],
+     "anim": "idle",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      5,
+      0,
+      2
+     ],
+     "anim": "laugh",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "idle",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "shock",
+      "worried"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "idle",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "shock",
+      "worried"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bars",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -10,
+     3,
+     4
+    ],
+    "look": [
+     3,
+     3.4,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     -9.4,
+     3.2,
+     3.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 2.127,
+   "dur": 2.45
+  },
+  {
+   "set": "court",
+   "text": "The first ball came at his head. Sam *ducked.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "sam",
+     "animAt": [
+      [
+       1.2,
+       "sit",
+       {
+        "expr": "shock"
+       }
+      ],
+      [
+       2.2,
+       "idle",
+       {
+        "expr": "smug"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      5,
+      4.6,
+      0
+     ],
+     "to": [
+      -12,
+      4.6,
+      0
+     ],
+     "toAt": 0.25,
+     "toEnd": 0.55,
+     "arc": 0,
+     "r": 0.5,
+     "color": "#e0283a"
+    }
+   ],
+   "crowds": [
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "shock",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 10,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "shock",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0.3,
+     "dur": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     -1.6,
+     4.2,
+     6
+    ],
+    "look": [
+     -6,
+     3.6,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     -2.2,
+     4.2,
+     5.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 1.4,
+     "slot": 0
+    },
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 2.451,
+   "dur": 2.77
+  },
+  {
+   "set": "court",
+   "text": "Then three at once. Sam twisted, jumped, and *spun.* The crowd gasped.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "to": [
+      -6,
+      0.4,
+      -1
+     ],
+     "id": "sam",
+     "animAt": [
+      [
+       0.6,
+       "cheer",
+       {
+        "expr": "shock"
+       }
+      ],
+      [
+       1.4,
+       "sit",
+       {
+        "expr": "evil"
+       }
+      ],
+      [
+       2.2,
+       "shock",
+       {
+        "expr": "smug"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      5,
+      3,
+      -1
+     ],
+     "to": [
+      -12,
+      3,
+      1.4
+     ],
+     "toAt": 0.1,
+     "toEnd": 0.4,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    },
+    {
+     "type": "ball",
+     "pos": [
+      5,
+      1.4,
+      1
+     ],
+     "to": [
+      -12,
+      1.4,
+      -1
+     ],
+     "toAt": 0.3,
+     "toEnd": 0.6,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    },
+    {
+     "type": "ball",
+     "pos": [
+      5,
+      5,
+      0
+     ],
+     "to": [
+      -12,
+      5,
+      0
+     ],
+     "toAt": 0.55,
+     "toEnd": 0.85,
+     "arc": 0.6,
+     "r": 0.5,
+     "color": "#e0283a"
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "shock",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "shock",
+      "star"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "shock",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "shock",
+      "star"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "{n}",
+     "from": 1,
+     "to": 4,
+     "count": 2.4,
+     "delay": 0.4,
+     "slot": 0
+    },
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 4.153,
+   "dur": 4.47
+  },
+  {
+   "set": "court",
+   "text": "Ten dodges. Twenty. Thirty. Rex's arm was getting tired. Sam *wasn't.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      5,
+      0,
+      0.6
+     ],
+     "anim": "sad",
+     "ry": -1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "sweat",
+     "pos": [
+      5.6,
+      6.6,
+      0.6
+     ],
+     "at": 0.6
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "{n}",
+     "from": 4,
+     "to": 30,
+     "count": 3,
+     "delay": 0.3,
+     "slot": 0
+    },
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 4.127,
+   "dur": 4.45
+  },
+  {
+   "set": "court",
+   "text": "Fifty dodges. The whole gym was chanting. *SAM.* *SAM.* *SAM.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "cheer",
+     "ry": 1.57,
+     "face": {
+      "expr": "star"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "crowds": [
+    {
+     "n": 13,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy",
+      "love"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 13,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy",
+      "love"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     9,
+     18
+    ],
+    "look": [
+     -2,
+     3,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     8,
+     15
+    ]
+   },
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "{n}",
+     "from": 30,
+     "to": 50,
+     "count": 2,
+     "delay": 0.3,
+     "slot": 0
+    },
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 3.71,
+   "dur": 4.03
+  },
+  {
+   "set": "court",
+   "text": "But dodging can't win a game. Sam knew the one rule nobody ever uses. Catch a ball... and a *teammate* *comes* *back.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "cards": [
+    {
+     "text": "CATCH = TEAMMATE BACK",
+     "at": 0.6,
+     "dur": 2.2,
+     "color": "#e9ff4f"
+    }
+   ],
+   "cam": {
+    "from": [
+     -2.6,
+     4.8,
+     3.4
+    ],
+    "look": [
+     -6,
+     4.6,
+     0
+    ],
+    "fov": 40,
+    "to": [
+     -3,
+     4.8,
+     2.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "{n}",
+     "from": 50,
+     "to": 50,
+     "slot": 0
+    },
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "6",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 7.019,
+   "dur": 7.34
+  },
+  {
+   "set": "court",
+   "text": "Rex wound up his hardest throw. Sam didn't duck. He *caught* it.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      5,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": -1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "cheer",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      4,
+      3.6,
+      0.6
+     ],
+     "to": [
+      -5.4,
+      4.4,
+      0
+     ],
+     "toAt": 0.3,
+     "toEnd": 0.6,
+     "arc": 0,
+     "r": 0.5,
+     "color": "#e0283a"
+    }
+   ],
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "shock",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "shock",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.2
+    },
+    {
+     "type": "burst",
+     "at": 0.62,
+     "dur": 1.6,
+     "on": "sam",
+     "dy": 4.4
+    }
+   ],
+   "shake": 0,
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "50",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BLUE:",
+     "at": 0.62,
+     "bg": "#3a8bff",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0.62,
+     "bg": "#e0283a",
+     "val": "5",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 3.437,
+   "dur": 3.76
+  },
+  {
+   "set": "court",
+   "text": "Rex was out. A Blue player ran back in. Then Sam caught another. And *another.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "cheer",
+     "ry": 1.57,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -8,
+      0,
+      -2.0
+     ],
+     "anim": "cheer",
+     "ry": 1.57,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      -0.8
+     ],
+     "anim": "cheer",
+     "ry": 1.57,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      7,
+      0,
+      4
+     ],
+     "anim": "sad",
+     "ry": -2.4,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#e0283a",
+      "stripe": "#ffffff",
+      "pants": "#7a1a2a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE vs RED",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "crowds": [
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 12,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}",
+     "from": 2,
+     "to": 4,
+     "count": 2.4,
+     "delay": 0.5,
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "{n}",
+     "from": 5,
+     "to": 3,
+     "count": 2.4,
+     "delay": 0.5,
+     "pos": "top3",
+     "slot": 2
+    },
+    {
+     "text": "CATCHES:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "{n}",
+     "from": 1,
+     "to": 3,
+     "count": 2.4,
+     "delay": 0.5,
+     "slot": 0
+    }
+   ],
+   "vo": 4.456,
+   "dur": 4.78
+  },
+  {
+   "set": "court",
+   "text": "Six to zero. The last Red player threw... and Sam caught it with *one* *hand.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "anim": "cheer",
+     "ry": 1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE WINS",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "pos": [
+      4,
+      3.6,
+      0
+     ],
+     "to": [
+      -5.4,
+      6,
+      0
+     ],
+     "toAt": 0.2,
+     "toEnd": 0.5,
+     "arc": 0,
+     "r": 0.5,
+     "color": "#e0283a"
+    }
+   ],
+   "crowds": [
+    {
+     "n": 13,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 13,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "star",
+      "joy"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.5,
+     "dur": 0.2
+    },
+    {
+     "type": "confetti",
+     "at": 0.52
+    },
+    {
+     "type": "burst",
+     "at": 0.52,
+     "on": "sam",
+     "dy": 4
+    }
+   ],
+   "cards": [
+    {
+     "text": "BLUE WINS!",
+     "at": 0.6,
+     "dur": 1.8,
+     "color": "#7fd4ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "CATCHES:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "3",
+     "count": 2.4,
+     "delay": 0.5,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "BLUE:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "6",
+     "pos": "top2",
+     "slot": 1
+    },
+    {
+     "text": "RED:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "0",
+     "pos": "top3",
+     "slot": 2
+    }
+   ],
+   "vo": 4.485,
+   "dur": 4.81
+  },
+  {
+   "set": "court",
+   "text": "His team lifted him so high he touched the *banner.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      2.6,
+      0.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE WINS",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "crowds": [
+    {
+     "n": 13,
+     "area": [
+      -14,
+      14,
+      -9.6,
+      -9.6
+     ],
+     "anim": "cheer",
+     "y": 0.9,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 5,
+     "clear": false,
+     "gap": 1.6
+    },
+    {
+     "n": 13,
+     "area": [
+      -14,
+      14,
+      -13.2,
+      -13.2
+     ],
+     "anim": "cheer",
+     "y": 2.7,
+     "ry": 0,
+     "exprs": [
+      "happy",
+      "shock"
+     ],
+     "seed": 6,
+     "clear": false,
+     "gap": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "hud": [
+    {
+     "text": "DODGES:",
+     "at": 0,
+     "bg": "#ff8a3d",
+     "val": "73",
+     "slot": 0
+    }
+   ],
+   "vo": 2.678,
+   "dur": 3.0
+  },
+  {
+   "set": "court",
+   "text": "The next Friday, the gym teacher picked captains. And for the first time ever... Sam was picked *first.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "star"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      -3.0
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#1f1a1a",
+      "hairType": "short"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      -1.8
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#e8b030",
+      "hairType": "spiky"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      -3.0
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#8a4a2a",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      -1.8
+     ],
+     "anim": "point",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3a8bff",
+      "stripe": "#ffffff",
+      "pants": "#2b3a7a",
+      "hair": "#c0392b",
+      "hairType": "long"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "PICK TEAMS",
+     ""
+    ],
+    "wall": "#3a2a5a"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "on": "sam"
+    }
+   ],
+   "hud": [
+    {
+     "text": "PICKED:",
+     "at": 0.6,
+     "bg": "#3ecf6e",
+     "val": "FIRST",
+     "size": 52,
+     "slot": 0
+    }
+   ],
+   "vo": 5.506,
+   "dur": 5.83
+  },
+  {
+   "set": "court",
+   "text": "Turns out, five sisters and a thousand pillows is the best training in *Blockhaven.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "sam",
+     "look": {
+      "shirt": "#ff8a3d",
+      "hair": "#5a3a24",
+      "pants": "#3a3a6a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      -0.6
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#ff5fa2",
+      "hair": "#5a3a24",
+      "hairType": "long"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.4,
+      0,
+      -0.6
+     ],
+     "anim": "wave",
+     "ry": 0.36,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#c9a6ff",
+      "hair": "#5a3a24",
+      "hairType": "buns"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      0,
+      -0.6
+     ],
+     "anim": "wave",
+     "ry": -0.36,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#ffcd1f",
+      "hair": "#5a3a24",
+      "hairType": "bun"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4,
+      0,
+      -0.6
+     ],
+     "anim": "wave",
+     "ry": -0.6,
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "shirt": "#3ecf6e",
+      "hair": "#5a3a24",
+      "hairType": "long"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "DODGEBALL TOURNAMENT",
+    "score": [
+     "BLUE WINS",
+     "FINAL"
+    ],
+    "wall": "#3a2a5a"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.45,
+     "r": 220
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     12
+    ],
+    "look": [
+     0,
+     3.8,
+     1.4
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.4,
+     10
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "PICKED:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "FIRST",
+     "size": 52,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.62,
+   "dur": 4.94
+  }
+ ]
+}

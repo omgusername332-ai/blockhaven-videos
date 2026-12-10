@@ -10,4 +10,4 @@ const srv=http.createServer((q,s)=>{const p=path.join(root,decodeURIComponent(q.
  for(const [i,sc] of st.scenes.entries()){for(const f of [0.3,0.8]){const d=await pg.evaluate(t=>window.renderAt(t),acc+sc.dur*f);const fn=path.join(out,`pv_${i}_${f}.jpg`);fs.writeFileSync(fn,Buffer.from(d.split(',')[1],'base64'));files.push(fn);}acc+=sc.dur;}
  await b.close();srv.close();
  execFileSync('python3',[path.join(root,'tile.py'),path.join(out,'preview.jpg'),'8',...files]);
- console.log('preview',path.join(out,'preview.jpg'));})();
+ execFileSync('python3',['-c',`from PIL import Image;i=Image.open('${path.join(out,'preview.jpg')}');i.resize((i.width*6//10,i.height*6//10)).save('${path.join(out,'preview_s.jpg')}',quality=80)`]);console.log('preview',path.join(out,'preview.jpg'));})();

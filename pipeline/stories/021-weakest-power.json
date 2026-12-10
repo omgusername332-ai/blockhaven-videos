@@ -1,0 +1,2700 @@
+{
+ "title": "The Weakest Power in Blockhaven",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In Blockhaven, on your tenth birthday, the old fountain *glows*... and gives you a superpower.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#ff5fa2",
+      "hair": "#1f1a1a"
+     }
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "props": [
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      4,
+      -1.5
+     ],
+     "s": 14
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4,
+      -1.5
+     ],
+     "r": 0.9,
+     "color": "#8ff7ff",
+     "i": 40
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -12,
+     12,
+     0.5,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     -1.5
+    ],
+    "exprs": [
+     "happy",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.2,
+     "x": 0.5,
+     "y": 0.38,
+     "r": 200
+    }
+   ],
+   "cards": [
+    {
+     "text": "POWER DAY",
+     "at": 0.55,
+     "dur": 1.8,
+     "color": "#8ff7ff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     20
+    ],
+    "look": [
+     0,
+     3.5,
+     -1.5
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     15
+    ]
+   },
+   "autoShots": false,
+   "vo": 5.103,
+   "dur": 5.42
+  },
+  {
+   "set": "street",
+   "text": "Rex got super speed. Power level ninety-two.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -6,
+      0,
+      0.8
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "evil"
+     },
+     "to": [
+      6,
+      0,
+      0.8
+     ]
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     2.5,
+     5
+    ],
+    "anim": "shock",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "shock",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h"
+    }
+   ],
+   "hud": [
+    {
+     "text": "REX: SUPER SPEED",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "LVL {n}",
+     "from": 0,
+     "to": 92,
+     "count": 1.6,
+     "slot": 0
+    }
+   ],
+   "vo": 2.869,
+   "dur": 3.19
+  },
+  {
+   "set": "street",
+   "text": "Pia got flight. Level eighty-eight.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "star"
+     },
+     "to": [
+      0,
+      4,
+      0.8
+     ]
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -12,
+     12,
+     1.5,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "star",
+     "love"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.3,
+     "on": "pia",
+     "dy": 3
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3,
+     13
+    ],
+    "look": [
+     0,
+     5,
+     0.8
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     3.4,
+     11
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "PIA: FLIGHT",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "LVL {n}",
+     "from": 0,
+     "to": 88,
+     "count": 1.4,
+     "slot": 0
+    }
+   ],
+   "vo": 1.893,
+   "dur": 2.21
+  },
+  {
+   "set": "street",
+   "text": "Then it was Ivy's turn. The fountain flickered. Sputtered. And gave her... *talking* *to* *objects.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "worried",
+      "lashes": true
+     },
+     "id": "ivy",
+     "animAt": [
+      [
+       3.6,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "props": [
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      4,
+      -1.5
+     ],
+     "r": 0.5,
+     "color": "#8ff7ff",
+     "i": 10
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 0.4,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     12
+    ],
+    "look": [
+     0,
+     3.5,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.6,
+     9
+    ]
+   },
+   "hud": [
+    {
+     "text": "PIA: FLIGHT",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "LVL 88",
+     "count": 1.4,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.052,
+   "dur": 5.37
+  },
+  {
+   "set": "street",
+   "text": "Power level... *one.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.2,
+     "dur": 1
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     6
+    ],
+    "look": [
+     0,
+     4.6,
+     0.8
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     4.9,
+     5.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0.15,
+     "bg": "#22b8a8",
+     "val": "LVL 1",
+     "slot": 0
+    }
+   ],
+   "vo": 1.072,
+   "dur": 1.39
+  },
+  {
+   "set": "street",
+   "text": "The whole town laughed. Even Ivy's *toaster* would've laughed, if it could.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "plaza": [
+     0,
+     -1.5
+    ],
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -1,
+     5
+    ],
+    "anim": "laugh",
+    "lookAt": [
+     0,
+     0.6
+    ],
+    "exprs": [
+     "laughcry",
+     "joy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0,
+     "dur": 1
+    }
+   ],
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "LVL 1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.756,
+   "dur": 4.08
+  },
+  {
+   "set": "street",
+   "text": "Except it *could.* The next morning, everything started talking.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      0.8
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried",
+      "lashes": true
+     },
+     "to": [
+      1.6,
+      0,
+      0.8
+     ],
+     "id": "ivy",
+     "animAt": [
+      [
+       1.6,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "TOY SHOP",
+     "PIZZA",
+     "POST OFFICE",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "eyes",
+     "pos": [
+      -3.6,
+      1.65,
+      -2.3
+     ],
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "text": "ANOTHER COUPON?\nI HATE JUNK MAIL.",
+     "at": 0.35,
+     "pos": [
+      -3.6,
+      2,
+      -2.3
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "THE NEXT MORNING",
+     "at": 0,
+     "dur": 1.3
+    }
+   ],
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "LVL 1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.371,
+   "dur": 3.69
+  },
+  {
+   "set": "street",
+   "text": "The bench gossiped about who sat on it. The lamp post was afraid of dogs.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -5,
+      0,
+      0.4
+     ],
+     "anim": "laugh",
+     "ry": 0.4,
+     "face": {
+      "expr": "laughcry",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "eyes",
+     "pos": [
+      -7,
+      2.2,
+      -2.9
+     ],
+     "s": 0.9
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      -6,
+      5.6,
+      -1.1
+     ],
+     "s": 0.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "text": "REX SAT ON ME.\nHE IS HEAVY.",
+     "at": 0.05,
+     "pos": [
+      -7,
+      2.4,
+      -3
+     ],
+     "dur": 2.6
+    },
+    {
+     "type": "bubble",
+     "text": "IS THAT A DOG?!\nHIDE ME!",
+     "at": 0.55,
+     "pos": [
+      -6,
+      5.6,
+      -1.1
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -3,
+     4.2,
+     9
+    ],
+    "look": [
+     -6,
+     3.2,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     -3.4,
+     4,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "LVL 1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.187,
+   "dur": 4.51
+  },
+  {
+   "set": "room",
+   "text": "Her toaster told the *worst* jokes. Ivy heard thirty-seven objects before lunch.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "neutral",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "counter",
+     "fridge",
+     "plant",
+     "frames"
+    ],
+    "counterZ": -3.6,
+    "counter": "#ffd6a8",
+    "wall": "#fff1c9"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -2,
+      3.1,
+      -3.4
+     ],
+     "w": 1.2,
+     "h": 0.8,
+     "d": 0.8,
+     "color": "#c0c6d0"
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      -2,
+      3.3,
+      -2.95
+     ],
+     "s": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "text": "WHY DID THE BREAD\nGO TO SCHOOL? TO GET TOASTED!",
+     "at": 0.08,
+     "pos": [
+      -2,
+      3.5,
+      -3
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "LVL 1",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "OBJECTS HEARD:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "{n}",
+     "from": 0,
+     "to": 37,
+     "count": 2.6,
+     "delay": 1.6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.721,
+   "dur": 5.04
+  },
+  {
+   "set": "room",
+   "text": "Then, the day before the festival, the news broke. The Golden Key was *gone.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "shock",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "sofa",
+     "tv",
+     "lamp",
+     "plant"
+    ],
+    "tvX": 0,
+    "tvLines": [
+     "GOLDEN KEY",
+     "STOLEN!"
+    ],
+    "sofaZ": 2.2,
+    "wall": "#cfe3ff"
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.6,
+     "dur": 0.3,
+     "color": "#ff3b6b"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     6.4,
+     0
+    ],
+    "look": [
+     0,
+     4.4,
+     -5.8
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     5.8,
+     -2.2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "LVL 1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.124,
+   "dur": 4.44
+  },
+  {
+   "set": "park",
+   "text": "The key to the town time capsule. Buried fifty years ago. Opened *tomorrow.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      3,
+      0,
+      -0.4
+     ],
+     "anim": "sad",
+     "ry": -0.6,
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "capsule",
+     "pos": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      2,
+      -1.5
+     ],
+     "s": 8,
+     "o": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4,
+     9
+    ],
+    "look": [
+     0,
+     1.4,
+     -1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     3,
+     6.5
+    ]
+   },
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}H",
+     "from": 24,
+     "to": 23,
+     "count": 0.6,
+     "slot": 0
+    }
+   ],
+   "vo": 4.626,
+   "dur": 4.95
+  },
+  {
+   "set": "street",
+   "text": "Rex searched every street in town. Five hundred times. In one minute.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -8,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      8,
+      0,
+      1
+     ]
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dir": "h",
+     "speed": 1.6
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "23H",
+     "count": 0.6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "STREETS SEARCHED:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}",
+     "from": 0,
+     "to": 500,
+     "count": 3,
+     "delay": 0.2,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.813,
+   "dur": 4.13
+  },
+  {
+   "set": "park",
+   "text": "Pia flew over every rooftop. Nothing. Not even a *sparkle.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -3,
+      6,
+      0
+     ],
+     "anim": "fly",
+     "ry": 1.57,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
+      3,
+      7,
+      -1
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3,
+     14
+    ],
+    "look": [
+     0,
+     6,
+     -2
+    ],
+    "fov": 46,
+    "to": [
+     1,
+     3.4,
+     12
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "23H",
+     "count": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.741,
+   "dur": 4.06
+  },
+  {
+   "set": "street",
+   "text": "Ivy had an idea. A *ridiculous* idea. She would just... ask.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "FLOWERS",
+     "PIZZA",
+     "BOOKS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "icon",
+     "icon": "bulb",
+     "pos": [
+      0.9,
+      6.4,
+      0.8
+     ],
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.4,
+     "dur": 1.8,
+     "on": "ivy",
+     "dy": 4
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "23H",
+     "count": 0.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.781,
+   "dur": 4.1
+  },
+  {
+   "set": "street",
+   "text": "Hey bench. Did you see a golden key? The bench yawned. Only a crow. A *shiny* crow.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -5.4,
+      0,
+      0.4
+     ],
+     "anim": "talk",
+     "ry": -0.6,
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "eyes",
+     "pos": [
+      -7,
+      2.2,
+      -2.9
+     ],
+     "s": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "text": "I SAW A CROW.\nCARRYING SOMETHING SHINY.",
+     "at": 0.45,
+     "pos": [
+      -7,
+      2.4,
+      -3
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -3.4,
+     4.2,
+     9
+    ],
+    "look": [
+     -6.2,
+     3,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     -3.8,
+     4,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}H",
+     "from": 23,
+     "to": 9,
+     "count": 1.2,
+     "slot": 0
+    }
+   ],
+   "vo": 4.807,
+   "dur": 5.13
+  },
+  {
+   "set": "street",
+   "text": "The lamp post had seen it too. It flew toward the park. Toward the *old* *oak.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "eyes",
+     "pos": [
+      -6,
+      5.6,
+      -1.1
+     ],
+     "s": 0.7
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2,
+      8,
+      -4
+     ],
+     "to": [
+      10,
+      10,
+      -14
+     ],
+     "color": "#2a2a3a",
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "text": "IT WENT THAT WAY!\nTHE BIG OAK!",
+     "at": 0.15,
+     "pos": [
+      -6,
+      5.6,
+      -1.1
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     4,
+     10
+    ],
+    "look": [
+     -4.5,
+     4,
+     -1.5
+    ],
+    "fov": 42,
+    "to": [
+     -1.6,
+     4.2,
+     8
+    ]
+   },
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "9H",
+     "count": 1.2,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.481,
+   "dur": 4.8
+  },
+  {
+   "set": "park",
+   "text": "By the time she got there, it was almost midnight.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      3
+     ],
+     "anim": "run",
+     "ry": 3.14,
+     "face": {
+      "expr": "worried",
+      "lashes": true
+     },
+     "to": [
+      -1,
+      0,
+      -3
+     ],
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "sunset",
+    "toTime": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0.3
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     6,
+     16
+    ],
+    "look": [
+     1,
+     6,
+     -8
+    ],
+    "fov": 46,
+    "to": [
+     -3,
+     5.6,
+     13
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "{n}H",
+     "from": 9,
+     "to": 1,
+     "count": 2.8,
+     "slot": 0
+    }
+   ],
+   "vo": 2.568,
+   "dur": 2.89
+  },
+  {
+   "set": "park",
+   "text": "And there, way up in the branches... a crow's nest. Full of shiny things.",
+   "actors": [],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    },
+    {
+     "type": "nest",
+     "pos": [
+      2.5,
+      15.2,
+      -8.6
+     ],
+     "shiny": [
+      "#ffcd1f",
+      "#c0c0d0",
+      "#ff4f6d",
+      "#5ff3ff"
+     ]
+    },
+    {
+     "type": "bird",
+     "pos": [
+      3.3,
+      15.8,
+      -8.6
+     ],
+     "color": "#2a2a3a",
+     "scale": 1.5,
+     "hop": 4
+    },
+    {
+     "type": "key",
+     "pos": [
+      2.1,
+      15.8,
+      -8.0
+     ],
+     "scale": 0.9,
+     "spin": 1.2
+    },
+    {
+     "type": "glow",
+     "pos": [
+      2.1,
+      15.8,
+      -7.8
+     ],
+     "r": 0.3,
+     "color": "#ffcd1f",
+     "i": 10
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "pos": [
+      2.1,
+      15.8,
+      -8.0
+     ],
+     "r": 80
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     8,
+     8
+    ],
+    "look": [
+     2.4,
+     15,
+     -8.6
+    ],
+    "fov": 40,
+    "to": [
+     0.6,
+     12,
+     2
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1H",
+     "count": 2.8,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.09,
+   "dur": 4.41
+  },
+  {
+   "set": "park",
+   "text": "Then the key spoke. Finally! Someone who *listens!* I've been screaming for three days!",
+   "actors": [],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    },
+    {
+     "type": "nest",
+     "pos": [
+      2.5,
+      15.2,
+      -8.6
+     ]
+    },
+    {
+     "type": "key",
+     "pos": [
+      2.1,
+      15.8,
+      -8.0
+     ],
+     "scale": 0.9,
+     "spin": 1.2
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      2.1,
+      16.3,
+      -7.7
+     ],
+     "s": 0.5
+    },
+    {
+     "type": "glow",
+     "pos": [
+      2.1,
+      15.8,
+      -7.8
+     ],
+     "r": 0.3,
+     "color": "#ffcd1f",
+     "i": 10
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "text": "FINALLY!!\nI'VE BEEN SCREAMING\nFOR THREE DAYS!",
+     "at": 0.2,
+     "pos": [
+      2.1,
+      16.4,
+      -8
+     ],
+     "size": 34
+    }
+   ],
+   "cam": {
+    "from": [
+     2.1,
+     16.4,
+     -4.6
+    ],
+    "look": [
+     2.1,
+     15.9,
+     -8
+    ],
+    "fov": 40,
+    "to": [
+     2.1,
+     16.2,
+     -5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1H",
+     "count": 2.8,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.605,
+   "dur": 4.93
+  },
+  {
+   "set": "park",
+   "text": "But the branch was way too high. And then a voice behind her. Need a hand, Level One?",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -5,
+      0,
+      0.4
+     ],
+     "anim": "laugh",
+     "ry": 0.9,
+     "face": {
+      "expr": "smug"
+     }
+    }
+   ],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1H",
+     "count": 2.8,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.707,
+   "dur": 5.03
+  },
+  {
+   "set": "park",
+   "text": "Rex tried. He ran up the trunk... and *bounced* right off.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1,
+      0,
+      -4
+     ],
+     "anim": "run",
+     "ry": 0.9,
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      0.4,
+      0,
+      -6.2
+     ],
+     "animAt": [
+      [
+       1.8,
+       "shock",
+       {
+        "expr": "dizzy"
+       }
+      ]
+     ]
+    }
+   ],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    },
+    {
+     "type": "icon",
+     "icon": "anger",
+     "pos": [
+      0.4,
+      6,
+      -6
+     ],
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.45,
+     "dur": 0.2
+    }
+   ],
+   "cam": {
+    "from": [
+     -7,
+     4.6,
+     10
+    ],
+    "look": [
+     0.5,
+     3.4,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     -6,
+     4.4,
+     8.4
+    ]
+   },
+   "shake": 0.6,
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1H",
+     "count": 2.8,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.879,
+   "dur": 3.2
+  },
+  {
+   "set": "park",
+   "text": "So Ivy did the only thing she could. She put her hand on the old oak... and said *please.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.6,
+      0,
+      -5.2
+     ],
+     "anim": "idle",
+     "ry": 2.6,
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      2,
+      4,
+      -6.7
+     ],
+     "s": 1.3
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.5,
+     "pos": [
+      1.2,
+      4,
+      -6
+     ],
+     "r": 160,
+     "color": "#a6ff8a"
+    }
+   ],
+   "cam": {
+    "from": [
+     5,
+     4.6,
+     2
+    ],
+    "look": [
+     1.2,
+     4,
+     -6.6
+    ],
+    "fov": 46,
+    "to": [
+     4.4,
+     4.4,
+     0.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1H",
+     "count": 2.8,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.217,
+   "dur": 5.54
+  },
+  {
+   "set": "park",
+   "text": "The oak creaked. And slowly... it *lowered* its branch.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      -2.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "star",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      2,
+      0,
+      -8
+     ]
+    },
+    {
+     "type": "branch",
+     "pos": [
+      2,
+      9,
+      -7
+     ],
+     "len": 6,
+     "rot": [
+      0,
+      2.4,
+      0.5
+     ],
+     "rotTo": [
+      0,
+      2.4,
+      -0.6
+     ],
+     "rotEnd": 0.8
+    },
+    {
+     "type": "nest",
+     "pos": [
+      -2.2,
+      3.2,
+      -4.2
+     ],
+     "show": [
+      0.75
+     ]
+    },
+    {
+     "type": "key",
+     "pos": [
+      -2.2,
+      3.8,
+      -4
+     ],
+     "scale": 0.9,
+     "spin": 1.5,
+     "show": [
+      0.75
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 0.75,
+     "x": 0.42,
+     "y": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     -3,
+     5,
+     9
+    ],
+    "look": [
+     0,
+     6,
+     -6
+    ],
+    "fov": 50,
+    "to": [
+     -2.4,
+     4.8,
+     7.6
+    ]
+   },
+   "autoShots": false,
+   "shake": 0,
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#ff3b6b",
+     "val": "1H",
+     "count": 2.8,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.827,
+   "dur": 3.15
+  },
+  {
+   "set": "park",
+   "text": "Ivy grabbed the key. Rex's jaw hit the grass.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      -2.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      3,
+      0,
+      -1
+     ],
+     "anim": "shock",
+     "ry": -0.9,
+     "face": {
+      "expr": "shock"
+     }
+    }
+   ],
+   "setOpts": {
+    "clear": [
+     1,
+     -7,
+     7
+    ],
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "key",
+     "pos": [
+      -1.2,
+      7.2,
+      -2.4
+     ],
+     "spin": 2,
+     "scale": 1.1
+    },
+    {
+     "type": "rays",
+     "pos": [
+      -1.2,
+      5,
+      -3.2
+     ],
+     "s": 10
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0,
+     "on": "ivy"
+    }
+   ],
+   "hud": [
+    {
+     "text": "CAPSULE OPENS IN:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "0H",
+     "slot": 0
+    }
+   ],
+   "vo": 2.966,
+   "dur": 3.29
+  },
+  {
+   "set": "park",
+   "text": "Next morning, the whole town watched her open the capsule. Inside was one *letter.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      3,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival"
+   },
+   "props": [
+    {
+     "type": "capsule",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ]
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0,
+      3.4,
+      1.4
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 20,
+    "area": [
+     -12,
+     12,
+     -6,
+     0
+    ],
+    "anim": "idle",
+    "lookAt": [
+     0,
+     0
+    ],
+    "exprs": [
+     "shock",
+     "neutral"
+    ],
+    "clearW": 4
+   },
+   "cards": [
+    {
+     "text": "THE TIME CAPSULE",
+     "at": 0,
+     "dur": 1.6
+    }
+   ],
+   "vo": 4.575,
+   "dur": 4.9
+  },
+  {
+   "set": "park",
+   "text": "To the next kid who gets power level one. It's not the weakest power. Everything in this town has a *story.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival"
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0,
+      3.4,
+      1.4
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 14,
+    "area": [
+     -12,
+     12,
+     -6,
+     -1
+    ],
+    "anim": "idle",
+    "lookAt": [
+     0,
+     0
+    ],
+    "exprs": [
+     "sad"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cards": [
+    {
+     "text": "\"YOU CAN HEAR IT.\"",
+     "at": 0.62,
+     "dur": 2.2,
+     "y": 0.3,
+     "color": "#fff6d6"
+    }
+   ],
+   "vo": 6.254,
+   "dur": 6.57
+  },
+  {
+   "set": "park",
+   "text": "You're the only one who can *hear* it. Signed... June. Age ten. Power level one.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    },
+    {
+     "char": "gus",
+     "pos": [
+      3,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.5,
+     "on": "gus"
+    }
+   ],
+   "vo": 4.46,
+   "dur": 4.78
+  },
+  {
+   "set": "park",
+   "text": "Grandpa Gus wiped his glasses. June, he said quietly, was my *wife.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "cry",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival"
+   },
+   "vo": 4.381,
+   "dur": 4.7
+  },
+  {
+   "set": "park",
+   "text": "Ivy looked at the town. The benches. The lamp posts. The old oak. And for the first time... she *listened.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      4,
+      0,
+      -10
+     ]
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      4,
+      4,
+      -8.7
+     ],
+     "s": 1.3
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      -8,
+      2.2,
+      -2.4
+     ],
+     "s": 0.9
+    },
+    {
+     "type": "eyes",
+     "pos": [
+      0,
+      5.7,
+      -2.2
+     ],
+     "s": 0.7
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -12,
+     12,
+     1.5,
+     5
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "love",
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.3
+    }
+   ],
+   "vo": 5.863,
+   "dur": 6.18
+  },
+  {
+   "set": "park",
+   "text": "Power level one? Turns out, it was the *strongest* power in Blockhaven.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "star",
+      "lashes": true
+     },
+     "id": "ivy",
+     "look": {
+      "shirt": "#22b8a8",
+      "hair": "#c0392b",
+      "hairType": "buns",
+      "skin": "#f2c094"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "rays",
+     "pos": [
+      0,
+      4,
+      -0.6
+     ],
+     "s": 18
+    },
+    {
+     "type": "key",
+     "pos": [
+      0,
+      7.3,
+      0.8
+     ],
+     "spin": 2
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -12,
+     12,
+     -3,
+     4
+    ],
+    "anim": "cheer",
+    "lookAt": [
+     0,
+     0.8
+    ],
+    "exprs": [
+     "star",
+     "love",
+     "happy"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    },
+    {
+     "type": "burst",
+     "at": 0.3,
+     "on": "ivy",
+     "dy": 4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     10
+    ],
+    "look": [
+     0,
+     4.6,
+     0.8
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.5,
+     7.5
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "IVY:",
+     "at": 0,
+     "bg": "#22b8a8",
+     "val": "LVL {n}",
+     "from": 1,
+     "to": 100,
+     "count": 2.2,
+     "delay": 0.6,
+     "size": 50,
+     "slot": 0
+    }
+   ],
+   "vo": 4.115,
+   "dur": 4.44
+  }
+ ]
+}

@@ -16,4 +16,4 @@ def append(title,text): return req("POST",f"/notes/{note_id(title)}/append",{"te
 if __name__=="__main__":
     import urllib.parse
     if sys.argv[1]=="get": print(json.dumps(req("GET","/notes/"+urllib.parse.quote(sys.argv[2]))[1],indent=1)[:20000])
-    elif sys.argv[1]=="append": print(append(sys.argv[2],sys.stdin.read()))
+    elif sys.argv[1]=="append": s,r=append(sys.argv[2],sys.stdin.read()); print(s, r.get("changed"), len(r.get("added",[])), "lines added")

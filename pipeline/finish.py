@@ -62,6 +62,6 @@ if voice.any():
 fade=int(.6*SR);mus[-fade:]*=np.linspace(1,0,fade)
 pcm=(mus*32767).astype(np.int16)
 with wave.open(f"{out}/music.wav","wb") as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(pcm.tobytes())
-subprocess.run(["ffmpeg","-v","error","-y","-i",f"{out}/raw.mp4","-i",f"{out}/music.wav","-vf",f"scale=1080:1920:flags=lanczos,ass={out}/caps.ass","-c:v","libx264","-preset","medium","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",f"{out}/final.mp4"],check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-i",f"{out}/raw.mp4","-i",f"{out}/music.wav","-vf",f"scale=1080:1920:flags=lanczos,ass={out}/caps.ass","-c:v","libx264","-preset","medium","-crf","20","-pix_fmt","yuv420p","-af","loudnorm=I=-14:TP=-1.5:LRA=11","-ar","44100","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",f"{out}/final.mp4"],check=True)
 subprocess.run(["ffmpeg","-v","error","-y","-ss",str(cuts[3]+1.6 if len(cuts)>3 else 1),"-i",f"{out}/final.mp4","-frames:v","1",f"{out}/thumb.jpg"],check=True)
 print("done",acc,"s")

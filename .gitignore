@@ -3,3 +3,4 @@ pipeline/tts/
 pipeline/node_modules/
 pipeline/package-lock.json
 pipeline/__pycache__/
+pipeline/pending.txt

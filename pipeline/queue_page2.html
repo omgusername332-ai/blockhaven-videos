@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blockhaven Shorts queue 2</title>
+<meta name="claude:search" content="The second page of finished Blockhaven animated story Shorts waiting to be posted, for the longer multi-act stories. Each card plays the vertical video and shows its title, description and hashtags with copy buttons. Looks like a lime-and-purple creator upload board.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: upbeat creator desk
+   IDEA: a posting board of ready-to-upload Shorts
+   PICTURE: the vertical videos themselves, large
+   COLOUR and TYPE: channel purple ground, lime caption accent, Inter Black
+   LAYOUT: header, then a row of video cards that wraps */
+:root{color-scheme:light dark;--bg:light-dark(#f3efff,#16112a);--card:light-dark(#ffffff,#221a3d);--ink:light-dark(#1b1530,#f1edff);--soft:light-dark(#5b5378,#b9b0d8);--lime:#e9ff4f;--line:light-dark(#ddd4f6,#3a2f60)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:#5c35d6;color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+h1{font-weight:900;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 8px;color:var(--lime);-webkit-text-stroke:2px #1b1530;paint-order:stroke fill}
+header p{margin:0;max-width:62ch}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;max-width:1240px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.body{padding:16px 18px 20px;display:grid;gap:10px}
+.meta{font-size:13px;color:var(--soft)}
+h2{font-size:20px;line-height:1.2;margin:0;font-weight:900}
+.field{border:1px solid var(--line);border-radius:12px;padding:10px 12px;white-space:pre-wrap;font-size:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.lbl{font-size:13px;font-weight:600;color:var(--soft)}
+button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:0;background:#5c35d6;color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.status{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:#ffe0a8;color:#5a3a00}
+</style></head><body>
+<header><h1>Blockhaven Shorts queue 2</h1><p>Finished Blockhaven Shorts, saved to post later. Each one has its title, description and hashtags ready to copy into YouTube Studio. Nothing here has been posted. Shorts 001-021 are on <a href="https://claude.ai/artifact/JqmaDFhovqMfF2NjJFsztR" style="color:#e9ff4f">queue page 1</a>.</p><p id="count" style="font-weight:900;color:#e9ff4f"></p></header>
+<main class="band"><div class="grid" id="g"></div></main>
+<script>{
+const Q=[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const g=document.getElementById('g');
+fetch('queue.json').then(r=>r.json()).then(list=>{Q.push(...list);document.getElementById('count').textContent=Q.length+' ready to post';g.innerHTML=Q.map((q,i)=>`<article class="card"><video controls preload="metadata" poster="${esc(q.p)}" src="${esc(q.f)}"></video><div class="body">
+<div class="row"><span class="meta">#${esc(q.n)} · ${esc(q.g)}</span><span class="status">Waiting to post</span></div>
+<h2>${esc(q.t)}</h2>
+${[["Title",q.t],["Description",q.d+"\n\n"+q.h],["Hashtags",q.h]].map(([l,v],j)=>`<div class="row"><span class="lbl">${l}</span><button data-i="${i}" data-j="${j}">Copy</button></div><div class="field">${esc(v)}</div>`).join('')}
+</div></article>`).join('');}).catch(()=>{g.textContent='Could not load the queue list.';});
+g.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const q=Q[b.dataset.i];const v=[q.t,q.d+"\n\n"+q.h,q.h][b.dataset.j];try{await navigator.clipboard.writeText(v);b.textContent='Copied';}catch(_){b.textContent='Select the text to copy';}setTimeout(()=>b.textContent='Copy',1800);});
+}</script></body></html>

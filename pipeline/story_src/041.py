@@ -10,7 +10,7 @@ GHOST = {'skin': '#e6efff', 'shirt': '#d6e2ff', 'pants': '#c8d6ff', 'shoes': '#c
 LIB = lambda night=True, **o: {'night': night, 'wall': '#6a4a7a', 'floor': '#7a4a32', 'furniture': ['shelf', 'desk', 'lamp', 'clock', 'rug', 'frames'], **o}
 def pia(x, z, anim='idle', face='worried', **kw): return A('pia', x, z, anim, face, id='pia', **kw)
 def theo(x, z, anim='idle', face='smile', y=0.6, **kw): return A('kid', x, z, anim, face, y=y, id='theo', look={**GHOST, 'hat': 'beanie', 'hatColor': '#eef3ff', 'hatBand': '#b0c4ff', 'scarf': '#b0c4ff', 'scarfGlow': .6, 'tag': 'THEO'}, **kw)
-C = [P('candle', 4.0, 2.56, -4.2, power=2.6), P('candle', -4.6, 0, -4.4, s=1.4, power=2.2)]
+C = [P('candle', 2.9, 2.57, -4.2, power=2.6), P('candle', -4.6, 0.02, -4.4, s=1.4, power=2.2)]
 RULES = {'type': 'letter', 'off': [0, -2.1, .4]}
 def BOOKS(n, **kw): return {0: H("BOOKS ON FLOOR:", str(n), bg='#6a4a7a', **kw)}
 
@@ -30,12 +30,12 @@ st.sc('room', "At seven-thirty, I was stacking books when I heard it. Pages. *Tu
       pia(-2, 1, 'carry', 'worried', ry=0.9, hold={'type': 'box', 'w': 1.2, 'h': 1, 'd': .9, 'color': '#c0283a', 'off': [-.74, -2.2, .9]}), P('book', 4, 0.12, -3.5, title='???'), *C, o=LIB(), hud=BOOKS(0),
       fx=[FX('vignette', 0), FX('ring', 1.6, 1.2, x=.78, y=.55, color='#b0c4ff')])
 st.sc('room', "Hello? Nobody answered. The pages kept turning. Faster. Louder. So I did what I always do. *SHHH!*",
-      pia(0, 1, 'point', 'angry', ry=RIGHT), *C, o=LIB(), fx=[FX('bubble', 2.6, pos='pia', text='SHHH!', size=48), FX('zoom', 2.6, 0.8)])
+      pia(0, 1, 'point', 'angry', ry=-0.5), *C, o=LIB(), cam=cam((-2.2, 5, 8.6), (0.2, 4.2, 0), to=(-1.8, 4.9, 7.8), fov=44), autoShots=False, fx=[FX('bubble', 2.6, pos='pia', text='SHHH!', size=48), FX('zoom', 2.6, 0.8)])
 st.sc('room', "Every light in the library went *out.* I found a candle in the desk. My hands shook so hard the flame *danced.*",
-      pia(0, 1, 'hold', 'scared', hold={'type': 'candle', 'off': [0, -2.1, .35], 'power': 2.4}), o=LIB(furniture=['shelf', 'desk', 'clock', 'rug']), fx=[FX('tint', 0, color='rgba(0,0,30,.35)'), FX('vignette', 0)])
+      pia(0, 1, 'hold', 'scared', hold={'type': 'candle', 'off': [0, -2.05, .2], 'rot': [1.1, 0, 0], 's': 1.3, 'power': 2.4}), o=LIB(furniture=['shelf', 'desk', 'clock', 'rug']), cam=cam((1.2, 5, 9.4), (0, 3.8, 1), to=(1, 4.8, 8.6), fov=46), autoShots=False, fx=[FX('tint', 0, color='rgba(0,0,30,.35)'), FX('vignette', 0)])
 st.sc('room', "Thump. A book hit the floor. Thump. *Another.* Rule three. Leave it. Leave it. LEAVE IT.",
-      pia(0, 1.4, 'hold', 'scared', hold={'type': 'candle', 'off': [0, -2.1, .35], 'power': 2.4}), P('book', -2, 5, -3, title='THUMP', to=[-2, 0.12, 2.2], toAt=0.08, toEnd=0.2, arc=1, spin=4), P('book', 2.4, 5.5, -3, title='THUMP', to=[2.4, 0.12, 2.6], toAt=0.32, toEnd=0.45, arc=1, spin=4), *C, o=LIB(),
-      hud={0: H("BOOKS ON FLOOR:", "{n}", frm=0, to=2, delay=1, bg='#6a4a7a')}, fx=[FX('flash', 0.3, 0.15), FX('flash', 1.4, 0.15)])
+      pia(0, 1.4, 'hold', 'scared', hold={'type': 'candle', 'off': [0, -2.05, .2], 'rot': [1.1, 0, 0], 's': 1.3, 'power': 2.4}), P('book', -6, 5, -5.2, title='THUMP', to=[-2, 0.12, 2.2], toAt=0.08, toEnd=0.2, arc=1, spin=4), P('book', 2.4, 5.5, -3, title='THUMP', to=[2.4, 0.12, 2.6], toAt=0.32, toEnd=0.45, arc=1, spin=4), *C, o=LIB(),
+      hud={0: H("BOOKS ON FLOOR:", "{n}", frm=0, to=2, delay=1, bg='#6a4a7a')}, fx=[FX('flash', 1.4, 0.15)])
 st.sc('room', "Then a voice said, very politely... *Excuse* *me.* *I* *was* *reading.*",
       theo(3, -2, 'idle', 'sad', ry=-0.5), pia(-2, 1.4, 'shock', 'scared', ry=0.6), *C, o=LIB(), hud=BOOKS(2),
       fx=[FX('sparkle', 0.4, x=.7, y=.45, r=120), FX('bubble', 1.2, pos='theo', text='I was reading.', size=38)])
@@ -73,8 +73,8 @@ st.sc('room', "Hi Theo. Sorry I'm late. Gus sat down in the back corner... and s
       A('gus', -1.4, 0.6, 'sit', 'smile', ry=0.5), theo(1.8, 0.2, 'idle', 'joy', y=0.3, ry=-0.6), P('book', -1.4, 3.6, 1.4, title='STAR MAP 3'), o=LIB(),
       fx=[FX('sparkle', 0.6, x=.62, y=.45, r=170), FX('hearts', 2.4)])
 st.sc('room', "Then the old pipes banged. The clock chimed. And for the first time in my life... my shush was *exactly* *right.* *Shh.* *Let* *him* *read.*",
-      pia(2.6, 2.2, 'point', 'smile', ry=-2.4), A('gus', -1.4, 0.6, 'sit', 'smile', ry=0.5), theo(1, -0.4, 'idle', 'joy', y=0.3, ry=-0.4), P('book', -1.4, 3.6, 1.4, title='STAR MAP 3'), *C, o=LIB(),
-      cam=cam((4.6, 5.2, 9.6), (0, 3.8, 0.2), to=(4.2, 5, 8.6), fov=46), autoShots=False, hud={0: H("TIMES MY SHUSH WAS RIGHT:", "1", bg='#3ecf6e')},
+      pia(3, 1, 'point', 'smile', ry=-0.6), A('gus', -1.4, 0.6, 'sit', 'smile', ry=0.5), theo(1, -0.4, 'idle', 'joy', y=0.3, ry=-0.4), P('book', -1.4, 3.6, 1.4, title='STAR MAP 3'), *C, o=LIB(),
+      cam=cam((1.6, 5.2, 11), (0.6, 3.8, 0.2), to=(1.4, 5, 10), fov=48), autoShots=False, hud={0: H("TIMES MY SHUSH WAS RIGHT:", "1", bg='#3ecf6e')},
       fx=[FX('bubble', 2.6, pos='pia', text='Shh... let him read.', size=36)])
 st.sc('room', "Every book on the floor floated back to its shelf. The lights came on. And Theo was *smiling.*",
       theo(0, 0, 'cheer', 'joy', y=1.2), o=LIB(False), hud={0: H("BOOKS ON FLOOR:", "{n}", frm=2, to=0, delay=0.4, bg='#3ecf6e')},

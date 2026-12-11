@@ -192,6 +192,7 @@
     {
      "type": "bubble",
      "at": 0.5,
+     "dur": 1.4,
      "text": "\u266a EPIC TRAILER \u266a",
      "size": 30,
      "on": "bray"
@@ -426,24 +427,36 @@
      "w": 1.6,
      "h": 1.2,
      "d": 1.2
+    },
+    {
+     "type": "box",
+     "pos": [
+      3.4,
+      3.2,
+      -5.79
+     ],
+     "w": 1.4,
+     "h": 1.4,
+     "d": 0.1,
+     "color": "#9fd4ff"
     }
    ],
    "cam": {
     "from": [
-     6.379999999999999,
-     4.8999999999999995,
-     8.120000000000001
+     7.24,
+     5.8999999999999995,
+     6.700000000000001
     ],
     "look": [
-     3,
      3.6,
-     -5.4
+     4.6,
+     -5
     ],
     "fov": 50,
     "to": [
-     5.86,
-     4.640000000000001,
-     7.080000000000002
+     6.720000000000001,
+     5.640000000000001,
+     5.66
     ]
    },
    "sfx": [
@@ -613,7 +626,7 @@
     {
      "type": "sign",
      "pos": [
-      3.4,
+      2.8,
       0,
       -2
      ],
@@ -639,18 +652,18 @@
    ],
    "cam": {
     "from": [
-     0.8,
+     1.2,
      4.640000000000001,
      14.3
     ],
     "look": [
-     0.8,
+     1.2,
      3.6,
      0
     ],
     "fov": 50,
     "to": [
-     0.8,
+     1.2,
      4.38,
      13.0
     ]
@@ -807,9 +820,9 @@
     {
      "char": "kid",
      "pos": [
-      2.4,
+      2.8,
       0,
-      1.6
+      1.2
      ],
      "anim": "idle",
      "ry": -0.6,
@@ -838,11 +851,15 @@
      "at": 0.5,
      "text": "\u266a twang twonk \u266a",
      "size": 30,
-     "on": "gus"
+     "pos": [
+      0,
+      6.6,
+      1.6
+     ]
     },
     {
      "type": "sparkle",
-     "at": 0.7,
+     "at": 0.2,
      "on": "gus",
      "r": 110
     }
@@ -888,7 +905,7 @@
   },
   {
    "set": "stage",
-   "text": "Dance night. Brayden walked in first. Fireworks. A choir. Someone *fainted.*",
+   "text": "Dance night. Brayden walked in first. *Fireworks.* Confetti. A girl *fainted.*",
    "actors": [
     {
      "char": "bully",
@@ -937,6 +954,12 @@
     {
      "type": "confetti",
      "at": 0.3
+    },
+    {
+     "type": "sparkle",
+     "at": 0.3,
+     "on": "bray",
+     "r": 160
     }
    ],
    "cam": {
@@ -970,8 +993,8 @@
     ]
    ],
    "autoShots": false,
-   "vo": 3.623,
-   "dur": 3.94
+   "vo": 3.799,
+   "dur": 4.12
   },
   {
    "set": "stage",
@@ -980,7 +1003,7 @@
     {
      "char": "kid",
      "pos": [
-      -1.6,
+      -1.0,
       1.2,
       -3.6
      ],
@@ -1004,7 +1027,7 @@
     {
      "char": "bully",
      "pos": [
-      3.4,
+      2.2,
       1.2,
       -4.4
      ],
@@ -1031,16 +1054,22 @@
    },
    "props": [
     {
-     "type": "box",
+     "type": "sign",
      "pos": [
-      3.2,
-      6,
+      2.4,
+      0,
       -9.6
      ],
-     "w": 3,
-     "h": 2.4,
-     "d": 0.1,
-     "color": "#ff4f6d"
+     "lines": [
+      "WINDOW",
+      "PAINTED SHUT"
+     ],
+     "lift": 4,
+     "w": 2.6,
+     "h": 1.6,
+     "bg": "#ff4f6d",
+     "ink": "#ffffff",
+     "posts": false
     }
    ],
    "fx": [
@@ -1137,19 +1166,19 @@
    "cam": {
     "from": [
      0.0,
-     4.4,
-     5.0
+     5.2,
+     10.0
     ],
     "look": [
      0,
-     4,
-     -4
+     4.4,
+     -4.4
     ],
     "fov": 48,
     "to": [
      0.0,
-     4.2,
-     3.5999999999999996
+     5.0,
+     8.6
     ]
    },
    "sfx": [
@@ -1537,7 +1566,7 @@
     {
      "char": "pia",
      "pos": [
-      -0.6,
+      -1.6,
       1.2,
       -2.8
      ],
@@ -1547,7 +1576,7 @@
       "expr": "love"
      },
      "to": [
-      -0.6,
+      -1.6,
       1.2,
       -2.4
      ],
@@ -1594,7 +1623,11 @@
      "at": 1.8,
      "text": "\u266a wah wah waaah \u266a",
      "size": 30,
-     "on": "lily"
+     "pos": [
+      -1.6,
+      7.4,
+      -2.4
+     ]
     },
     {
      "type": "hearts",
@@ -1603,20 +1636,20 @@
    ],
    "cam": {
     "from": [
-     0.4,
-     4.6,
-     7.0
+     0.0,
+     4.8,
+     9.0
     ],
     "look": [
-     0.4,
+     0,
      4,
      -3
     ],
     "fov": 48,
     "to": [
-     0.4,
-     4.4,
-     6.0
+     0.0,
+     4.6,
+     8.0
     ]
    },
    "sfx": [
@@ -1632,7 +1665,7 @@
   },
   {
    "set": "stage",
-   "text": "So we danced. A sad trombone *duet.* And Brayden? His fireworks set off the sprinklers. Brayden's face? *Priceless.*",
+   "text": "So we danced. A sad trombone *duet.* And Brayden? His fanfare glitched. Into a *sad* *trombone.* Brayden's face? *Priceless.*",
    "actors": [
     {
      "char": "pia",
@@ -1678,7 +1711,7 @@
     {
      "char": "bully",
      "pos": [
-      3.6,
+      2.8,
       1.2,
       -4.4
      ],
@@ -1705,8 +1738,11 @@
    },
    "fx": [
     {
-     "type": "rain",
-     "at": 4.0
+     "type": "bubble",
+     "at": 5.0,
+     "text": "\u266a wah wah waaah \u266a",
+     "size": 30,
+     "on": "bray"
     },
     {
      "type": "hearts",
@@ -1738,14 +1774,19 @@
      0.8
     ],
     [
-     5.4,
+     5.0,
+     "sad",
+     1
+    ],
+    [
+     7.6,
      "boom",
      0.8
     ]
    ],
    "autoShots": false,
-   "vo": 5.71,
-   "dur": 6.03
+   "vo": 6.11,
+   "dur": 6.43
   }
  ]
 }

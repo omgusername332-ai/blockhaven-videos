@@ -68,3 +68,6 @@ Spawn a general-purpose agent that reads the story_src file + out/NNN/preview_s.
 3. One running visual gag in ~80% of shots, as a visible object (name tags, clock, ghost behind the hero), not only a HUD number.
 4. No black/white-out/back-of-head frames; dark scenes get a candle/torch; FX must not cover the face on the key beat; text props readable at phone size (<=3 lines, big).
 5. First 3 seconds state the weird premise as a first-person fact; every shot gives someone an action verb (carry, hold, throw, sneak, hug).
+
+## No z-fighting (owner request 2026-12-11)
+Engine now uses logarithmicDepthBuffer and camera near .25 / far 400. When placing props, never put two surfaces in the same plane: decals/signs/tags/windows sit >= 0.03 in front of the surface they are on, stacked boxes must not share faces, a prop on a table needs y = table top + half its height (+0.01). Check close-ups in dbg frames for flicker/striping before rendering; the reviewer agent should flag it too.

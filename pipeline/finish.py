@@ -5,8 +5,8 @@ st=json.load(open(f"{root}/stories/{name}.json"))
 def ts(t):h=int(t//3600);m=int(t%3600//60);s=t%60;return f"{h}:{m:02d}:{s:05.2f}"
 ass=["[Script Info]","ScriptType: v4.00+","PlayResX: 1080","PlayResY: 1920","","[V4+ Styles]",
 "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-"Style: W,Inter Display Black,118,&H004FFFE9,&H004FFFE9,&H00301217,&H00301217,-1,0,0,0,100,100,0,0,1,10,6,5,60,60,0,1",
-"Style: E,Inter Display Black,136,&H00FFFFFF,&H00FFFFFF,&H00301217,&H00301217,-1,0,0,0,100,100,0,0,1,11,7,5,60,60,0,1",
+"Style: W,Comic Neue,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1",
+"Style: E,Comic Neue,142,&H004AE1FF,&H004AE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,10,5,5,60,60,0,1",
 "","[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 acc=0;cuts=[]
 for sc in st["scenes"]:

@@ -3,6 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 npm i three@0.170.0 >/dev/null 2>&1
+mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null  # Comic Neue captions (v6 style)
 pip install -q kokoro-onnx soundfile numpy
 mkdir -p tts && cd tts
 for f in onnx/model_quantized.onnx voices/am_michael.bin voices/af_heart.bin voices/am_puck.bin voices/bm_george.bin voices/af_bella.bin voices/am_fenrir.bin; do

@@ -1,0 +1,3 @@
+{"title":"pfp","v":3,"scenes":[{"set":"street","text":"a b c","dur":3,"autoShots":false,"setOpts":{"ambient":false,"shops":["TOY SHOP","BAKERY","ARCADE","ICE CREAM","CAFE","BOOKS","PIZZA","FLOWERS","POST OFFICE"]},
+"actors":[{"char":"milo","pos":[0,0,1.5],"anim":"wave","face":{"expr":"happy"},"look":{"print":"BH","printColor":"#ffcd1f"}}],
+"cam":{"from":[0.2,5.0,6.4],"look":[0.25,4.15,1.5],"fov":42}}]}

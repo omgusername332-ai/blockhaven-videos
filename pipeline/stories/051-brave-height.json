@@ -114,7 +114,7 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
      "slot": 0
     }
    ],
@@ -142,7 +142,19 @@
       "shirt": "#3ecf6e"
      },
      "scaleTo": 1.1,
-     "scaleAt": 0.6
+     "scaleAt": 0.6,
+     "hold": {
+      "type": "box",
+      "w": 0.4,
+      "h": 0.3,
+      "d": 0.4,
+      "color": "#1d1630",
+      "off": [
+       0,
+       -2.2,
+       0.5
+      ]
+     }
     },
     {
      "char": "kid",
@@ -181,8 +193,8 @@
     {
      "type": "burst",
      "at": 2.6,
-     "x": 0.66,
-     "y": 0.4
+     "x": 0.82,
+     "y": 0.3
     }
    ],
    "cam": {
@@ -223,12 +235,15 @@
    "autoShots": false,
    "hud": [
     {
-     "text": "MY HEIGHT:",
+     "text": "HEIGHT:",
      "at": 0,
-     "bg": "#3a8bff",
-     "val": "3'1\"",
-     "slot": 0,
-     "carry": true
+     "bg": "#ff5fa2",
+     "val": "{n}\"",
+     "from": 48,
+     "to": 46,
+     "delay": 2.8,
+     "dur": 0.3,
+     "slot": 0
     }
    ],
    "vo": 3.978,
@@ -315,9 +330,8 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
-     "slot": 0,
-     "carry": true
+     "val": "37\"",
+     "slot": 0
     }
    ],
    "vo": 5.41,
@@ -383,7 +397,8 @@
       3.4,
       1.6
      ],
-     "color": "#ffcd1f"
+     "color": "#ff7ab0",
+     "s": 0.5
     }
    ],
    "fx": [
@@ -430,7 +445,11 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "{n}\"",
+     "from": 40,
+     "to": 37,
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0
     }
    ],
@@ -488,13 +507,13 @@
     {
      "type": "dog",
      "pos": [
-      0.6,
+      -2.6,
       0,
       -0.6
      ],
      "rot": [
       0,
-      -1.57,
+      0,
       0
      ],
      "color": "#8a6a4a",
@@ -541,7 +560,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -680,7 +701,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -695,11 +718,11 @@
     {
      "char": "bully",
      "pos": [
-      -0.5,
+      -0.9,
       0,
       0.6
      ],
-     "anim": "idle",
+     "anim": "hold",
      "ry": 0.6,
      "face": {
       "expr": "smug"
@@ -717,9 +740,9 @@
     {
      "char": "kid",
      "pos": [
-      0.9,
+      0.4,
       0,
-      0.9
+      1.0
      ],
      "anim": "sad",
      "face": {
@@ -755,19 +778,19 @@
    "cam": {
     "from": [
      0.2,
-     4.659999999999999,
-     14.120000000000001
+     5.779999999999999,
+     16.720000000000002
     ],
     "look": [
      0.2,
-     4.4,
+     5,
      0.6
     ],
     "fov": 50,
     "to": [
      0.2,
-     4.4,
-     12.82
+     5.5200000000000005,
+     15.42
     ]
    },
    "sfx": [
@@ -783,7 +806,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -862,6 +887,16 @@
       0,
       -1.4
      ]
+    },
+    {
+     "type": "bird",
+     "pos": [
+      2.2,
+      3.6,
+      0.6
+     ],
+     "color": "#e8e0c8",
+     "s": 0.4
     }
    ],
    "fx": [
@@ -917,7 +952,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -1034,7 +1071,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -1069,12 +1108,12 @@
      "pos": [
       -0.6,
       0,
-      3
+      1.2
      ],
      "anim": "idle",
-     "ry": 0.3,
+     "ry": 0.2,
      "face": {
-      "expr": "worried"
+      "expr": "shock"
      },
      "id": "tank",
      "scale": 1.75,
@@ -1091,7 +1130,7 @@
      "pos": [
       2.0,
       0,
-      3.6
+      2.0
      ],
      "anim": "scared",
      "ry": -0.4,
@@ -1139,11 +1178,10 @@
     "area": [
      -8,
      8,
-     -1,
-     1.6
+     -7,
+     -5
     ],
     "anim": "shock",
-    "ry": 3.14,
     "exprs": [
      "shock"
     ]
@@ -1190,7 +1228,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -1200,7 +1240,7 @@
   },
   {
    "set": "park",
-   "text": "Tank is scared of *heights.* And right there, in front of everyone, he started *shrinking.*",
+   "text": "Tank is scared of *heights.* And right there, in front of everyone, he started *shrinking.* Bro went from final boss to *NPC.*",
    "actors": [
     {
      "char": "bully",
@@ -1287,6 +1327,11 @@
      2.4,
      "sad",
      0.7
+    ],
+    [
+     5.8,
+     "boom",
+     0.8
     ]
    ],
    "autoShots": false,
@@ -1295,13 +1340,15 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
    ],
-   "vo": 3.651,
-   "dur": 3.97
+   "vo": 5.681,
+   "dur": 6.0
   },
   {
    "set": "park",
@@ -1389,7 +1436,9 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "3'1\"",
+     "val": "37\"",
+     "delay": 5.2,
+     "dur": 0.4,
      "slot": 0,
      "carry": true
     }
@@ -1568,7 +1617,9 @@
       "pants": "#3a8bff",
       "hat": "bucket",
       "hatColor": "#3ecf6e"
-     }
+     },
+     "scaleTo": 1.2,
+     "scaleAt": 4.8
     },
     {
      "char": "pia",
@@ -1614,6 +1665,12 @@
     }
    ],
    "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.75,
+     "on": "pip",
+     "r": 140
+    },
     {
      "type": "rain",
      "at": 0
@@ -1670,11 +1727,12 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "58\"",
-     "delay": 1.2,
-     "dur": 6,
-     "slot": 0,
-     "carry": true
+     "val": "{n}\"",
+     "from": 58,
+     "to": 76,
+     "delay": 4.6,
+     "dur": 1.4,
+     "slot": 0
     }
    ],
    "vo": 4.201,
@@ -1682,7 +1740,7 @@
   },
   {
    "set": "park",
-   "text": "When I climbed down, the whole town was staring. Because I was six foot *four.*",
+   "text": "When I climbed down, the whole town was staring. Because I was six foot *four.* Tank's face? *Priceless.*",
    "actors": [
     {
      "char": "kid",
@@ -1769,25 +1827,25 @@
    "fx": [
     {
      "type": "confetti",
-     "at": 1.4
+     "at": 2.4
     }
    ],
    "cam": {
     "from": [
      0.2,
-     5.779999999999999,
-     18.020000000000003
+     6.640000000000001,
+     19.320000000000004
     ],
     "look": [
      0.2,
-     5,
+     5.6,
      0.6
     ],
     "fov": 52,
     "to": [
      0.2,
-     5.5200000000000005,
-     15.940000000000001
+     6.12,
+     17.240000000000002
     ]
    },
    "sfx": [
@@ -1808,12 +1866,12 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "6'4\"",
+     "val": "76\"",
      "slot": 0
     }
    ],
-   "vo": 3.422,
-   "dur": 3.74
+   "vo": 4.709,
+   "dur": 5.03
   },
   {
    "set": "park",
@@ -1898,7 +1956,7 @@
      "text": "MY HEIGHT:",
      "at": 0,
      "bg": "#3a8bff",
-     "val": "6'4\"",
+     "val": "76\"",
      "slot": 0,
      "carry": true
     }
@@ -1908,7 +1966,7 @@
   },
   {
    "set": "room",
-   "text": "Being tall is great. Except Mom still makes me eat *broccoli.* Which I'm also scared of. Minus one *inch.*",
+   "text": "Being tall is great. Except Mom still makes me eat *broccoli.* Which I'm also scared of. Minus one *inch.* Bro got nerfed by a *vegetable.*",
    "actors": [
     {
      "char": "kid",
@@ -1938,9 +1996,9 @@
     {
      "char": "mom",
      "pos": [
-      -1.8,
+      -1.2,
       0,
-      0.4
+      0.2
      ],
      "anim": "hold",
      "ry": 0.5,
@@ -1970,20 +2028,20 @@
    },
    "cam": {
     "from": [
-     0.0,
+     -0.2,
      5.640000000000001,
-     15.42
+     16.720000000000002
     ],
     "look": [
-     0,
+     -0.2,
      4.6,
      0.6
     ],
     "fov": 50,
     "to": [
-     0.0,
+     -0.2,
      5.380000000000001,
-     14.120000000000001
+     15.42
     ]
    },
    "sfx": [
@@ -2007,8 +2065,8 @@
      "slot": 0
     }
    ],
-   "vo": 5.071,
-   "dur": 5.39
+   "vo": 6.617,
+   "dur": 6.94
   }
  ]
 }

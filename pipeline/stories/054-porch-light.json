@@ -1,0 +1,1912 @@
+{
+ "title": "The Darkest House on the Street",
+ "mood": "warm",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In this town, every porch light glows as bright as the people inside are *loved.* And one house on my street... is almost *dark.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      3
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": false,
+    "ambient": false
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      -10.6,
+      3.4,
+      -5.2
+     ],
+     "color": "#ffe066",
+     "light": true,
+     "scale": 5.0
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.4,
+      3.4,
+      -5.2
+     ],
+     "color": "#4a4438",
+     "light": false,
+     "scale": 2.2
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      13.4,
+      3.4,
+      -5.2
+     ],
+     "color": "#ffe066",
+     "light": true,
+     "scale": 4.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     11,
+     5,
+     13
+    ],
+    "look": [
+     12,
+     4.2,
+     -5
+    ],
+    "fov": 50,
+    "to": [
+     0.4,
+     5,
+     13
+    ],
+    "lookTo": [
+     0,
+     4.2,
+     -5
+    ]
+   },
+   "sfx": [
+    [
+     7.0,
+     "boom",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "2%",
+     "slot": 0
+    }
+   ],
+   "vo": 6.348,
+   "dur": 6.67
+  },
+  {
+   "set": "street",
+   "text": "The bakery's light? *Blinding.* Grandma Rose? You need *sunglasses.* Even the dog park glows.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "shirt": "#ffffff",
+      "hat": "top",
+      "hatColor": "#ffffff"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.2,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "goggles": true,
+      "shirt": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      5,
+      -5.2
+     ],
+     "color": "#ffe066",
+     "light": true,
+     "scale": 6.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 0.2,
+     "pos": [
+      0,
+      5,
+      -5.2
+     ],
+     "r": 160
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.779999999999999,
+     14.3
+    ],
+    "look": [
+     0.6,
+     4,
+     0
+    ],
+    "fov": 50,
+    "to": [
+     0.6,
+     4.5200000000000005,
+     13.0
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "ding",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "2%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.81,
+   "dur": 5.13
+  },
+  {
+   "set": "room",
+   "text": "I'm Nina. And I believed *everything* people said about Mr. Hollis. That he eats *gravel.* That he hasn't smiled since nineteen *eighty.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.4,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.2,
+      0,
+      0.2
+     ],
+     "anim": "talk",
+     "ry": 0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "look": {
+      "shirt": "#7a4cff"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.8,
+      0,
+      -0.2
+     ],
+     "anim": "scared",
+     "ry": -0.6,
+     "face": {
+      "expr": "scared"
+     },
+     "look": {
+      "shirt": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "WINTER LIGHTS FESTIVAL"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": [
+      -2.2,
+      7,
+      0.2
+     ],
+     "text": "He eats GRAVEL.",
+     "size": 30
+    }
+   ],
+   "cam": {
+    "from": [
+     0.3,
+     4.640000000000001,
+     14.18
+    ],
+    "look": [
+     0.3,
+     3.6,
+     0.4
+    ],
+    "fov": 50,
+    "to": [
+     0.3,
+     4.38,
+     12.88
+    ]
+   },
+   "sfx": [
+    [
+     5.4,
+     "gasp",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "2%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.301,
+   "dur": 6.62
+  },
+  {
+   "set": "room",
+   "text": "And then there's Kayleigh. Her porch light is so bright, planes *land* on it. She has two million followers. She says Hollis is *creepy.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "anim": "hold",
+     "ry": 0.3,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "kay",
+     "scale": 0.9,
+     "look": {
+      "hairType": "long",
+      "hair": "#f0c040",
+      "shirt": "#ff5fa2",
+      "stripe": "#ffffff",
+      "pants": "#ffffff"
+     },
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.0,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "WINTER LIGHTS FESTIVAL"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.3,
+     "on": "kay",
+     "r": 150
+    }
+   ],
+   "cards": [
+    {
+     "text": "KAYLEIGH",
+     "at": 0.2,
+     "dur": 1.6,
+     "sub": "LIGHT: 100%",
+     "color": "#ff5fa2",
+     "y": 0.12
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.640000000000001,
+     13.340000000000002
+    ],
+    "look": [
+     0.6,
+     3.6,
+     0.6
+    ],
+    "fov": 50,
+    "to": [
+     0.6,
+     4.38,
+     12.040000000000001
+    ]
+   },
+   "sfx": [
+    [
+     2.6,
+     "fanfare",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "2%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.176,
+   "dur": 6.5
+  },
+  {
+   "set": "street",
+   "text": "Kayleigh dared me. Knock on the haunted house. Or you're *cringe* forever. So I knocked.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -2.4,
+      0,
+      1.6
+     ],
+     "anim": "point",
+     "ry": 0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "kay",
+     "scale": 0.9,
+     "look": {
+      "hairType": "long",
+      "hair": "#f0c040",
+      "shirt": "#ff5fa2",
+      "stripe": "#ffffff",
+      "pants": "#ffffff"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.6,
+      0,
+      -3.4
+     ],
+     "anim": "idle",
+     "ry": 2.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": false,
+    "ambient": false
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      4.2,
+      -5.6
+     ],
+     "color": "#4a4438",
+     "light": false,
+     "scale": 2.2
+    },
+    {
+     "type": "door",
+     "pos": [
+      0,
+      2.2,
+      -5.9
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     2.4,
+     5.0,
+     9.0
+    ],
+    "look": [
+     -0.4,
+     3.6,
+     -3
+    ],
+    "fov": 52,
+    "to": [
+     2.2,
+     4.8,
+     8.0
+    ]
+   },
+   "sfx": [
+    [
+     5.6,
+     "crunch",
+     0.9
+    ],
+    [
+     6.0,
+     "crunch",
+     0.9
+    ],
+    [
+     6.4,
+     "crunch",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Kayleigh dared me."
+    ],
+    [
+     "af_nicole",
+     "Knock on the haunted house. Or you're *cringe* forever."
+    ],
+    [
+     null,
+     "So I knocked."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "2%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.373,
+   "dur": 5.69
+  },
+  {
+   "set": "street",
+   "text": "The door creaked open. Mr. Hollis looked at me. And said, Are you... selling cookies? I panicked. I said *yes.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -4.2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.2,
+      0,
+      -1.2
+     ],
+     "anim": "idle",
+     "ry": -2.2,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": false,
+    "ambient": false
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      -1.3,
+      2.2,
+      -5.4
+     ],
+     "rot": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.2,
+      4.2,
+      -5.6
+     ],
+     "color": "#4a4438",
+     "light": false,
+     "scale": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -1.2,
+     4.6,
+     4.6000000000000005
+    ],
+    "look": [
+     0.2,
+     4,
+     -4.2
+    ],
+    "fov": 50,
+    "to": [
+     -1.0,
+     4.4,
+     3.8
+    ]
+   },
+   "sfx": [
+    [
+     7.8,
+     "boom",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "The door creaked open. Mr. Hollis looked at me. And said,"
+    ],
+    [
+     "bm_lewis",
+     "Are you... selling cookies?"
+    ],
+    [
+     null,
+     "I panicked. I said *yes.*"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "2%",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.861,
+   "dur": 6.18
+  },
+  {
+   "set": "room",
+   "text": "I didn't have cookies. So he made *us* some. He was terrible at it. We ate them *anyway.* His light went up. To *five* percent.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1,
+      0,
+      0.6
+     ],
+     "anim": "hold",
+     "ry": 0.4,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     },
+     "hold": {
+      "type": "cake",
+      "scale": 0.45,
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "ry": -0.5,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#c8a888",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "sofa": "#6a4a3a"
+   },
+   "props": [
+    {
+     "type": "candle",
+     "pos": [
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     4.640000000000001,
+     12.82
+    ],
+    "look": [
+     0.2,
+     3.6,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     4.38,
+     11.520000000000001
+    ]
+   },
+   "sfx": [
+    [
+     4.4,
+     "crunch",
+     0.5
+    ],
+    [
+     8.2,
+     "ding",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "{n}%",
+     "from": 2,
+     "to": 5,
+     "delay": 7.6,
+     "dur": 1,
+     "slot": 0
+    }
+   ],
+   "vo": 5.676,
+   "dur": 6.0
+  },
+  {
+   "set": "room",
+   "text": "So I came back. Every day. He taught me chess. He *cheats* at chess. He showed me photos. Of a wife. Of a dog. Of a *quiet* house.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.2,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "ry": -0.5,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#c8a888",
+    "furniture": [
+     "lamp",
+     "frames",
+     "clock",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0,
+      0.8
+     ]
+    },
+    {
+     "type": "photo",
+     "pos": [
+      0,
+      5.4,
+      -5.86
+     ],
+     "scale": 1.3
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.8999999999999995,
+     13.520000000000001
+    ],
+    "look": [
+     0,
+     3.6,
+     0
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     4.640000000000001,
+     12.22
+    ]
+   },
+   "sfx": [
+    [
+     3.0,
+     "pop",
+     0.5
+    ],
+    [
+     8.6,
+     "sad",
+     0.3
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "{n}%",
+     "from": 5,
+     "to": 14,
+     "delay": 1,
+     "dur": 6,
+     "slot": 0
+    },
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "{n}",
+     "from": 1,
+     "to": 12,
+     "delay": 1,
+     "dur": 6,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.434,
+   "dur": 6.75
+  },
+  {
+   "set": "room",
+   "text": "Then I found a box in his garage. Forty years of notebooks. Every page, an address. And one word. *Shoveled.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.4,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     },
+     "hold": {
+      "type": "sign",
+      "lines": [
+       "12 MAPLE ST",
+       "SHOVELED",
+       "1986"
+      ],
+      "w": 1.6,
+      "h": 1.3,
+      "lift": 0,
+      "posts": false,
+      "bg": "#fff6dc",
+      "off": [
+       0,
+       -2.3,
+       0.7
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a8a9a",
+    "furniture": [
+     "shelf"
+    ]
+   },
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -1.8,
+      0.5,
+      0.8
+     ],
+     "w": 1.6,
+     "h": 1,
+     "d": 1.2
+    },
+    {
+     "type": "book",
+     "pos": [
+      -1.8,
+      1.15,
+      0.8
+     ],
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 8.3,
+     "dur": 0.6
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.38,
+     11.4
+    ],
+    "look": [
+     0,
+     3.6,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.12,
+     10.1
+    ]
+   },
+   "sfx": [
+    [
+     8.4,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "14%",
+     "delay": 1,
+     "dur": 6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.521,
+   "dur": 5.84
+  },
+  {
+   "set": "street",
+   "text": "Every snowy morning for forty years, someone shoveled the whole street before anyone woke up. Nobody knew who. It was *him.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0.6,
+      0,
+      1
+     ],
+     "anim": "carry",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     },
+     "hold": {
+      "type": "box",
+      "w": 0.25,
+      "h": 2.6,
+      "d": 0.25,
+      "color": "#6b4a2a",
+      "off": [
+       0,
+       -2.4,
+       0.9
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "snowman",
+     "pos": [
+      -2.6,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 7.4,
+     "on": "hollis",
+     "r": 130
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     4.44,
+     12.82
+    ],
+    "look": [
+     0.2,
+     3.4,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     4.18,
+     11.520000000000001
+    ]
+   },
+   "sfx": [
+    [
+     7.6,
+     "bong",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "14%",
+     "delay": 1,
+     "dur": 6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.907,
+   "dur": 6.23
+  },
+  {
+   "set": "room",
+   "text": "So I did the one thing Kayleigh does best. I *posted.* One photo. One notebook. Forty years. The caption: he never told anyone.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     },
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug"
+    ],
+    "blanket": "#ff7a1f"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      1.6,
+      0,
+      2.2
+     ],
+     "lines": [
+      "NEW POST",
+      "HE NEVER",
+      "TOLD ANYONE."
+     ],
+     "lift": 3,
+     "w": 1.5,
+     "h": 1.9,
+     "posts": false,
+     "bg": "#1d1630",
+     "ink": "#7fffb0",
+     "border": "#555566"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.38,
+     12.18
+    ],
+    "look": [
+     0.4,
+     3.6,
+     1
+    ],
+    "fov": 48,
+    "to": [
+     0.4,
+     4.12,
+     10.879999999999999
+    ]
+   },
+   "sfx": [
+    [
+     2.6,
+     "pop",
+     0.7
+    ],
+    [
+     8.4,
+     "ding",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "14%",
+     "delay": 1,
+     "dur": 6,
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "LIKES:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 0,
+     "to": 48000,
+     "delay": 6,
+     "dur": 3,
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.598,
+   "dur": 6.92
+  },
+  {
+   "set": "street",
+   "text": "Festival night, the whole street showed up at his door. Every house he'd ever shoveled. Hundreds of people. *Knocking.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -4.2
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.2,
+      0,
+      -1.6
+     ],
+     "anim": "cheer",
+     "ry": -2.4,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": false,
+    "ambient": false
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      -1.3,
+      2.2,
+      -5.4
+     ],
+     "rot": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.4,
+      4.2,
+      -5.6
+     ],
+     "color": "#ffe066",
+     "light": true,
+     "scale": 2.2
+    }
+   ],
+   "crowds": [
+    {
+     "n": 8,
+     "area": [
+      -8,
+      -2.2,
+      -1.5,
+      3
+     ],
+     "anim": "wave",
+     "ry": 2.6,
+     "exprs": [
+      "joy",
+      "love"
+     ]
+    },
+    {
+     "n": 8,
+     "area": [
+      2.6,
+      8,
+      -1.5,
+      3
+     ],
+     "anim": "wave",
+     "ry": -2.6,
+     "exprs": [
+      "joy",
+      "love"
+     ],
+     "seed": 3
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     11.0,
+     15.999999999999998
+    ],
+    "look": [
+     0,
+     4,
+     -4.4
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     10.0,
+     14.6
+    ]
+   },
+   "sfx": [
+    [
+     1.0,
+     "cheer",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "{n}%",
+     "from": 14,
+     "to": 60,
+     "delay": 2,
+     "dur": 5,
+     "slot": 0
+    }
+   ],
+   "vo": 5.504,
+   "dur": 5.82
+  },
+  {
+   "set": "street",
+   "text": "And his porch light went up. And *up.* Until it was the brightest light on the street. Planes could land on *it* now.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "cry",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.8,
+      0,
+      -1.4
+     ],
+     "anim": "hug",
+     "ry": -1.0,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": false,
+    "ambient": false
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      1.4,
+      4.6,
+      -5.6
+     ],
+     "color": "#ffe066",
+     "light": true,
+     "scale": 8.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 1.2,
+     "pos": [
+      1.4,
+      4.6,
+      -5.6
+     ],
+     "r": 170
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     5.0,
+     7.0
+    ],
+    "look": [
+     0.6,
+     4.4,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     0.4,
+     4.8,
+     6.0
+    ]
+   },
+   "sfx": [
+    [
+     3.2,
+     "bong",
+     0.8
+    ],
+    [
+     3.6,
+     "cheer",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "{n}%",
+     "from": 60,
+     "to": 100,
+     "delay": 0.4,
+     "dur": 3,
+     "slot": 0
+    }
+   ],
+   "vo": 5.236,
+   "dur": 5.56
+  },
+  {
+   "set": "street",
+   "text": "And Kayleigh's light? It *flickered.* Turns out two million followers... were *bots.* Kayleigh's light? Four-oh-four. Not found.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "kay",
+     "scale": 0.9,
+     "look": {
+      "hairType": "long",
+      "hair": "#f0c040",
+      "shirt": "#ff5fa2",
+      "stripe": "#ffffff",
+      "pants": "#ffffff"
+     },
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "theme": "snow",
+    "shops": false,
+    "ambient": false
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      1.6,
+      4.2,
+      -3
+     ],
+     "color": "#4a4438",
+     "light": false,
+     "scale": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 1.6,
+     "dur": 0.8
+    },
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.640000000000001,
+     12.88
+    ],
+    "look": [
+     0.4,
+     3.6,
+     0.4
+    ],
+    "fov": 48,
+    "to": [
+     0.4,
+     4.38,
+     11.58
+    ]
+   },
+   "sfx": [
+    [
+     1.6,
+     "scratch",
+     0.8
+    ],
+    [
+     7.6,
+     "sad",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "100%",
+     "delay": 0.4,
+     "dur": 3,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.575,
+   "dur": 5.89
+  },
+  {
+   "set": "street",
+   "text": "Now every snowy morning, the street is already shoveled. By *two* people. He still cheats at chess. Bro was the main character the *whole* time.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "carry",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "hollis",
+     "look": {
+      "shirt": "#5a6a8a",
+      "hat": "beanie",
+      "hatColor": "#8a3a3a"
+     },
+     "hold": {
+      "type": "box",
+      "w": 0.25,
+      "h": 2.6,
+      "d": 0.25,
+      "color": "#6b4a2a",
+      "off": [
+       0,
+       -2.4,
+       0.9
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1.2
+     ],
+     "anim": "carry",
+     "ry": -0.4,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "nina",
+     "look": {
+      "hairType": "buns",
+      "hair": "#1f1a1a",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "scarf": "#3ecf6e"
+     },
+     "hold": {
+      "type": "box",
+      "w": 0.25,
+      "h": 2.2,
+      "d": 0.25,
+      "color": "#3a8bff",
+      "off": [
+       0,
+       -2.3,
+       0.8
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow",
+    "shops": false
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      4.6,
+      -5.6
+     ],
+     "color": "#ffe066",
+     "light": true,
+     "scale": 7.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    },
+    {
+     "type": "hearts",
+     "at": 8.0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     4.640000000000001,
+     13.340000000000002
+    ],
+    "look": [
+     0.2,
+     3.6,
+     0.6
+    ],
+    "fov": 50,
+    "to": [
+     0.2,
+     4.38,
+     12.040000000000001
+    ]
+   },
+   "sfx": [
+    [
+     9.4,
+     "ding",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MR. HOLLIS'S LIGHT:",
+     "at": 0,
+     "bg": "#c08a20",
+     "val": "100%",
+     "slot": 0
+    }
+   ],
+   "vo": 6.764,
+   "dur": 7.08
+  }
+ ]
+}

@@ -59,6 +59,44 @@ if voice.any():
     env=np.convolve(np.abs(voice),np.ones(4410)/4410,'same');duck=1-0.6*np.clip(env*12,0,1)
     mus=mus*0.45*duck+voice*0.95
     mus=mus/max(1,np.abs(mus).max()/0.97)
+# ---- meme sound effects: scene 'sfx': [[t, name, vol], ...] (t in seconds from scene start, or 'end')
+def SFX(name):
+    r=np.random.default_rng(7);L=lambda d:np.arange(int(SR*d))/SR
+    if name=='boom':   # deep "vine boom" style hit
+        tt=L(1.3);f0=72*np.exp(-tt*1.2)+38;x=np.sin(2*np.pi*np.cumsum(f0)/SR)*np.exp(-tt*2.6);x+=.5*np.sin(2*np.pi*np.cumsum(f0*2.01)/SR)*np.exp(-tt*5);return np.tanh(x*2.2)*.75
+    if name=='bong':   # big bell
+        tt=L(2.6);return sum(a*np.sin(2*np.pi*f*tt)*np.exp(-tt*d) for f,a,d in [(392,.5,1.1),(784,.3,1.6),(1047,.22,2.2),(1569,.12,3),(196,.25,.9)])*.8
+    if name=='ding':
+        tt=L(1.0);return (np.sin(2*np.pi*1568*tt)+.4*np.sin(2*np.pi*3136*tt))*np.exp(-tt*5)*.45
+    if name=='pop':
+        tt=L(.12);return np.sin(2*np.pi*(900-5000*tt)*tt)*np.exp(-tt*40)*.6
+    if name=='whoosh':
+        n=int(SR*.5);x=np.convolve(r.standard_normal(n),np.ones(8)/8,'same');return x*np.sin(np.linspace(0,np.pi,n))**2*.5
+    if name=='slash':
+        n=int(SR*.28);x=r.standard_normal(n);x=x-np.convolve(x,np.ones(3)/3,'same');return x*np.sin(np.linspace(0,np.pi,n))**3*.6
+    if name=='scratch':  # record scratch
+        tt=L(.5);x=r.standard_normal(len(tt))*np.sin(2*np.pi*(14+30*tt)*tt);x=np.convolve(x,np.ones(5)/5,'same');return x*np.exp(-tt*3)*.6
+    if name=='sad':      # wah-wah-wah-waaah trombone
+        out=[]
+        for i,(f,d) in enumerate([(311,.38),(294,.38),(277,.38),(262,1.1)]):
+            tt=L(d);vib=1+.012*np.sin(2*np.pi*6*tt)*(i==3);x=sum(np.sin(2*np.pi*f*k*vib*tt)/k for k in range(1,6));out.append(x*np.minimum(1,tt*20)*np.minimum(1,(d-tt)*8)*.22)
+        return np.concatenate(out)
+    if name=='crunch':
+        n=int(SR*.35);x=r.standard_normal(n)*(r.random(n)>.7);return np.convolve(x,np.ones(4)/4,'same')*np.exp(-np.arange(n)/SR*9)*.9
+    if name=='cheer':    # crowd roar
+        n=int(SR*2.2);x=np.convolve(r.standard_normal(n),np.ones(30)/30,'same')*6;env=np.minimum(1,np.arange(n)/SR*4)*np.exp(-np.arange(n)/SR*.9);return x*env*.5
+    if name=='gasp':
+        n=int(SR*.6);x=np.convolve(r.standard_normal(n),np.ones(14)/14,'same')*3;return x*np.sin(np.linspace(0,np.pi,n))*.35
+    return np.zeros(10)
+acc3=0
+for sc in st['scenes']:
+    for e in sc.get('sfx',[]):
+        tt=e[0];nm=e[1];vol=e[2] if len(e)>2 else 1
+        tt=sc['dur']-.3 if tt=='end' else tt
+        x=SFX(nm);x=x/max(1e-6,np.abs(x).max())*0.7*vol;s0=int((acc3+tt)*SR)
+        if 0<=s0<N: x=x[:N-s0];mus[s0:s0+len(x)]+=x
+    acc3+=sc['dur']
+mus=mus/max(1,np.abs(mus).max()/0.97)
 fade=int(.6*SR);mus[-fade:]*=np.linspace(1,0,fade)
 pcm=(mus*32767).astype(np.int16)
 with wave.open(f"{out}/music.wav","wb") as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(pcm.tobytes())

@@ -1,0 +1,3079 @@
+{
+ "title": "Minus 49,999 Aura",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.24,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In this town, everyone has an *aura* score floating over their head. Mine is minus forty-seven *thousand.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "me",
+     "animAt": [
+      [
+       2.4,
+       "facepalm",
+       {
+        "expr": "worried"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -47000
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -3.2,
+      0,
+      0.2
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "smile"
+     },
+     "to": [
+      -1.6,
+      0,
+      0.2
+     ],
+     "aura": 12400
+    },
+    {
+     "char": "dad",
+     "pos": [
+      3.4,
+      0,
+      -0.4
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "aura": 8800
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "morning"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 2.8,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     5.2,
+     15
+    ],
+    "look": [
+     0,
+     4.6,
+     0
+    ],
+    "fov": 44,
+    "to": [
+     0.3,
+     5.4,
+     9.5
+    ]
+   },
+   "autoShots": false,
+   "sfx": [
+    [
+     2.9,
+     "boom",
+     0.8
+    ]
+   ],
+   "vo": 5.165,
+   "dur": 5.48
+  },
+  {
+   "set": "street",
+   "text": "Hold the door for a grandma? Plus five hundred. Trip on the stairs? Minus two thousand.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.6,
+      0,
+      0.4
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "joy"
+     },
+     "to": [
+      0.4,
+      0,
+      0.4
+     ],
+     "aura": 500,
+     "auraTo": 1000,
+     "auraAt": [
+      0.05,
+      0.3
+     ]
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3.6,
+      0,
+      -1.6
+     ],
+     "anim": "hold",
+     "ry": 0.8,
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#3a8bff"
+     },
+     "aura": 300
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.8,
+      0,
+      -1.2
+     ],
+     "anim": "idle",
+     "ry": -0.3,
+     "face": {
+      "expr": "shock"
+     },
+     "animAt": [
+      [
+       1.9,
+       "sleep",
+       {
+        "expr": "dizzy"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#7a4cff"
+     },
+     "aura": 1200,
+     "auraTo": -800,
+     "auraAt": [
+      0.6,
+      0.8
+     ]
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -0.4,
+       5.4,
+       12
+      ],
+      "look": [
+       -0.4,
+       4,
+       0
+      ],
+      "fov": 42,
+      "to": [
+       0.2,
+       5.2,
+       11
+      ]
+     }
+    },
+    {
+     "at": 0.52,
+     "cam": {
+      "from": [
+       4.6,
+       4.6,
+       8.4
+      ],
+      "look": [
+       2.8,
+       1.6,
+       -1.2
+      ],
+      "fov": 44,
+      "to": [
+       4.2,
+       4.4,
+       7.6
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     0.6,
+     "ding",
+     0.7
+    ],
+    [
+     2.2,
+     "crunch",
+     0.8
+    ]
+   ],
+   "vo": 4.116,
+   "dur": 4.44
+  },
+  {
+   "set": "room",
+   "text": "Say you too when the waiter says enjoy your meal? *Minus* *five* *thousand.* Wave back at someone who wasn't waving at you? Ten thousand. Gone.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "anim": "wave",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "animAt": [
+      [
+       2.6,
+       "idle",
+       {
+        "expr": "worried"
+       }
+      ],
+      [
+       3.8,
+       "wave",
+       {
+        "expr": "happy"
+       }
+      ],
+      [
+       5.2,
+       "facepalm",
+       {
+        "expr": "sad"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#22b8a8"
+     },
+     "aura": 2000,
+     "auraTo": -8000,
+     "auraAt": [
+      0.55,
+      0.85
+     ]
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      2,
+      0,
+      -0.6
+     ],
+     "anim": "hold",
+     "ry": -0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "aura": 3000,
+     "hold": {
+      "type": "cake",
+      "scale": 0.45,
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#f0e0b0",
+    "furniture": [
+     "counter",
+     "clock",
+     "frames",
+     "plant"
+    ],
+    "counterZ": -4
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.05,
+     "pos": [
+      2,
+      7.4,
+      -0.6
+     ],
+     "text": "Enjoy your meal!",
+     "size": 32
+    },
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "pos": [
+      -1.4,
+      7.4,
+      0.4
+     ],
+     "text": "You too!",
+     "size": 32
+    }
+   ],
+   "sfx": [
+    [
+     1.7,
+     "pop",
+     0.6
+    ],
+    [
+     4.8,
+     "sad",
+     0.55
+    ]
+   ],
+   "vo": 6.322,
+   "dur": 6.64
+  },
+  {
+   "set": "room",
+   "text": "I'm Nico. In second grade, I called my teacher *Mom.* In front of everyone. Minus ten thousand. It's been downhill ever since.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.6,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "happy"
+     },
+     "id": "me",
+     "animAt": [
+      [
+       2.4,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "scale": 0.8,
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": null,
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": 0,
+     "auraTo": -10000,
+     "auraAt": [
+      0.32,
+      0.5
+     ]
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      -2.4,
+      0,
+      -1.2
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     },
+     "aura": 4000
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffe7a8",
+    "furniture": [
+     "board",
+     "clock"
+    ],
+    "boardText": "2nd GRADE"
+   },
+   "crowd": {
+    "n": 8,
+    "area": [
+     -6,
+     6,
+     2.6,
+     5.4
+    ],
+    "anim": "laugh",
+    "ry": 3.14,
+    "exprs": [
+     "laughcry",
+     "laugh"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "on": "me",
+     "text": "Thanks, Mom!",
+     "size": 34
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(255,200,120,.12)"
+    }
+   ],
+   "cards": [
+    {
+     "text": "2ND GRADE",
+     "at": 0,
+     "dur": 1.2,
+     "y": 0.14
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.6,
+     10.4
+    ],
+    "look": [
+     -0.6,
+     3.4,
+     -0.4
+    ],
+    "fov": 46,
+    "to": [
+     0.5,
+     4.4,
+     9.2
+    ]
+   },
+   "sfx": [
+    [
+     2.3,
+     "scratch",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vo": 6.087,
+   "dur": 6.41
+  },
+  {
+   "set": "street",
+   "text": "My problem? I try *way* too hard. Sunglasses at night? Minus three thousand. I walked into a pole.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      0.9,
+      0,
+      1
+     ],
+     "id": "me",
+     "animAt": [
+      [
+       2.7,
+       "sleep",
+       {
+        "expr": "dizzy"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff",
+      "goggles": true
+     },
+     "aura": -44000,
+     "auraTo": -47000,
+     "auraAt": [
+      0.6,
+      0.75
+     ]
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "night"
+   },
+   "fx": [
+    {
+     "type": "ring",
+     "at": 2.6,
+     "dur": 0.8,
+     "x": 0.5,
+     "y": 0.5,
+     "color": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     2.8,
+     4.4,
+     9.6
+    ],
+    "look": [
+     -0.2,
+     3.4,
+     0.8
+    ],
+    "fov": 46,
+    "to": [
+     2.4,
+     4.2,
+     9
+    ]
+   },
+   "sfx": [
+    [
+     2.6,
+     "crunch",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.968,
+   "dur": 5.29
+  },
+  {
+   "set": "room",
+   "text": "And then there's Chad. Aura: one *million.* Chad doesn't even try. He just leans on stuff and the wind blows his hair.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.6,
+      0,
+      -3.6
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1000000
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0,
+      0.4
+     ],
+     "anim": "cheer",
+     "ry": -0.9,
+     "face": {
+      "expr": "love"
+     },
+     "look": {
+      "shirt": "#ff5fa2",
+      "hairType": "ponytail"
+     },
+     "aura": 900
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.6,
+      0,
+      -1.4
+     ],
+     "anim": "shock",
+     "ry": -0.9,
+     "face": {
+      "expr": "star"
+     },
+     "aura": 1500
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4.6,
+      0,
+      2.6
+     ],
+     "anim": "idle",
+     "ry": -1.2,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -47000
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "AURA WEEK!"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 1.2,
+     "on": "chad",
+     "r": 150
+    },
+    {
+     "type": "speed",
+     "at": 2.6,
+     "dur": 1.2,
+     "dir": "h"
+    }
+   ],
+   "cards": [
+    {
+     "text": "CHAD",
+     "at": 0.2,
+     "dur": 1.6,
+     "sub": "AURA FARMER",
+     "color": "#ffd23a",
+     "y": 0.14
+    }
+   ],
+   "sfx": [
+    [
+     3.0,
+     "whoosh",
+     0.7
+    ]
+   ],
+   "vo": 5.293,
+   "dur": 5.61
+  },
+  {
+   "set": "street",
+   "text": "But here's the scary part. Hit minus *fifty* *thousand,* and you become an NPC. Forever.",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      -2,
+      0,
+      0.6
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "blank"
+     },
+     "to": [
+      1.6,
+      0,
+      0.6
+     ],
+     "look": {
+      "shirt": "#9aa0b4",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0"
+     },
+     "aura": "NPC",
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.6,
+      0,
+      -0.6
+     ],
+     "anim": "walk",
+     "ry": -1.57,
+     "face": {
+      "expr": "blank"
+     },
+     "to": [
+      -1,
+      0,
+      -0.6
+     ],
+     "look": {
+      "shirt": "#a8a8b8",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0"
+     },
+     "aura": "NPC",
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -4.6,
+      0,
+      -1.6
+     ],
+     "anim": "idle",
+     "ry": 0.2,
+     "face": {
+      "expr": "blank"
+     },
+     "look": {
+      "shirt": "#9aa0b4",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0"
+     },
+     "aura": "NPC",
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "dusk"
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(80,80,120,.25)"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     12
+    ],
+    "look": [
+     0,
+     3.6,
+     0
+    ],
+    "fov": 44,
+    "to": [
+     0,
+     4.6,
+     10.4
+    ]
+   },
+   "sfx": [
+    [
+     2.2,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.379,
+   "dur": 4.7
+  },
+  {
+   "set": "street",
+   "text": "They walk in circles all day, saying the same thing. Nice weather. Nice weather. That was Mr. Dale. He told one bad joke at a *funeral.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "blank"
+     },
+     "to": [
+      1.8,
+      0,
+      1
+     ],
+     "look": {
+      "shirt": "#9aa0b4",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0",
+      "hairType": "bald"
+     },
+     "aura": "NPC",
+     "keep": true
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      1.4
+     ],
+     "anim": "scared",
+     "ry": 0.9,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -47000
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "dusk"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "pos": [
+      0.9,
+      7.3,
+      1
+     ],
+     "text": "Nice weather.",
+     "size": 34
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(80,80,120,.2)"
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     4.8,
+     9
+    ],
+    "look": [
+     -0.6,
+     3.8,
+     1.2
+    ],
+    "fov": 44,
+    "to": [
+     -0.8,
+     4.6,
+     8
+    ]
+   },
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "They walk in circles all day, saying the same thing."
+    ],
+    [
+     "am_onyx",
+     "Nice weather."
+    ],
+    [
+     "am_onyx",
+     "Nice weather."
+    ],
+    [
+     null,
+     "That was Mr. Dale. He told one bad joke at a *funeral.*"
+    ]
+   ],
+   "vo": 7.123,
+   "dur": 7.44
+  },
+  {
+   "set": "room",
+   "text": "So I made a plan. Seven days. Get my aura positive before Founders Day. Step one: a skateboard trick.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "think",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -47000
+    },
+    {
+     "char": "pia",
+     "pos": [
+      -2.8,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "pia",
+     "aura": 0,
+     "hold": {
+      "type": "cup",
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "bed",
+     "desk",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#ff7a1f"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      2.8,
+      0,
+      -5.4
+     ],
+     "lines": [
+      "AURA PLAN",
+      "DAY 1 / 7",
+      "1. SKATEBOARD"
+     ],
+     "lift": 3.2,
+     "w": 3.2,
+     "h": 2.2,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "1/7",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.362,
+   "dur": 5.68
+  },
+  {
+   "set": "park",
+   "text": "I landed it. On my *face.* Minus fifteen hundred.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      0.6
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "shock"
+     },
+     "to": [
+      1.6,
+      0.4,
+      0.6
+     ],
+     "id": "me",
+     "animAt": [
+      [
+       1.3,
+       "sleep",
+       {
+        "expr": "dizzy"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -47000,
+     "auraTo": -48500,
+     "auraAt": [
+      0.45,
+      0.7
+     ],
+     "spinZ": 3
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.4,
+      0.4,
+      0.8
+     ],
+     "w": 2,
+     "h": 0.8,
+     "d": 1.2
+    }
+   ],
+   "cam": {
+    "from": [
+     4.4,
+     4.2,
+     11
+    ],
+    "look": [
+     0.8,
+     2.6,
+     0.4
+    ],
+    "fov": 46,
+    "to": [
+     3.8,
+     4.2,
+     9.6
+    ]
+   },
+   "sfx": [
+    [
+     1.2,
+     "crunch",
+     1
+    ],
+    [
+     1.6,
+     "sad",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "2/7",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 2.635,
+   "dur": 2.96
+  },
+  {
+   "set": "room",
+   "text": "Day four, I tried to serenade my crush, Maya. My guitar string snapped and hit *me* in the eye.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1.2
+     ],
+     "anim": "hold",
+     "ry": -0.6,
+     "face": {
+      "expr": "love"
+     },
+     "id": "me",
+     "animAt": [
+      [
+       2.8,
+       "facepalm",
+       {
+        "expr": "cry"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -48500,
+     "auraTo": -49800,
+     "auraAt": [
+      0.6,
+      0.8
+     ],
+     "hold": {
+      "type": "key",
+      "scale": 1.4,
+      "off": [
+       0,
+       -2,
+       0.6
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried"
+     },
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#7a3a20",
+      "shirt": "#c9a6ff",
+      "tag": "MAYA"
+     },
+     "aura": 21000
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "AURA WEEK!"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "on": "me",
+     "text": "\u266a Mayaaa \u266a",
+     "size": 34
+    }
+   ],
+   "sfx": [
+    [
+     2.7,
+     "pop",
+     0.9
+    ],
+    [
+     3.2,
+     "sad",
+     0.5
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4/7",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.528,
+   "dur": 4.85
+  },
+  {
+   "set": "street",
+   "text": "Minus forty-nine thousand, eight hundred. Two hundred points from NPC. I could hear it already. Nice weather.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -3.4,
+      0,
+      -0.6
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "blank"
+     },
+     "to": [
+      -1.4,
+      0,
+      -0.6
+     ],
+     "look": {
+      "shirt": "#9aa0b4",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0"
+     },
+     "aura": "NPC",
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3.6,
+      0,
+      -1.2
+     ],
+     "anim": "walk",
+     "ry": -1.57,
+     "face": {
+      "expr": "blank"
+     },
+     "to": [
+      1.8,
+      0,
+      -1.2
+     ],
+     "look": {
+      "shirt": "#9aa0b4",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0"
+     },
+     "aura": "NPC",
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "dusk"
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     8.4
+    ],
+    "look": [
+     0,
+     4.4,
+     1
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     5.2,
+     7
+    ]
+   },
+   "sfx": [
+    [
+     0.2,
+     "boom",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Minus forty-nine thousand, eight hundred. Two hundred points from NPC. I could hear it already."
+    ],
+    [
+     "am_onyx",
+     "Nice weather."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.571,
+   "dur": 5.89
+  },
+  {
+   "set": "park",
+   "text": "My best friend Pia has zero aura. Exactly zero. She says Bro. Aura isn't farmed. It's what you do when you forget everyone's watching.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.2,
+      0,
+      0.4
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "pia",
+     "aura": 0,
+     "hold": {
+      "type": "cup",
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0.6,
+      0.8
+     ],
+     "anim": "sit",
+     "ry": -0.6,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      1.6,
+      0,
+      0.4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 3.4,
+     "on": "pia",
+     "r": 120
+    }
+   ],
+   "vparts": [
+    [
+     null,
+     "My best friend Pia has zero aura. Exactly zero. She says"
+    ],
+    [
+     "af_kore",
+     "Bro. Aura isn't farmed. It's what you do when you forget everyone's watching."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.915,
+   "dur": 7.23
+  },
+  {
+   "set": "park",
+   "text": "Then she put ketchup on her ice cream. I didn't trust her.",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "pia",
+     "aura": 0,
+     "hold": {
+      "type": "cup",
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ],
+      "color": "#e0283a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      0,
+      1.4
+     ],
+     "anim": "facepalm",
+     "ry": -0.7,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "cam": {
+    "from": [
+     0.8,
+     4.6,
+     8.6
+    ],
+    "look": [
+     0.6,
+     3.6,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     0.8,
+     4.4,
+     7.8
+    ]
+   },
+   "sfx": [
+    [
+     1.4,
+     "scratch",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "4/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.498,
+   "dur": 2.82
+  },
+  {
+   "set": "street",
+   "text": "Founders Day. The whole town at the fair. And Chad, going for the biggest aura move in history.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1000000
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5.4,
+      0,
+      4.4
+     ],
+     "anim": "idle",
+     "ry": -2.6,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      2,
+      0,
+      -10
+     ],
+     "r": 7
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -11,
+     11,
+     1.4,
+     6
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "exprs": [
+     "joy",
+     "star"
+    ],
+    "auras": [
+     300,
+     1200,
+     -400,
+     5600,
+     80,
+     999
+    ]
+   },
+   "cam": {
+    "from": [
+     0,
+     6,
+     22
+    ],
+    "look": [
+     1,
+     6,
+     -6
+    ],
+    "fov": 50,
+    "to": [
+     0,
+     6.4,
+     18
+    ]
+   },
+   "autoShots": false,
+   "sfx": [
+    [
+     0.2,
+     "cheer",
+     0.6
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.35,
+   "dur": 4.67
+  },
+  {
+   "set": "street",
+   "text": "He climbed to the top of the Ferris wheel. Struck a pose. The wind hit his hair perfectly.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      15.5,
+      -6.8
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1000000,
+     "auraTo": 1500000,
+     "auraAt": [
+      0.6,
+      0.9
+     ]
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "r": 7,
+     "wspin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 2.2,
+     "on": "chad",
+     "r": 170
+    },
+    {
+     "type": "speed",
+     "at": 2.4,
+     "dur": 1.2,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     2,
+     7,
+     18
+    ],
+    "look": [
+     0,
+     15.5,
+     -6
+    ],
+    "fov": 50,
+    "to": [
+     1.4,
+     8.5,
+     15
+    ]
+   },
+   "autoShots": false,
+   "sfx": [
+    [
+     2.4,
+     "ding",
+     0.6
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.135,
+   "dur": 4.45
+  },
+  {
+   "set": "street",
+   "text": "Then the bolt snapped. Chad slipped. And now he was hanging off a cabin. Forty feet up. Screaming.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0.35,
+      7.9,
+      -5.7
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1500000,
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "r": 7,
+     "wspin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "on": "chad",
+     "text": "MOMMYYY!",
+     "size": 40
+    }
+   ],
+   "cam": {
+    "from": [
+     1,
+     9,
+     9
+    ],
+    "look": [
+     0.2,
+     12,
+     -5.8
+    ],
+    "fov": 50,
+    "to": [
+     0.8,
+     10,
+     7.6
+    ]
+   },
+   "shake": 1.2,
+   "sfx": [
+    [
+     0.4,
+     "crunch",
+     1
+    ],
+    [
+     1.2,
+     "gasp",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.418,
+   "dur": 4.74
+  },
+  {
+   "set": "street",
+   "text": "Everyone pulled out their phones. Filming. Nobody moved. Because helping looks *uncool.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0.35,
+      7.9,
+      -5.7
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1500000
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -3,
+      0,
+      3
+     ],
+     "anim": "hold",
+     "ry": 2.6,
+     "face": {
+      "expr": "shock"
+     },
+     "aura": 2200,
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      3.6
+     ],
+     "anim": "hold",
+     "ry": -2.6,
+     "face": {
+      "expr": "neutral"
+     },
+     "look": {
+      "shirt": "#3a8bff"
+     },
+     "aura": 640,
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -5.6,
+      0,
+      1.4
+     ],
+     "anim": "hold",
+     "ry": 2.4,
+     "face": {
+      "expr": "worried"
+     },
+     "aura": 12400,
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      5.4,
+      0,
+      4.6
+     ],
+     "anim": "idle",
+     "ry": -2.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "r": 7,
+     "wspin": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -2,
+     6.4,
+     19
+    ],
+    "look": [
+     0.4,
+     6.4,
+     -3
+    ],
+    "fov": 52,
+    "to": [
+     -1.6,
+     6.6,
+     17
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.128,
+   "dur": 4.45
+  },
+  {
+   "set": "street",
+   "text": "And I forgot. I forgot the aura. I forgot everyone was watching. I just *ran.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0,
+      7
+     ],
+     "anim": "run",
+     "ry": 2.9,
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      0.6,
+      0,
+      -3
+     ],
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800,
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -3.4,
+      0,
+      3
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "aura": 2200
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4.4,
+      0,
+      3.6
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#3a8bff"
+     },
+     "aura": 640
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "r": 7,
+     "wspin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dur": 2.2
+    }
+   ],
+   "cam": {
+    "from": [
+     -4,
+     4,
+     12
+    ],
+    "look": [
+     1.6,
+     3.6,
+     2
+    ],
+    "fov": 48,
+    "to": [
+     -2,
+     4,
+     9
+    ]
+   },
+   "sfx": [
+    [
+     0.2,
+     "whoosh",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.928,
+   "dur": 4.25
+  },
+  {
+   "set": "street",
+   "text": "Halfway up, I slipped. The number dropped. Minus forty-nine thousand, nine hundred and *ninety-nine.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2.2,
+      5.2,
+      -5.3
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49800,
+     "auraTo": -49999,
+     "auraAt": [
+      0.25,
+      0.7
+     ],
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "r": 7,
+     "wspin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 3.3,
+     "dur": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     -1,
+     8.4,
+     9
+    ],
+    "look": [
+     -2,
+     8.8,
+     -5.3
+    ],
+    "fov": 46,
+    "to": [
+     -1.6,
+     9,
+     7.6
+    ]
+   },
+   "sfx": [
+    [
+     0.6,
+     "crunch",
+     0.7
+    ],
+    [
+     3.4,
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.5,
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.675,
+   "dur": 5.0
+  },
+  {
+   "set": "street",
+   "text": "One point from NPC. I grabbed Chad's hand. Pulled with everything I had. And my pants *ripped.* Down the middle. In front of the *whole* *town.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.0,
+      9.8,
+      -5.0
+     ],
+     "anim": "carry",
+     "ry": 1.57,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49999,
+     "keep": true
+    },
+    {
+     "char": "bully",
+     "pos": [
+      1.0,
+      8.4,
+      -5.0
+     ],
+     "anim": "carry",
+     "ry": -1.57,
+     "face": {
+      "expr": "cry"
+     },
+     "to": [
+      1.0,
+      9.6,
+      -5.0
+     ],
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1500000,
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "ferris",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "r": 7,
+     "wspin": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": 3.6,
+     "dur": 0.25
+    }
+   ],
+   "cam": {
+    "from": [
+     1.6,
+     12.4,
+     6.4
+    ],
+    "look": [
+     0,
+     12.4,
+     -5
+    ],
+    "fov": 48,
+    "to": [
+     1.2,
+     12.6,
+     5.2
+    ]
+   },
+   "shake": 0.6,
+   "sfx": [
+    [
+     3.6,
+     "scratch",
+     1
+    ],
+    [
+     4.1,
+     "gasp",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.661,
+   "dur": 6.98
+  },
+  {
+   "set": "street",
+   "text": "Dinosaur underwear. *Everyone* *saw.* I closed my eyes and waited for the nice weather.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#3ecf6e",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49999
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -2.4,
+      0,
+      0.2
+     ],
+     "anim": "cry",
+     "ry": 0.5,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1500000
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "sunset"
+   },
+   "crowd": {
+    "n": 14,
+    "area": [
+     -9,
+     9,
+     3.4,
+     8
+    ],
+    "anim": "shock",
+    "ry": 3.14,
+    "exprs": [
+     "shock"
+    ]
+   },
+   "cam": {
+    "from": [
+     0.6,
+     4.4,
+     9
+    ],
+    "look": [
+     0,
+     3.4,
+     0.6
+    ],
+    "fov": 44,
+    "to": [
+     0.4,
+     4.6,
+     7.8
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.248,
+   "dur": 4.57
+  },
+  {
+   "set": "street",
+   "text": "Then the numbers started *spinning.* Saving someone while looking THAT uncool? Turns out that's the most aura thing you can *ever* *do.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "star"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#3ecf6e",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": -49999,
+     "auraTo": 1000000,
+     "auraAt": [
+      0.15,
+      0.7
+     ]
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "sunset"
+   },
+   "crowd": {
+    "n": 16,
+    "area": [
+     -10,
+     10,
+     3,
+     8
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "exprs": [
+     "joy",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 1.02
+    },
+    {
+     "type": "confetti",
+     "at": 1.6
+    },
+    {
+     "type": "sparkle",
+     "at": 1.1,
+     "on": "me",
+     "r": 170
+    }
+   ],
+   "sfx": [
+    [
+     0.4,
+     "bong",
+     0.8
+    ],
+    [
+     1.8,
+     "cheer",
+     0.9
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.546,
+   "dur": 5.87
+  },
+  {
+   "set": "street",
+   "text": "Plus one *million.* And Chad? He hugged me and said, Thanks, Mom.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.8,
+      0,
+      0.6
+     ],
+     "anim": "hug",
+     "ry": -0.7,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#3ecf6e",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": 1000000
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -0.8,
+      0,
+      0.6
+     ],
+     "anim": "hug",
+     "ry": 0.7,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1500000,
+     "auraTo": 1490000,
+     "auraAt": [
+      0.75,
+      0.9
+     ]
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "sunset"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.6,
+     8
+    ],
+    "look": [
+     0,
+     4,
+     0.6
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.8,
+     7
+    ]
+   },
+   "sfx": [
+    [
+     3.0,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Plus one *million.* And Chad? He hugged me and said,"
+    ],
+    [
+     "am_puck",
+     "Thanks, Mom."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 2.997,
+   "dur": 3.32
+  },
+  {
+   "set": "street",
+   "text": "Minus ten thousand. *Karma.* Mr. Dale walked by and said nice weather. Then he winked.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.8,
+      0,
+      0.4
+     ],
+     "anim": "facepalm",
+     "ry": 0.4,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "chad",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#f0c040",
+      "shirt": "#ffffff",
+      "stripe": "#ffffff",
+      "pants": "#1d1630",
+      "shoes": "#ffffff"
+     },
+     "aura": 1490000
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "shirt": "#9aa0b4",
+      "stripe": "#9aa0b4",
+      "pants": "#6a7088",
+      "hair": "#6a7088",
+      "skin": "#d8d8e0",
+      "hairType": "bald"
+     },
+     "aura": "NPC",
+     "keep": true
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.2,
+      0,
+      1.8
+     ],
+     "anim": "laugh",
+     "ry": -0.3,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#3ecf6e",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": 1000000
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "sunset"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.4,
+     "pos": [
+      2.2,
+      7.3,
+      1
+     ],
+     "text": "Nice weather. ;)",
+     "size": 34
+    }
+   ],
+   "sfx": [
+    [
+     3.6,
+     "ding",
+     0.7
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.315,
+   "dur": 4.63
+  },
+  {
+   "set": "street",
+   "text": "And Pia? Still zero. She says numbers are for nerds. Then she put ketchup on her *cotton* *candy.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "pia",
+     "aura": 0,
+     "hold": {
+      "type": "cup",
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ],
+      "color": "#ff7ab0"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      1.4
+     ],
+     "anim": "facepalm",
+     "ry": -0.7,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#2a1a14",
+      "shirt": "#ff7a1f",
+      "stripe": "#ffcd1f",
+      "pants": "#3ecf6e",
+      "hat": "beanie",
+      "hatColor": "#3ecf6e",
+      "hatBand": "#ffffff"
+     },
+     "aura": 1000000
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "dusk"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 3.1,
+     "dur": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     3.2,
+     "sad",
+     0.45
+    ]
+   ],
+   "hud": [
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "7/7",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.545,
+   "dur": 4.87
+  }
+ ]
+}

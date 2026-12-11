@@ -72,3 +72,20 @@ Spawn a general-purpose agent that reads the story_src file + out/NNN/preview_s.
 
 ## No z-fighting (owner request 2026-12-11)
 Engine now uses logarithmicDepthBuffer and camera near .25 / far 400. When placing props, never put two surfaces in the same plane: decals/signs/tags/windows sit >= 0.03 in front of the surface they are on, stacked boxes must not share faces, a prop on a table needs y = table top + half its height (+0.01). Check close-ups in dbg frames for flicker/striping before rendering; the reviewer agent should flag it too.
+
+## v5 style (owner request 2026-12-11, from 2 more viral refs: "insect war swordsman" + "town where everything ALMOST happens")
+Owner: "stories should be detailed and have development, interesting, a good start to hook the viewer; smoother animation; more detail in the surroundings; voice should sound like the refs; pay attention to detail and meme references."
+Story recipe (both refs follow it):
+1. Line 1 = the world rule as fact: "In this town/world, ___." Then a RAPID montage (1-2 s per example) of the rule in action, each with a visible gag + sound.
+2. "I'm NAME." + a quantified history of the flaw ("49 to 50", "minus ten thousand"), then a NAMED rival (Chad-type) who wins effortlessly.
+3. Stakes with a number/deadline (DAY 1/7, one rule that must never be broken), a mentor/best-friend line that sets up the flip.
+4. Escalating attempts (each fails with a sound gag), a low point, then the climax where the flaw flips into the win.
+5. Twist + callback payoff (the rival gets the hero's old embarrassment), a short meme button line at the end.
+- Meme-aware lines in the narrator's voice (e.g. "Bro got rizzed by a bug", "Then parry this", "Chad's face? Priceless", "aura", "NPC", "K."). Keep them short and on a beat; never explain the joke.
+- Character voice lines: write `<<voice|line>>` inside scene text (e.g. `<<am_onyx|Nice weather.>>`, `<<af_kore|Bro.>>`, `<<am_puck|Thanks, Mom.>>`). tts.py voices them separately.
+- Meme SFX: scene `sfx=[[t_seconds, name, vol]]`, names: boom (vine boom), bong, ding, pop, whoosh, slash, scratch (record scratch), sad (trombone), crunch, cheer, gasp. One every 1-2 scenes, on the punchline word.
+Voice: narrator = Kokoro blend `am_echo*0.6+bm_fable*0.4`, speed 1.24 (~220 wpm; ref 235 wpm). Chosen by speaker-embedding similarity to the refs (am_michael scored lowest of the male voices). Set via Story(..., voice=..., speed=...).
+Engine v5: pose crossfade between anims (smooth, 0.32 s; actor `blend` overrides), softer cut punch-in; outdoor backdrop on every outdoor set (snow-capped mountain range, pine hills, close pine ring, grass tufts, flowers; `backdrop:false` to disable); street has 13 houses with chimneys + picket fences + a second row; rooms are taller with ceiling, wallpaper/wainscot, curtains, ceiling lamp, window view, walls extended toward the camera (no more lavender void above walls); auto-shots favour medium/wide (close-up distance 6.6).
+Aura-style floating label: actor `aura=-47000` (number or text like 'NPC'), `auraTo`, `auraAt=[u0,u1]` counts it; crowds take `auras=[...]`.
+Framing rule: portrait 9:16 = narrow horizontal view (~4 units wide at 10 units). Keep foreground actors out of the camera line; check every shot with dbg.js (now writes to $SCR or out/_dbg; DW=360 for bigger frames).
+Gotchas: crowds must be passed as `crowd=CR(...)` (a positional CR breaks the engine); FX `at` <= 1 is a FRACTION of the scene, > 1 is seconds (sfx times are always seconds).

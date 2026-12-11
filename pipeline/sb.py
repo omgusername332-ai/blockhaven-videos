@@ -1,6 +1,6 @@
 # sb.py - compact builder for long (v3) Blockhaven stories.
 # A story file in story_src/ builds scenes with these helpers and calls st.save().
-import json, os, copy
+import json, os, copy, re
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FRONT, RIGHT, LEFT, BACK = 0, 1.57, -1.57, 3.14
 HALFR, HALFL = 0.75, -0.75
@@ -87,6 +87,14 @@ class Story:
         self.hud = {}  # slot -> badge carried between scenes
 
     def sc(self, set, text, *actors, o=None, props=(), crowd=None, crowds=None, hud=None, fx=(), cards=(), cam=None, shots=None, **kw):
+        # <<voice|line>> = a character line in its own voice (caption shows the line, no markers)
+        if '<<' in text:
+            parts, pos = [], 0
+            for m in re.finditer(r'<<([^|>]+)\|(.+?)>>', text):
+                if text[pos:m.start()].strip(): parts.append([None, text[pos:m.start()].strip()])
+                parts.append([m.group(1).strip(), m.group(2).strip()]); pos = m.end()
+            if text[pos:].strip(): parts.append([None, text[pos:].strip()])
+            text = ' '.join(p[1] for p in parts); kw['vparts'] = parts
         extra = [a for a in actors if 'type' in a]
         s = {'set': set, 'text': text, 'actors': [a for a in actors if 'type' not in a]}
         if o: s['setOpts'] = o
@@ -128,7 +136,7 @@ class Story:
         if os.path.exists(path):
             old = json.load(open(path))
             for a, b in zip(st['scenes'], old.get('scenes', [])):
-                if a['text'] == b['text'] and 'vo' in b: a['vo'] = b['vo']; a['dur'] = b['dur']
+                if a['text'] == b['text'] and a.get('vparts') == b.get('vparts') and 'vo' in b: a['vo'] = b['vo']; a['dur'] = b['dur']
         json.dump(st, open(path, 'w'), indent=1)
         mp = os.path.join(ROOT, 'meta.json')
         m = json.load(open(mp)); m[self.num] = self.meta

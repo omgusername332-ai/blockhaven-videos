@@ -1,0 +1,2014 @@
+{
+ "title": "Your Height Is Your Bravery",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.24,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In this town, your height shows how brave you are. Do something brave? You *grow.* Chicken out? You *shrink.* I'm three feet tall.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pip",
+     "animAt": [
+      [
+       6.0,
+       "scared",
+       {
+        "expr": "scared"
+       }
+      ]
+     ],
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -2.6,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "scale": 1.15
+    },
+    {
+     "char": "mom",
+     "pos": [
+      2.6,
+      0,
+      -0.4
+     ],
+     "anim": "wave",
+     "ry": -0.4,
+     "face": {
+      "expr": "smile"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "ICE CREAM",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "morning"
+   },
+   "cam": {
+    "from": [
+     0.0,
+     4.3,
+     14.120000000000001
+    ],
+    "look": [
+     0,
+     3,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     3.52,
+     11.520000000000001
+    ]
+   },
+   "sfx": [
+    [
+     6.6,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0
+    }
+   ],
+   "vo": 5.58,
+   "dur": 5.9
+  },
+  {
+   "set": "park",
+   "text": "Catch a spider with your hands? Plus an inch. Scream at a balloon popping? Minus *two.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "anim": "hold",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "scale": 1.0,
+     "look": {
+      "shirt": "#3ecf6e"
+     },
+     "scaleTo": 1.1,
+     "scaleAt": 0.6
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      0.2
+     ],
+     "anim": "shock",
+     "ry": -0.4,
+     "face": {
+      "expr": "shock"
+     },
+     "scale": 1.0,
+     "look": {
+      "shirt": "#ff5fa2"
+     },
+     "scaleTo": 0.8,
+     "scaleAt": 2.8
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "balloons",
+     "pos": [
+      2.6,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "at": 2.6,
+     "x": 0.66,
+     "y": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.5600000000000005,
+     13.4
+    ],
+    "look": [
+     0,
+     3,
+     0.4
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.3,
+     12.100000000000001
+    ]
+   },
+   "sfx": [
+    [
+     0.6,
+     "ding",
+     0.6
+    ],
+    [
+     2.6,
+     "pop",
+     1
+    ],
+    [
+     3.0,
+     "sad",
+     0.45
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.978,
+   "dur": 4.3
+  },
+  {
+   "set": "room",
+   "text": "Grandpa once stopped a runaway bus with his *face.* He's seven foot two. He has to duck to get into his own *kitchen.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -0.6,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "joy"
+     },
+     "scale": 1.5
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.2,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "ry": -0.5,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#7a4cff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#f0e0b0",
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false
+   },
+   "cam": {
+    "from": [
+     0.4,
+     5.18,
+     15.600000000000001
+    ],
+    "look": [
+     0.4,
+     4.4,
+     0
+    ],
+    "fov": 50,
+    "to": [
+     0.4,
+     4.92,
+     14.3
+    ]
+   },
+   "sfx": [
+    [
+     2.2,
+     "crunch",
+     0.7
+    ],
+    [
+     6.0,
+     "pop",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.41,
+   "dur": 5.73
+  },
+  {
+   "set": "room",
+   "text": "I'm Pip. I'm scared of the dark. Of dogs. Of the *dentist.* Last year I ran from a *butterfly.* Minus three inches.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "pip",
+     "scale": 0.7,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     },
+     "scaleTo": 0.62,
+     "scaleAt": 5.2
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      -2.2,
+      0,
+      -0.6
+     ],
+     "anim": "facepalm",
+     "ry": 0.4,
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "BRAVERY WEEK"
+   },
+   "props": [
+    {
+     "type": "bird",
+     "pos": [
+      1.2,
+      3.4,
+      1.6
+     ],
+     "color": "#ffcd1f"
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 4.6,
+     "pos": [
+      1.2,
+      4.4,
+      1.6
+     ],
+     "text": "flap flap",
+     "size": 28
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     3.9000000000000004,
+     11.46
+    ],
+    "look": [
+     0,
+     2.6,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     3.6399999999999997,
+     10.42
+    ]
+   },
+   "sfx": [
+    [
+     5.2,
+     "sad",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0
+    }
+   ],
+   "vo": 5.648,
+   "dur": 5.97
+  },
+  {
+   "set": "street",
+   "text": "Every time something scary happens, I do the same thing. I *run.* I'm very fast. For a short guy.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "run",
+     "ry": 1.57,
+     "face": {
+      "expr": "scared"
+     },
+     "to": [
+      3,
+      0,
+      1
+     ],
+     "id": "pip",
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "ICE CREAM",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0.6,
+      0,
+      -0.6
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "color": "#8a6a4a",
+     "s": 0.9,
+     "tongue": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dur": 2.4,
+     "dir": "h"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     3.7,
+     11.520000000000001
+    ],
+    "look": [
+     0.4,
+     2.4,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.92,
+     3.4400000000000004,
+     10.74
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "whoosh",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.822,
+   "dur": 5.14
+  },
+  {
+   "set": "street",
+   "text": "And then there's Tank. Nine feet tall. He wrestled a *bear* at summer camp. He calls me *Pocket.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "tank",
+     "scale": 1.75,
+     "look": {
+      "hairType": "short",
+      "hair": "#1f1a1a",
+      "shirt": "#3a3a4a",
+      "stripe": "#e0283a",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pip",
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3.4,
+      0,
+      -1.2
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "love"
+     },
+     "look": {
+      "shirt": "#ff5fa2"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "ICE CREAM",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 5.0,
+     "on": "tank",
+     "text": "Sup, Pocket.",
+     "size": 32
+    }
+   ],
+   "cards": [
+    {
+     "text": "TANK",
+     "at": 0.2,
+     "dur": 1.6,
+     "sub": "9'0\"",
+     "color": "#ffcd1f",
+     "y": 0.12
+    }
+   ],
+   "cam": {
+    "from": [
+     0.3,
+     5.26,
+     16.900000000000002
+    ],
+    "look": [
+     0.3,
+     5,
+     0
+    ],
+    "fov": 52,
+    "to": [
+     0.3,
+     5.0,
+     15.600000000000001
+    ]
+   },
+   "sfx": [
+    [
+     5.0,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.124,
+   "dur": 4.44
+  },
+  {
+   "set": "street",
+   "text": "He uses me as an *armrest.* I've been an armrest since the second grade.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -0.5,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "tank",
+     "scale": 1.75,
+     "look": {
+      "hairType": "short",
+      "hair": "#1f1a1a",
+      "shirt": "#3a3a4a",
+      "stripe": "#e0283a",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.9,
+      0,
+      0.9
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "pip",
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "ICE CREAM",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "cam": {
+    "from": [
+     0.2,
+     4.659999999999999,
+     14.120000000000001
+    ],
+    "look": [
+     0.2,
+     4.4,
+     0.6
+    ],
+    "fov": 50,
+    "to": [
+     0.2,
+     4.4,
+     12.82
+    ]
+   },
+   "sfx": [
+    [
+     1.6,
+     "sad",
+     0.45
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.375,
+   "dur": 3.69
+  },
+  {
+   "set": "room",
+   "text": "Grandpa said Kiddo. Brave isn't not being scared. Brave is being scared, and staying. I said cool. Then I ran from a *moth.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1,
+      0,
+      0.4
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "smile"
+     },
+     "scale": 1.5
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "pip",
+     "animAt": [
+      [
+       6.4,
+       "run",
+       {
+        "expr": "scared"
+       }
+      ]
+     ],
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#ffd9b8",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "lamp",
+     "pos": [
+      2.4,
+      0,
+      -1.4
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "on": "gus",
+     "r": 120
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     5.24,
+     15.48
+    ],
+    "look": [
+     0.2,
+     4.2,
+     0.4
+    ],
+    "fov": 50,
+    "to": [
+     0.2,
+     4.9799999999999995,
+     14.18
+    ]
+   },
+   "sfx": [
+    [
+     7.0,
+     "whoosh",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Grandpa said"
+    ],
+    [
+     "bm_george",
+     "Kiddo. Brave isn't not being scared. Brave is being scared, and staying."
+    ],
+    [
+     null,
+     "I said cool. Then I ran from a *moth.*"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.611,
+   "dur": 6.93
+  },
+  {
+   "set": "park",
+   "text": "Then the storm hit. And little Bea's kite got stuck at the top of the old oak. And so did *Bea.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      3.6,
+      3.2,
+      -3.0
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "bea",
+     "scale": 0.6,
+     "look": {
+      "hairType": "buns",
+      "shirt": "#ff7ab0"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "s": 2.0
+    },
+    {
+     "type": "branch",
+     "pos": [
+      0.6,
+      6.6,
+      -3.0
+     ],
+     "len": 4.6
+    },
+    {
+     "type": "box",
+     "pos": [
+      4.6,
+      7.2,
+      -3.2
+     ],
+     "w": 1.2,
+     "h": 1.2,
+     "d": 0.1,
+     "color": "#ff4f6d",
+     "rot": [
+      0,
+      0,
+      0.8
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "lightning",
+     "at": 2.2
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,50,90,.5)"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.42,
+     5.82,
+     20.52
+    ],
+    "look": [
+     2.2,
+     6.6,
+     -3.4
+    ],
+    "fov": 54,
+    "to": [
+     1.42,
+     6.340000000000001,
+     17.92
+    ]
+   },
+   "sfx": [
+    [
+     2.2,
+     "boom",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.37,
+   "dur": 4.69
+  },
+  {
+   "set": "park",
+   "text": "Everyone looked at Tank. Nine feet tall. The bravest kid in town. Tank looked up. And went *pale.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      3.6,
+      3.2,
+      -3.0
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "bea",
+     "scale": 0.6,
+     "look": {
+      "hairType": "buns",
+      "shirt": "#ff7ab0"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "tank",
+     "scale": 1.75,
+     "look": {
+      "hairType": "short",
+      "hair": "#1f1a1a",
+      "shirt": "#3a3a4a",
+      "stripe": "#e0283a",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.0,
+      0,
+      3.6
+     ],
+     "anim": "scared",
+     "ry": -0.4,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "pip",
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "s": 2.0
+    },
+    {
+     "type": "branch",
+     "pos": [
+      0.6,
+      6.6,
+      -3.0
+     ],
+     "len": 4.6
+    }
+   ],
+   "crowd": {
+    "n": 8,
+    "area": [
+     -8,
+     8,
+     -1,
+     1.6
+    ],
+    "anim": "shock",
+    "ry": 3.14,
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,50,90,.5)"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     6.0,
+     17.0
+    ],
+    "look": [
+     0.6,
+     5.6,
+     0
+    ],
+    "fov": 54,
+    "to": [
+     0.4,
+     6.0,
+     15.4
+    ]
+   },
+   "sfx": [
+    [
+     6.4,
+     "gasp",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.565,
+   "dur": 4.88
+  },
+  {
+   "set": "park",
+   "text": "Tank is scared of *heights.* And right there, in front of everyone, he started *shrinking.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "tank",
+     "scale": 1.75,
+     "look": {
+      "hairType": "short",
+      "hair": "#1f1a1a",
+      "shirt": "#3a3a4a",
+      "stripe": "#e0283a",
+      "pants": "#1d1630"
+     },
+     "scaleTo": 1.05,
+     "scaleAt": 2.2
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      0,
+      1.6
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "pip",
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,50,90,.5)"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     5.640000000000001,
+     16.720000000000002
+    ],
+    "look": [
+     0.6,
+     4.6,
+     0.6
+    ],
+    "fov": 50,
+    "to": [
+     0.6,
+     4.340000000000001,
+     14.64
+    ]
+   },
+   "sfx": [
+    [
+     2.4,
+     "sad",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.651,
+   "dur": 3.97
+  },
+  {
+   "set": "park",
+   "text": "And I was scared too. So scared. My legs wanted to run. But I remembered. Scared... and *staying.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "pip",
+     "animAt": [
+      [
+       5.0,
+       "idle",
+       {
+        "expr": "angry"
+       }
+      ]
+     ],
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,50,90,.4)"
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     2.86,
+     7.5
+    ],
+    "look": [
+     0,
+     2.6,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     2.86,
+     6.460000000000001
+    ]
+   },
+   "sfx": [
+    [
+     5.2,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "3'1\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.67,
+   "dur": 4.99
+  },
+  {
+   "set": "park",
+   "text": "So I climbed. First branch. Plus *one* inch. Second branch. Plus *two.* Every branch, I got *bigger.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      3.6,
+      3.2,
+      -3.0
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "bea",
+     "scale": 0.6,
+     "look": {
+      "hairType": "buns",
+      "shirt": "#ff7ab0"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.2,
+      0.2,
+      -2.4
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "angry"
+     },
+     "to": [
+      1.0,
+      3.0,
+      -2.4
+     ],
+     "id": "pip",
+     "scale": 0.62,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     },
+     "scaleTo": 0.9,
+     "scaleAt": 0.6
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "s": 2.0
+    },
+    {
+     "type": "branch",
+     "pos": [
+      0.6,
+      6.6,
+      -3.0
+     ],
+     "len": 4.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,50,90,.4)"
+    },
+    {
+     "type": "sparkle",
+     "at": 2.2,
+     "on": "pip",
+     "r": 110
+    }
+   ],
+   "cam": {
+    "from": [
+     1.6,
+     5.0,
+     12.0
+    ],
+    "look": [
+     1.6,
+     5.4,
+     -2.6
+    ],
+    "fov": 54,
+    "to": [
+     1.6,
+     6.4,
+     11.0
+    ]
+   },
+   "sfx": [
+    [
+     2.0,
+     "ding",
+     0.6
+    ],
+    [
+     4.0,
+     "ding",
+     0.7
+    ],
+    [
+     6.0,
+     "ding",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}\"",
+     "from": 37,
+     "to": 58,
+     "delay": 1.2,
+     "dur": 6,
+     "slot": 0
+    }
+   ],
+   "vo": 4.749,
+   "dur": 5.07
+  },
+  {
+   "set": "park",
+   "text": "Lightning hit the branch next to us. Bea screamed. I grabbed her. And I didn't run. I *stayed.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      2.2,
+      -2.6
+     ],
+     "anim": "hug",
+     "ry": 0.6,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "pip",
+     "scale": 0.95,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      3.3,
+      3.0,
+      -2.9
+     ],
+     "anim": "hug",
+     "ry": -1.0,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "bea",
+     "scale": 0.6,
+     "look": {
+      "hairType": "buns",
+      "shirt": "#ff7ab0"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bigtree",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "s": 2.0
+    },
+    {
+     "type": "branch",
+     "pos": [
+      0.6,
+      6.6,
+      -3.0
+     ],
+     "len": 4.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "lightning",
+     "at": 0.4
+    },
+    {
+     "type": "flash",
+     "at": 0.4,
+     "dur": 0.3
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,50,90,.4)"
+    }
+   ],
+   "cam": {
+    "from": [
+     2.8,
+     3.4,
+     9.0
+    ],
+    "look": [
+     2.8,
+     5.4,
+     -3
+    ],
+    "fov": 52,
+    "to": [
+     2.8,
+     3.6,
+     8.0
+    ]
+   },
+   "sfx": [
+    [
+     0.5,
+     "boom",
+     1
+    ],
+    [
+     1.0,
+     "gasp",
+     0.8
+    ]
+   ],
+   "shake": 0.8,
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "58\"",
+     "delay": 1.2,
+     "dur": 6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.201,
+   "dur": 4.52
+  },
+  {
+   "set": "park",
+   "text": "When I climbed down, the whole town was staring. Because I was six foot *four.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "pip",
+     "scale": 1.45,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.8,
+      0,
+      1.6
+     ],
+     "anim": "cheer",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "bea",
+     "scale": 0.6,
+     "look": {
+      "hairType": "buns",
+      "shirt": "#ff7ab0"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -2.4,
+      0,
+      0.6
+     ],
+     "anim": "shock",
+     "ry": 0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "tank",
+     "scale": 1.05,
+     "look": {
+      "hairType": "short",
+      "hair": "#1f1a1a",
+      "shirt": "#3a3a4a",
+      "stripe": "#e0283a",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -9,
+     9,
+     -6,
+     -3.4
+    ],
+    "anim": "cheer",
+    "exprs": [
+     "joy",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 1.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     5.779999999999999,
+     18.020000000000003
+    ],
+    "look": [
+     0.2,
+     5,
+     0.6
+    ],
+    "fov": 52,
+    "to": [
+     0.2,
+     5.5200000000000005,
+     15.940000000000001
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "bong",
+     0.8
+    ],
+    [
+     1.2,
+     "cheer",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "6'4\"",
+     "slot": 0
+    }
+   ],
+   "vo": 3.422,
+   "dur": 3.74
+  },
+  {
+   "set": "park",
+   "text": "And Tank? He's my height now. My *old* height. I let him use me as an *armrest.* Once.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.8,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "pip",
+     "scale": 1.45,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      -1.4,
+      0,
+      1.4
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "tank",
+     "scale": 0.62,
+     "look": {
+      "hairType": "short",
+      "hair": "#1f1a1a",
+      "shirt": "#3a3a4a",
+      "stripe": "#e0283a",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "cam": {
+    "from": [
+     0.0,
+     5.380000000000001,
+     16.66
+    ],
+    "look": [
+     0,
+     4.6,
+     0.8
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     5.12,
+     15.36
+    ]
+   },
+   "sfx": [
+    [
+     3.6,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "6'4\"",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.049,
+   "dur": 4.37
+  },
+  {
+   "set": "room",
+   "text": "Being tall is great. Except Mom still makes me eat *broccoli.* Which I'm also scared of. Minus one *inch.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.6,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "pip",
+     "scale": 1.45,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#3a2a20",
+      "shirt": "#ffcd1f",
+      "stripe": "#3a8bff",
+      "pants": "#3a8bff",
+      "hat": "bucket",
+      "hatColor": "#3ecf6e"
+     },
+     "scaleTo": 1.42,
+     "scaleAt": 6.0
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -1.8,
+      0,
+      0.4
+     ],
+     "anim": "hold",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "hold": {
+      "type": "plant",
+      "scale": 0.3,
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#f0e0b0",
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false
+   },
+   "cam": {
+    "from": [
+     0.0,
+     5.640000000000001,
+     15.42
+    ],
+    "look": [
+     0,
+     4.6,
+     0.6
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     5.380000000000001,
+     14.120000000000001
+    ]
+   },
+   "sfx": [
+    [
+     6.2,
+     "sad",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY HEIGHT:",
+     "at": 0,
+     "bg": "#3a8bff",
+     "val": "{n}\"",
+     "from": 76,
+     "to": 75,
+     "delay": 6.0,
+     "dur": 0.3,
+     "slot": 0
+    }
+   ],
+   "vo": 5.071,
+   "dur": 5.39
+  }
+ ]
+}

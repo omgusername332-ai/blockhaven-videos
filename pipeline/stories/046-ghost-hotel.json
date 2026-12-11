@@ -7,7 +7,7 @@
  "scenes": [
   {
    "set": "room",
-   "text": "My little brother Bean is six. And every single morning at breakfast, he says *good* *morning* to the *empty* *chair.*",
+   "text": "My little brother says good morning to an *empty* *chair.* Every. Single. Day. His name is Bean. He's *six.*",
    "actors": [
     {
      "char": "pia",
@@ -90,10 +90,11 @@
    "cards": [
     {
      "text": "ME (12)",
-     "at": 0.6,
+     "at": 3.2,
      "dur": 1.6,
      "sub": "DOES NOT BELIEVE IN GHOSTS",
-     "color": "#3aa7c9"
+     "color": "#3aa7c9",
+     "y": 0.14
     }
    ],
    "hud": [
@@ -105,8 +106,8 @@
      "slot": 0
     }
    ],
-   "vo": 5.945,
-   "dur": 6.27
+   "vo": 6.019,
+   "dur": 6.34
   },
   {
    "set": "room",
@@ -235,7 +236,7 @@
      "pos": [
       3,
       0.3,
-      -4
+      -2.6
      ],
      "anim": "scared",
      "face": {
@@ -277,6 +278,25 @@
      "size": 36
     }
    ],
+   "cam": {
+    "from": [
+     0.4,
+     5.4,
+     12.4
+    ],
+    "look": [
+     0.2,
+     3.8,
+     -1.6
+    ],
+    "fov": 48,
+    "to": [
+     0.3,
+     5.2,
+     11.2
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -297,11 +317,12 @@
     {
      "char": "kid",
      "pos": [
-      0,
+      0.8,
       0,
       1
      ],
      "anim": "talk",
+     "ry": -0.2,
      "face": {
       "expr": "smug"
      },
@@ -311,6 +332,39 @@
       "hair": "#3a2a20",
       "shirt": "#3aa7c9",
       "tag": null
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -1.8,
+      0.5,
+      -0.8
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     },
+     "hold": {
+      "type": "sandwich",
+      "scale": 0.5,
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
      }
     }
    ],
@@ -334,6 +388,25 @@
      "size": 34
     }
    ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     -0.4,
+     3.6,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.8,
+     9
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -517,6 +590,25 @@
      "dur": 0.8
     }
    ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     10
+    ],
+    "look": [
+     -1.2,
+     3.6,
+     0
+    ],
+    "fov": 42,
+    "to": [
+     0.2,
+     4.8,
+     9
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -596,6 +688,30 @@
       "shirt": "#3aa7c9",
       "tag": null
      }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -4.4,
+      0.5,
+      -2.6
+     ],
+     "anim": "sneak",
+     "face": {
+      "expr": "worried"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "OTTO",
+      "hat": "bucket",
+      "hatColor": "#eef3ff"
+     }
     }
    ],
    "setOpts": {
@@ -651,7 +767,7 @@
     {
      "type": "box",
      "pos": [
-      0,
+      -0.4,
       0.25,
       2
      ],
@@ -661,13 +777,28 @@
      "color": "#c89058"
     },
     {
-     "type": "letter",
+     "type": "sign",
      "pos": [
       0.9,
-      0.12,
+      0,
       2.6
      ],
-     "scale": 1.2
+     "lines": [
+      "GHOST GOGGLES \u2605",
+      "by BEAN",
+      "JUST LOOK. PLEASE."
+     ],
+     "lift": 0.2,
+     "w": 2,
+     "h": 1.3,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false,
+     "rot": [
+      -1.1,
+      0,
+      0
+     ]
     }
    ],
    "fx": [
@@ -685,20 +816,20 @@
    ],
    "cam": {
     "from": [
-     0.4,
-     2.6,
-     6.6
+     0.5,
+     4.2,
+     9.4
     ],
     "look": [
-     0.3,
      0.4,
-     2.2
+     0.4,
+     2.3
     ],
     "fov": 40,
     "to": [
-     0.3,
-     2.2,
-     5.6
+     0.4,
+     3.8,
+     8.6
     ]
    },
    "autoShots": false,
@@ -744,19 +875,8 @@
       "hairType": "messy",
       "hair": "#3a2a20",
       "shirt": "#3aa7c9",
-      "tag": null
-     },
-     "hold": {
-      "type": "box",
-      "w": 1.1,
-      "h": 0.45,
-      "d": 0.4,
-      "color": "#c89058",
-      "off": [
-       0,
-       -2.1,
-       0.5
-      ]
+      "tag": null,
+      "goggles": true
      }
     }
    ],
@@ -784,6 +904,25 @@
      "color": "#dfe8ff"
     }
    ],
+   "cam": {
+    "from": [
+     0,
+     5,
+     6.8
+    ],
+    "look": [
+     0,
+     4.6,
+     1
+    ],
+    "fov": 40,
+    "to": [
+     0,
+     5,
+     5.8
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -961,6 +1100,71 @@
       "tag": "NAN",
       "hairType": "long"
      }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      3.6
+     ],
+     "anim": "scared",
+     "ry": -2.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null,
+      "goggles": true
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -1.6,
+      3.2,
+      -4.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "GUS JR"
+     }
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      5.6,
+      0.5,
+      -1
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "PEG"
+     }
     }
    ],
    "setOpts": {
@@ -974,6 +1178,31 @@
     ],
     "blanket": "#3aa7c9"
    },
+   "crowd": {
+    "n": 12,
+    "area": [
+     -7,
+     7,
+     -5,
+     -3
+    ],
+    "anim": "wave",
+    "exprs": [
+     "joy",
+     "smile"
+    ],
+    "look": {
+     "skin": "#e6efff",
+     "shirt": "#d6e2ff",
+     "stripe": "#eef3ff",
+     "sleeve": "#d6e2ff",
+     "pants": "#c8d6ff",
+     "shoes": "#c8d6ff",
+     "hair": "#dfe8ff",
+     "tag": "???"
+    },
+    "ry": 0
+   },
    "fx": [
     {
      "type": "sparkle",
@@ -985,6 +1214,25 @@
      "dur": 0.4
     }
    ],
+   "cam": {
+    "from": [
+     4.6,
+     5.2,
+     11
+    ],
+    "look": [
+     -0.4,
+     4,
+     -1.6
+    ],
+    "fov": 50,
+    "to": [
+     4,
+     5,
+     9.8
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -1085,19 +1333,8 @@
       "hairType": "messy",
       "hair": "#3a2a20",
       "shirt": "#3aa7c9",
-      "tag": null
-     },
-     "hold": {
-      "type": "box",
-      "w": 1.1,
-      "h": 0.45,
-      "d": 0.4,
-      "color": "#c89058",
-      "off": [
-       0,
-       -2.1,
-       0.5
-      ]
+      "tag": null,
+      "goggles": true
      }
     },
     {
@@ -1264,6 +1501,25 @@
      "dur": 0.8
     }
    ],
+   "cam": {
+    "from": [
+     -0.2,
+     5,
+     11
+    ],
+    "look": [
+     0.1,
+     4,
+     -0.2
+    ],
+    "fov": 46,
+    "to": [
+     0,
+     4.8,
+     10
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -1286,7 +1542,7 @@
      "pos": [
       0,
       0,
-      1
+      1.6
      ],
      "anim": "cheer",
      "face": {
@@ -1311,6 +1567,26 @@
      "tv"
     ]
    },
+   "props": [
+    {
+     "type": "candle",
+     "pos": [
+      -2.6,
+      0,
+      2.4
+     ],
+     "s": 1.6
+    },
+    {
+     "type": "candle",
+     "pos": [
+      2.6,
+      0,
+      2.4
+     ],
+     "s": 1.6
+    }
+   ],
    "crowd": {
     "n": 10,
     "area": [
@@ -1331,7 +1607,8 @@
      "sleeve": "#d6e2ff",
      "pants": "#c8d6ff",
      "shoes": "#c8d6ff",
-     "hair": "#dfe8ff"
+     "hair": "#dfe8ff",
+     "tag": "GUEST"
     }
    },
    "fx": [
@@ -1342,10 +1619,11 @@
    ],
    "cards": [
     {
-     "text": "BLOCKHAVEN GHOST HOTEL",
-     "at": 1.8,
+     "text": "GHOST HOTEL",
+     "at": 3.2,
      "dur": 2.2,
      "sub": "EST. 1890 \u00b7 NO VACANCY",
+     "y": 0.14,
      "color": "#b0c4ff"
     }
    ],
@@ -1641,7 +1919,7 @@
       0,
       1
      ],
-     "anim": "carry",
+     "anim": "hold",
      "ry": 0.4,
      "face": {
       "expr": "happy"
@@ -1654,15 +1932,12 @@
       "tag": null
      },
      "hold": {
-      "type": "box",
-      "w": 1.4,
-      "h": 0.8,
-      "d": 1,
-      "color": "#ffffff",
+      "type": "sandwich",
+      "scale": 0.6,
       "off": [
-       -0.74,
-       -2.2,
-       0.9
+       0,
+       -2.1,
+       0.4
       ]
      }
     },
@@ -1742,8 +2017,55 @@
       3.2,
       -4.4
      ]
+    },
+    {
+     "type": "torch",
+     "pos": [
+      6,
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "torch",
+     "pos": [
+      -6,
+      0,
+      -4
+     ]
     }
    ],
+   "cam": {
+    "from": [
+     0,
+     6,
+     14
+    ],
+    "look": [
+     0,
+     3.6,
+     -1
+    ],
+    "fov": 48,
+    "to": [
+     0,
+     5.6,
+     12.6
+    ]
+   },
+   "cam2": {
+    "from": [
+     -2.6,
+     5.2,
+     6
+    ],
+    "look": [
+     -2,
+     4.4,
+     1
+    ],
+    "fov": 40
+   },
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -1772,12 +2094,12 @@
     {
      "char": "dad",
      "pos": [
-      0.9,
+      0.35,
       0,
-      0.8
+      0.9
      ],
      "anim": "sit",
-     "ry": -0.3,
+     "ry": -0.15,
      "face": {
       "expr": "smile"
      }
@@ -1785,12 +2107,12 @@
     {
      "char": "dad",
      "pos": [
-      -0.9,
+      -0.7,
       0.3,
       0.2
      ],
      "anim": "sit",
-     "ry": 0.3,
+     "ry": 0.25,
      "face": {
       "expr": "cry"
      },

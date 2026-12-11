@@ -60,3 +60,11 @@ Engine v4 additions (2026-12-10), use them for detail/character identity:
 - actor hold={'type':'book', ...prop opts, 'off':[x,y,z], 'rot':[..], 'hand':'left'} attaches a prop to the hand.
 - anims: carry, think, hug, throw, dance, cry, hold, sneak (plus idle talk walk run wave shock scared cheer sad frozen sit sleep fly point facepalm laugh).
 - props: candle (flickering point light), torch (flickering, big light), nametag (text=...).
+
+## Review step (owner request 2026-12-11): before rendering any story, have a separate Claude agent review it
+Spawn a general-purpose agent that reads the story_src file + out/NNN/preview_s.jpg and HANDOFF style notes, scores it and lists concrete fixes; apply fixes, re-preview, then render. Reviewer's rules:
+1. If the narration names it, it must be visible in that frame (props, characters, the gag). Check previews for it.
+2. Write the hero's flaw first and the exact climax line where it flips. Narrator is "I" with a fixed v4 look.
+3. One running visual gag in ~80% of shots, as a visible object (name tags, clock, ghost behind the hero), not only a HUD number.
+4. No black/white-out/back-of-head frames; dark scenes get a candle/torch; FX must not cover the face on the key beat; text props readable at phone size (<=3 lines, big).
+5. First 3 seconds state the weird premise as a first-person fact; every shot gives someone an action verb (carry, hold, throw, sneak, hug).

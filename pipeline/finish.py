@@ -87,6 +87,32 @@ def SFX(name):
         n=int(SR*2.2);x=np.convolve(r.standard_normal(n),np.ones(30)/30,'same')*6;env=np.minimum(1,np.arange(n)/SR*4)*np.exp(-np.arange(n)/SR*.9);return x*env*.5
     if name=='gasp':
         n=int(SR*.6);x=np.convolve(r.standard_normal(n),np.ones(14)/14,'same')*3;return x*np.sin(np.linspace(0,np.pi,n))*.35
+    if name=='fanfare':  # epic brass hype: rising chord stabs
+        out=[]
+        for f0,d in [(262,.22),(330,.22),(392,.22),(523,1.2)]:
+            tt=L(d);x=sum(np.sign(np.sin(2*np.pi*f0*k*tt))/k**1.3 for k in (1,1.5,2,3))*np.minimum(1,tt*40)*np.exp(-tt*(1.2 if d>1 else 4));out.append(x*.25)
+        tt=L(1.9);timp=np.sin(2*np.pi*65*tt)*np.exp(-tt*3)*.5;y=np.concatenate(out);y=y+timp[:len(y)];return y
+    if name=='jaws':     # dun-dun... dun-dun
+        out=[]
+        for f0,d in [(41,.45),(44,.35),(41,.45),(44,.35)]:
+            tt=L(d);x=(np.sin(2*np.pi*f0*tt)+.6*np.sin(2*np.pi*f0*2*tt)+.3*np.sign(np.sin(2*np.pi*f0*3*tt)))*np.exp(-tt*3)*np.minimum(1,tt*30);out.append(x*.6)
+        return np.concatenate(out)
+    if name=='banjo':    # off-key plucks
+        out=[]
+        for f0 in [392,440,415,494,392,370,392]:
+            tt=L(.16);x=sum(np.sin(2*np.pi*f0*k*tt)*np.exp(-tt*(12+k*4))/k for k in range(1,6));out.append(x*.4)
+        return np.concatenate(out)
+    if name=='elevator':
+        tt=L(2.4);return sum(np.sin(2*np.pi*f*tt) for f in (262,330,392,494))*.06*np.minimum(1,tt*3)*np.exp(-tt*.4)
+    if name=='remix':    # sad trombone over a beat drop
+        tb=SFX('sad');n=int(SR*3.2);y=np.zeros(n);y[:len(tb)]+=tb[:n]*1.2
+        beat=60/128
+        for k in range(int(3.2/beat*2)):
+            s0=int(k*beat/2*SR);tt=L(.18)
+            if s0+len(tt)>n: break
+            if k%2==0: y[s0:s0+len(tt)]+=np.sin(2*np.pi*(50+120*np.exp(-tt*30))*tt)*np.exp(-tt*16)*.9
+            else: y[s0:s0+len(tt)]+=r.standard_normal(len(tt))*np.exp(-tt*40)*.25
+        return y
     return np.zeros(10)
 acc3=0
 for sc in st['scenes']:

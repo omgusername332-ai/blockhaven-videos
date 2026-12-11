@@ -398,7 +398,7 @@
      "pos": [
       -0.8,
       0,
-      1
+      0.6
      ],
      "anim": "idle",
      "ry": 0.3,
@@ -420,9 +420,9 @@
     {
      "char": "npc",
      "pos": [
-      1.4,
+      0.9,
       0,
-      0.6
+      1.6
      ],
      "anim": "idle",
      "face": {
@@ -460,8 +460,8 @@
    "cam": {
     "from": [
      0.3,
-     4.760000000000001,
-     14.120000000000001
+     5.0,
+     16.200000000000003
     ],
     "look": [
      0.3,
@@ -471,8 +471,8 @@
     "fov": 48,
     "to": [
      0.3,
-     4.5,
-     12.82
+     4.7,
+     14.700000000000001
     ]
    },
    "sfx": [
@@ -689,6 +689,54 @@
      "look": {
       "shirt": "#3a8bff"
      }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -1.2,
+      0,
+      2.4
+     ],
+     "anim": "dance",
+     "face": {
+      "expr": "laugh"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.3,
+      0,
+      2.6
+     ],
+     "anim": "dance",
+     "face": {
+      "expr": "evil"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
     }
    ],
    "setOpts": {
@@ -729,6 +777,13 @@
     "gap": 0.9,
     "clear": false
    },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.75,
+     "dur": 0.6
+    }
+   ],
    "cam": {
     "from": [
      0.0,
@@ -777,7 +832,7 @@
      "pos": [
       -0.4,
       0,
-      0.6
+      1.2
      ],
      "anim": "wave",
      "ry": 0.35,
@@ -811,7 +866,7 @@
     {
      "char": "kid",
      "pos": [
-      3.6,
+      2.2,
       0,
       1.6
      ],
@@ -831,6 +886,30 @@
       "hatColor": "#e0483c",
       "hatBand": "#ffffff"
      }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.9,
+      0,
+      2.2
+     ],
+     "anim": "sneak",
+     "face": {
+      "expr": "evil"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
     }
    ],
    "setOpts": {
@@ -846,13 +925,13 @@
     {
      "type": "box",
      "pos": [
-      -0.4,
-      2.534,
-      -0.35
+      -0.2,
+      3.234,
+      0.5
      ],
-     "w": 2.7520000000000002,
-     "h": 3.268,
-     "d": 1.204,
+     "w": 3.268,
+     "h": 4.816,
+     "d": 1.032,
      "color": "#ff5fa2",
      "rot": [
       0,
@@ -962,7 +1041,7 @@
     {
      "type": "sign",
      "pos": [
-      -1.4,
+      -0.9,
       0,
       0.6
      ],
@@ -972,7 +1051,7 @@
       "FRIDAY"
      ],
      "lift": 1.6,
-     "w": 3,
+     "w": 2.6,
      "h": 2.2,
      "bg": "#fff6dc",
      "ink": "#1d1630"
@@ -1009,18 +1088,18 @@
    },
    "cam": {
     "from": [
-     0.2,
+     0.0,
      4.3,
      12.76
     ],
     "look": [
-     0.2,
+     0,
      3,
      0.8
     ],
     "fov": 48,
     "to": [
-     0.2,
+     0.0,
      4.04,
      11.46
     ]
@@ -1164,9 +1243,9 @@
     {
      "type": "sign",
      "pos": [
-      -2.6,
+      -1.5,
       0,
-      -1
+      -0.4
      ],
      "lines": [
       "FREE PIZZA",
@@ -1176,6 +1255,30 @@
      "w": 2.4,
      "h": 1.4,
      "bg": "#ffcd1f"
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 4.4,
+     "pos": [
+      1.6,
+      3.4,
+      2
+     ],
+     "text": "ROOF POOL!",
+     "size": 30
+    },
+    {
+     "type": "bubble",
+     "at": 7.4,
+     "pos": [
+      2.6,
+      4,
+      0
+     ],
+     "text": "STELLA = ROBOT",
+     "size": 30
     }
    ],
    "cam": {
@@ -1232,7 +1335,7 @@
   },
   {
    "set": "room",
-   "text": "By Thursday, I couldn't fit through the door. Fifty goblins. Mom had to pass me dinner through the *window.*",
+   "text": "By Thursday, I couldn't fit through the door. Fifty goblins. Mom had to pass me dinner over a goblin *pile.*",
    "actors": [
     {
      "char": "kid",
@@ -1294,9 +1397,9 @@
    "crowd": {
     "n": 18,
     "area": [
-     -6,
-     6,
-     -4.6,
+     -4,
+     4,
+     -1,
      3
     ],
     "anim": "sneak",
@@ -1355,8 +1458,8 @@
      "slot": 0
     }
    ],
-   "vo": 4.657,
-   "dur": 4.98
+   "vo": 4.999,
+   "dur": 5.32
   },
   {
    "set": "room",
@@ -1512,7 +1615,7 @@
      "pos": [
       -2.2,
       1.2,
-      -4.2
+      -3.2
      ],
      "anim": "talk",
      "face": {
@@ -1562,13 +1665,13 @@
     {
      "type": "box",
      "pos": [
-      -2.2,
-      3.5659999999999994,
-      -5.15
+      -2.0,
+      4.266,
+      -3.9000000000000004
      ],
-     "w": 2.7520000000000002,
-     "h": 3.268,
-     "d": 1.204,
+     "w": 3.268,
+     "h": 4.816,
+     "d": 1.032,
      "color": "#ff5fa2",
      "rot": [
       0,
@@ -1666,10 +1769,10 @@
    "crowd": {
     "n": 20,
     "area": [
-     -6,
-     6,
-     -9,
-     -5.2
+     -3.5,
+     3.5,
+     -7.5,
+     -4.8
     ],
     "anim": "sneak",
     "char": "npc",
@@ -1702,19 +1805,19 @@
    "cam": {
     "from": [
      0.0,
-     4.6,
-     6.0
+     6.4,
+     7.0
     ],
     "look": [
      0,
-     3.6,
+     3,
      -4
     ],
     "fov": 50,
     "to": [
      0.0,
-     4.4,
-     4.800000000000001
+     6.0,
+     5.800000000000001
     ]
    },
    "sfx": [
@@ -1788,7 +1891,40 @@
       "hair": "#7ac74f",
       "tag": "GARY"
      },
-     "keep": true
+     "keep": true,
+     "show": [
+      0,
+      0.18
+     ]
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -1.6,
+      1.2,
+      -3
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "blank"
+     },
+     "scale": 0.75,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f",
+      "tag": "I'M FINE"
+     },
+     "keep": true,
+     "show": [
+      0,
+      0.72
+     ]
     }
    ],
    "setOpts": {
@@ -1900,7 +2036,7 @@
      "bg": "#3a8a2a",
      "val": "{n}",
      "from": 50,
-     "to": 1,
+     "to": 0,
      "delay": 0.8,
      "dur": 9,
      "slot": 0
@@ -1991,7 +2127,7 @@
     "to": [
      0.0,
      6.0,
-     9.0
+     13.0
     ]
    },
    "sfx": [
@@ -2023,7 +2159,7 @@
      "pos": [
       -0.6,
       1.2,
-      -4.2
+      -3.2
      ],
      "anim": "talk",
      "face": {
@@ -2073,13 +2209,13 @@
     {
      "type": "box",
      "pos": [
-      -0.6,
-      3.5659999999999994,
-      -5.15
+      -0.39999999999999997,
+      4.266,
+      -3.9000000000000004
      ],
-     "w": 2.7520000000000002,
-     "h": 3.268,
-     "d": 1.204,
+     "w": 3.268,
+     "h": 4.816,
+     "d": 1.032,
      "color": "#ff5fa2",
      "rot": [
       0,
@@ -2094,9 +2230,9 @@
     {
      "type": "box",
      "pos": [
-      -0.6,
+      -0.4,
       2.2,
-      -5.4
+      -4.2
      ],
      "w": 2.4,
      "h": 0.6,
@@ -2297,11 +2433,11 @@
     {
      "char": "mom",
      "pos": [
-      -1.8,
+      -1.0,
       1.2,
       -4.2
      ],
-     "anim": "cry",
+     "anim": "shock",
      "face": {
       "expr": "cry"
      },
@@ -2313,7 +2449,8 @@
       "shirt": "#ffffff",
       "stripe": "#ff5fa2",
       "pants": "#ff5fa2",
-      "tag": "PRESIDENT"
+      "tag": "PRESIDENT",
+      "skin": "#7ac74f"
      }
     },
     {
@@ -2355,12 +2492,12 @@
     }
    ],
    "crowd": {
-    "n": 16,
+    "n": 12,
     "area": [
-     -8,
-     -2.6,
-     -8,
-     -2.4
+     -3.5,
+     0.5,
+     -7,
+     -3
     ],
     "anim": "dance",
     "char": "npc",
@@ -2563,7 +2700,11 @@
      "text": "MY GOBLINS:",
      "at": 0,
      "bg": "#3a8a2a",
-     "val": "1",
+     "val": "{n}",
+     "from": 0,
+     "to": 1,
+     "delay": 4.4,
+     "dur": 0.2,
      "slot": 0
     }
    ],

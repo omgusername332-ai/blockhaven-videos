@@ -60,6 +60,7 @@ Engine v4 additions (2026-12-10), use them for detail/character identity:
 - actor hold={'type':'book', ...prop opts, 'off':[x,y,z], 'rot':[..], 'hand':'left'} attaches a prop to the hand.
 - anims: carry, think, hug, throw, dance, cry, hold, sneak (plus idle talk walk run wave shock scared cheer sad frozen sit sleep fly point facepalm laugh).
 - props: candle (flickering point light), torch (flickering, big light), nametag (text=...).
+- actor flags: flat=True (paper-thin, e.g. a shadow on a wall; use rx=-1.57 and y>=.2 to lay it on the sidewalk), noFace=True, keep=True (never auto-hidden as a camera blocker; npc and shadow chars are otherwise hidden when on the camera line).
 
 ## Review step (owner request 2026-12-11): before rendering any story, have a separate Claude agent review it
 Spawn a general-purpose agent that reads the story_src file + out/NNN/preview_s.jpg and HANDOFF style notes, scores it and lists concrete fixes; apply fixes, re-preview, then render. Reviewer's rules:

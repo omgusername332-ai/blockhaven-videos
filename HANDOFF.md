@@ -89,3 +89,10 @@ Engine v5: pose crossfade between anims (smooth, 0.32 s; actor `blend` overrides
 Aura-style floating label: actor `aura=-47000` (number or text like 'NPC'), `auraTo`, `auraAt=[u0,u1]` counts it; crowds take `auras=[...]`.
 Framing rule: portrait 9:16 = narrow horizontal view (~4 units wide at 10 units). Keep foreground actors out of the camera line; check every shot with dbg.js (now writes to $SCR or out/_dbg; DW=360 for bigger frames).
 Gotchas: crowds must be passed as `crowd=CR(...)` (a positional CR breaks the engine); FX `at` <= 1 is a FRACTION of the scene, > 1 is seconds (sfx times are always seconds).
+
+## v5 loop workflow (2026-12-11, owner asleep: "keep making videos until tokens run out")
+1. Write `pipeline/story_src/NNN.py` (v5 recipe above). Use the per-story `cam(..., k=1.3)` wrapper (pulls manual cameras back; portrait is narrow) and `scam` (k=1) for stage shots.
+2. `python3 story_src/NNN.py && python3 tts.py NNN-slug && node preview.js NNN-slug`, look at out/NNN/preview_s.jpg, fix, then spawn the reviewer agent (rules in "Review step"), apply fixes, check key beats with `SCR=... node dbg.js NNN-slug t1,t2`.
+3. Queue render: `./rq.sh NNN-slug` (waits for running renders). Chain after a specific one: `until grep -q RENDER_END out/PREV/render.log; do sleep 15; done; ./rq.sh NNN-slug`. Render ~3 fps at 720p (a 2-min Short ~20-25 min).
+4. After RENDER_END: `python3 review.py NNN-slug` (look at review.jpg), then `python3 pub2.py NNN-slug` (720p copy + queue.json in scratchpad pub/, updates pipeline/page2.json), copy final.mp4 to repo root NNN.mp4, append to posting.json queue, publish_files to queue page 2 (PjERLnf72W4UpTHX35j3qN) with NNN.mp4, NNN.jpg, queue.json; commit + push.
+Stage set: keep the audience at z 8.5-12.5 and wide cameras high (y 11-12, z 19) or the audience blocks the stage. Props: dragon, fire, bubbles (animated); actors take show=[u0,u1]; SFX also fanfare, jaws, banjo, elevator, remix.

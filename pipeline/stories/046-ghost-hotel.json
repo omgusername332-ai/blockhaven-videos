@@ -1,0 +1,1885 @@
+{
+ "title": "Our House Is a Ghost Hotel",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "set": "room",
+   "text": "My little brother Bean is six. And every single morning at breakfast, he says *good* *morning* to the *empty* *chair.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "anim": "wave",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "bean",
+     "scale": 0.72,
+     "look": {
+      "hairType": "short",
+      "hair": "#e8b030",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#3a4a8a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.8,
+      0,
+      0.8
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      0,
+      0.3,
+      -1.6
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#f0e0b0"
+   },
+   "cards": [
+    {
+     "text": "ME (12)",
+     "at": 0.6,
+     "dur": 1.6,
+     "sub": "DOES NOT BELIEVE IN GHOSTS",
+     "color": "#3aa7c9"
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0
+    }
+   ],
+   "vo": 5.945,
+   "dur": 6.27
+  },
+  {
+   "set": "room",
+   "text": "That's Boris, Bean says. He died in eighteen ninety. He likes *toast.* I told him Boris was *imaginary.* The toast disappeared *anyway.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS (1890)",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     },
+     "hold": {
+      "type": "sandwich",
+      "scale": 0.5,
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#f0e0b0"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.6,
+     "x": 0.5,
+     "y": 0.42,
+     "r": 150
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 8.203,
+   "dur": 8.52
+  },
+  {
+   "set": "room",
+   "text": "Bean says there's a ghost in the bathroom who sings opera. A ghost on the stairs who trips *everybody.* And a ghost in the fridge who just likes it *cold.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      -2.4,
+      0.5,
+      -1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "LUIGI",
+      "hairType": "short",
+      "hat": "beanie",
+      "hatColor": "#eef3ff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      0.4,
+      0.2,
+      -2.2
+     ],
+     "anim": "sneak",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "TRIPPY"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      3,
+      0.3,
+      -4
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "FRANK"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#f0e0b0"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1,
+     "pos": [
+      -2.4,
+      7.4,
+      -1
+     ],
+     "text": "\u266a LAAA \u266a",
+     "size": 36
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 8.802,
+   "dur": 9.12
+  },
+  {
+   "set": "room",
+   "text": "I said, Bean, ghosts aren't real. And if they were... they definitely wouldn't wear *name* *tags.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#f0e0b0"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": "me",
+     "text": "GHOSTS AREN'T REAL.",
+     "size": 34
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.348,
+   "dur": 5.67
+  },
+  {
+   "set": "room",
+   "text": "Then weird stuff started happening. Dad's newspaper turned its pages by itself. Every morning. At the *crossword.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -1.2,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "ry": 0.4,
+     "face": {
+      "expr": "shock"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      1.6,
+      0.5,
+      -0.2
+     ],
+     "anim": "think",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "MARGARET",
+      "hairType": "bun",
+      "hat": null
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#e8c8a8",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock",
+     "tv"
+    ]
+   },
+   "props": [
+    {
+     "type": "letter",
+     "pos": [
+      0,
+      3.4,
+      1.2
+     ],
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.8,
+     "pos": [
+      1.6,
+      7.4,
+      -0.2
+     ],
+     "text": "7 across: BOO",
+     "size": 34
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0
+    }
+   ],
+   "vo": 6.913,
+   "dur": 7.23
+  },
+  {
+   "set": "room",
+   "text": "My video games kept saving over my file. Level ninety-nine, gone. And someone had played *forty* *hours* *of* *fishing.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -2.6,
+      0.4,
+      -1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "OTTO",
+      "hat": "bucket",
+      "hatColor": "#eef3ff"
+     },
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#e8c8a8",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock",
+     "tv"
+    ],
+    "time": "afternoon"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 0.8,
+     "dur": 0.8
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "MY SAVE FILE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "DELETED",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.823,
+   "dur": 7.14
+  },
+  {
+   "set": "room",
+   "text": "Obviously, it was Bean. So I told Mom. And Bean got *grounded.* He looked at me like I'd broken his *whole* *heart.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      0.4
+     ],
+     "anim": "point",
+     "ry": 0.5,
+     "face": {
+      "expr": "angry"
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.6,
+      0,
+      1
+     ],
+     "anim": "cry",
+     "ry": -0.4,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "bean",
+     "scale": 0.72,
+     "look": {
+      "hairType": "short",
+      "hair": "#e8b030",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#3a4a8a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.6,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#e8c8a8",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock",
+     "tv"
+    ]
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,80,160,.12)"
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.583,
+   "dur": 6.9
+  },
+  {
+   "set": "room",
+   "text": "That night, Bean slid something under my door. Cardboard goggles. With a note. *Just* *look.* *Please.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      0.25,
+      2
+     ],
+     "w": 1.1,
+     "h": 0.45,
+     "d": 0.4,
+     "color": "#c89058"
+    },
+    {
+     "type": "letter",
+     "pos": [
+      0.9,
+      0.12,
+      2.6
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 1.2,
+     "x": 0.5,
+     "y": 0.72,
+     "r": 110
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     2.6,
+     6.6
+    ],
+    "look": [
+     0.3,
+     0.4,
+     2.2
+    ],
+    "fov": 40,
+    "to": [
+     0.3,
+     2.2,
+     5.6
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.698,
+   "dur": 6.02
+  },
+  {
+   "set": "room",
+   "text": "I put them on. Just to prove him wrong. And the room was *full.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "me",
+     "animAt": [
+      [
+       1.8,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     },
+     "hold": {
+      "type": "box",
+      "w": 1.1,
+      "h": 0.45,
+      "d": 0.4,
+      "color": "#c89058",
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 1.8,
+     "dur": 1
+    },
+    {
+     "type": "flash",
+     "at": 1.8,
+     "dur": 0.3,
+     "color": "#dfe8ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "0",
+     "slot": 0
+    }
+   ],
+   "vo": 3.21,
+   "dur": 3.53
+  },
+  {
+   "set": "room",
+   "text": "Ghosts. On my bed. On my shelf. Hanging from my ceiling fan. Forty of them. All wearing name tags. All staring *right* *at* *me.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      -3,
+      0.5,
+      -1.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -0.6,
+      0.5,
+      -3
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "LUIGI",
+      "hat": "beanie",
+      "hatColor": "#eef3ff"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      2.2,
+      0.5,
+      -2
+     ],
+     "anim": "think",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "MARGARET",
+      "hairType": "bun"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3.8,
+      0.5,
+      0
+     ],
+     "anim": "dance",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "OTTO",
+      "hat": "bucket",
+      "hatColor": "#eef3ff"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      0.8,
+      3.6,
+      -0.4
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "happy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "FRANK"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -4.6,
+      0.2,
+      1.4
+     ],
+     "anim": "sneak",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "TRIPPY"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      5,
+      0.5,
+      -3.4
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "NAN",
+      "hairType": "long"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.2
+    },
+    {
+     "type": "glitch",
+     "at": 0.2,
+     "dur": 0.4
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "{n}",
+     "from": 1,
+     "to": 40,
+     "delay": 0.4,
+     "slot": 0
+    }
+   ],
+   "vo": 7.422,
+   "dur": 7.74
+  },
+  {
+   "set": "room",
+   "text": "Boris waved. Hello, Bean's brother. We've heard *so* *much* *about* *you.* None of it *good.*",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS (1890)",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.6,
+     "pos": [
+      0,
+      7.2,
+      0
+     ],
+     "text": "Hello, brother.",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0
+    }
+   ],
+   "vo": 4.723,
+   "dur": 5.04
+  },
+  {
+   "set": "room",
+   "text": "I screamed. They screamed. Luigi screamed in *opera.* And Trippy tripped over *my* *foot.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     },
+     "hold": {
+      "type": "box",
+      "w": 1.1,
+      "h": 0.45,
+      "d": 0.4,
+      "color": "#c89058",
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -2.6,
+      0.5,
+      -0.6
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "LUIGI",
+      "hat": "beanie",
+      "hatColor": "#eef3ff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.4,
+      0.2,
+      -0.2
+     ],
+     "anim": "shock",
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "TRIPPY"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.2,
+     "dur": 0.2
+    },
+    {
+     "type": "bubble",
+     "at": 0.5,
+     "pos": "me",
+     "text": "AAAAH!",
+     "size": 50
+    },
+    {
+     "type": "bubble",
+     "at": 1.4,
+     "pos": [
+      -2.6,
+      7.4,
+      -0.6
+     ],
+     "text": "\u266a AAAAH \u266a",
+     "size": 38
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.927,
+   "dur": 5.25
+  },
+  {
+   "set": "room",
+   "text": "Then the door opened. It was Mom. She looked at the ghosts... and *sighed.* Boris. *Rent* *was* *due* *Tuesday.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": 0.5,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "mom"
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.8,
+      0.5,
+      -0.4
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "worried"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": "mom",
+     "text": "RENT. TUESDAY.",
+     "size": 40
+    },
+    {
+     "type": "zoom",
+     "at": 2.6,
+     "dur": 0.8
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.704,
+   "dur": 6.02
+  },
+  {
+   "set": "room",
+   "text": "Mom could see them too. She'd *always* seen them. Our house was a *ghost* *hotel.* And Mom was the *manager.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "tag": "MANAGER"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#e8c8a8",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock",
+     "tv"
+    ]
+   },
+   "crowd": {
+    "n": 10,
+    "area": [
+     -7,
+     7,
+     -4.5,
+     -2
+    ],
+    "anim": "wave",
+    "exprs": [
+     "joy"
+    ],
+    "ry": 0,
+    "look": {
+     "skin": "#e6efff",
+     "shirt": "#d6e2ff",
+     "stripe": "#eef3ff",
+     "sleeve": "#d6e2ff",
+     "pants": "#c8d6ff",
+     "shoes": "#c8d6ff",
+     "hair": "#dfe8ff"
+    }
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 1.6
+    }
+   ],
+   "cards": [
+    {
+     "text": "BLOCKHAVEN GHOST HOTEL",
+     "at": 1.8,
+     "dur": 2.2,
+     "sub": "EST. 1890 \u00b7 NO VACANCY",
+     "color": "#b0c4ff"
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.783,
+   "dur": 6.1
+  },
+  {
+   "set": "room",
+   "text": "Bean wasn't lying. Not once. I was the one who didn't *listen.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#e8c8a8",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock",
+     "tv"
+    ]
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(60,80,160,.15)"
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.446,
+   "dur": 3.77
+  },
+  {
+   "set": "room",
+   "text": "So I knocked on Bean's door. I'm sorry, I said. You were right. And I told Mom the *truth* about the video games.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "bean",
+     "scale": 0.72,
+     "look": {
+      "hairType": "short",
+      "hair": "#e8b030",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#3a4a8a"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "hud": [
+    {
+     "text": "TIMES I SAID SORRY:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "1",
+     "slot": 0
+    }
+   ],
+   "vo": 6.816,
+   "dur": 7.14
+  },
+  {
+   "set": "room",
+   "text": "Bean thought about it for a long time. Then he *hugged* me. The ghosts all clapped. Luigi cried *in* *opera.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.8,
+      0,
+      1
+     ],
+     "anim": "hug",
+     "ry": 0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0.8,
+      0,
+      1.4
+     ],
+     "anim": "hug",
+     "ry": -0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "bean",
+     "scale": 0.72,
+     "look": {
+      "hairType": "short",
+      "hair": "#e8b030",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#3a4a8a"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -3.6,
+      0.5,
+      -1.6
+     ],
+     "anim": "cry",
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "LUIGI",
+      "hat": "beanie",
+      "hatColor": "#eef3ff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3.6,
+      0.5,
+      -1.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "BORIS",
+      "hat": "top",
+      "hatColor": "#e8eeff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#3aa7c9"
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 0.8
+    },
+    {
+     "type": "bubble",
+     "at": 2.4,
+     "pos": [
+      -3.6,
+      7.4,
+      -1.6
+     ],
+     "text": "\u266a BRAVOOO \u266a",
+     "size": 34
+    }
+   ],
+   "hud": [
+    {
+     "text": "TIMES I SAID SORRY:",
+     "at": 0,
+     "bg": "#3ecf6e",
+     "val": "1",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.153,
+   "dur": 6.47
+  },
+  {
+   "set": "room",
+   "text": "Now Bean and I run the night shift together. Fresh towels for Margaret. Extra toast for Boris. And absolutely *no* *fishing* *games* for Otto.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      0,
+      1
+     ],
+     "anim": "carry",
+     "ry": 0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "me",
+     "look": {
+      "hairType": "messy",
+      "hair": "#3a2a20",
+      "shirt": "#3aa7c9",
+      "tag": null
+     },
+     "hold": {
+      "type": "box",
+      "w": 1.4,
+      "h": 0.8,
+      "d": 1,
+      "color": "#ffffff",
+      "off": [
+       -0.74,
+       -2.2,
+       0.9
+      ]
+     }
+    },
+    {
+     "char": "pia",
+     "pos": [
+      0.6,
+      0,
+      1.2
+     ],
+     "anim": "hold",
+     "ry": -0.2,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "bean",
+     "scale": 0.72,
+     "look": {
+      "hairType": "short",
+      "hair": "#e8b030",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#3a4a8a"
+     },
+     "hold": {
+      "type": "candle",
+      "off": [
+       0,
+       -2.1,
+       0.35
+      ],
+      "power": 1.2
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      3,
+      0.5,
+      -1
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "sad"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "OTTO",
+      "hat": "bucket",
+      "hatColor": "#eef3ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#e8c8a8",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "shelf"
+    ]
+   },
+   "props": [
+    {
+     "type": "candle",
+     "pos": [
+      -4.4,
+      3.2,
+      -4.4
+     ]
+    }
+   ],
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0
+    },
+    {
+     "text": "GUEST RATING:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "\u2605\u2605\u2605\u2605\u2605",
+     "pos": "top2",
+     "ink": "#1d1630",
+     "slot": 1
+    }
+   ],
+   "vo": 8.652,
+   "dur": 8.97
+  },
+  {
+   "set": "room",
+   "text": "Oh, and Dad? Dad still can't see them. He's been sitting on Frank every single morning for *eleven* *years.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0.9,
+      0,
+      0.8
+     ],
+     "anim": "sit",
+     "ry": -0.3,
+     "face": {
+      "expr": "smile"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      -0.9,
+      0.3,
+      0.2
+     ],
+     "anim": "sit",
+     "ry": 0.3,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "sleeve": "#d6e2ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff",
+      "tag": "FRANK"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "furniture": [
+     "counter",
+     "fridge",
+     "clock",
+     "frames"
+    ],
+    "cakes": false,
+    "wall": "#f0e0b0"
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": [
+      -0.9,
+      6.6,
+      0.2
+     ],
+     "text": "every. day.",
+     "size": 36
+    }
+   ],
+   "cards": [
+    {
+     "text": "POOR FRANK",
+     "at": 4.6,
+     "dur": 1.8,
+     "sub": "11 YEARS",
+     "color": "#b0c4ff"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     4.4,
+     9.5
+    ],
+    "look": [
+     0,
+     3.2,
+     0.4
+    ],
+    "fov": 42,
+    "to": [
+     0,
+     4.2,
+     8.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "GHOSTS I CAN SEE:",
+     "at": 0,
+     "bg": "#5a6ad0",
+     "val": "40",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "GUEST RATING:",
+     "at": 0,
+     "bg": "#ffcd1f",
+     "val": "\u2605\u2605\u2605\u2605\u2605",
+     "pos": "top2",
+     "ink": "#1d1630",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.973,
+   "dur": 6.29
+  }
+ ]
+}

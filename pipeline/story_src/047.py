@@ -1,5 +1,10 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from sb import *
+import sb as _sb
+def cam(frm, look, to=None, k=1.35, **kw):
+    # portrait frames are narrow: pull manual cameras back from the look point
+    f = lambda p: [look[i] + (p[i] - look[i]) * k for i in range(3)]
+    return _sb.cam(f(frm), look, to=f(to) if to else None, **kw)
 
 # v5 style (owner refs 2026-12-11): "In this town, X" hook + rapid rule montage, named rival, flaw -> payoff,
 # meme lines, character voice lines (<<voice|...>>), meme SFX, running visual gag = aura score over every head.
@@ -19,18 +24,18 @@ def npc(x, z, anim='walk', face='blank', **kw): return A('npc', x, z, anim, face
 def AURA(v, **kw): return {0: H("MY AURA:", v, bg='#e0283a' if str(v).startswith('-') else '#1d9a5a', **kw)}
 TOWN = lambda **o: {'shops': shops('CAFE'), **o}
 SCHOOL = lambda **o: {'wall': '#bfe0ff', 'furniture': ['lockers', 'clock', 'banner'], 'bannerText': o.pop('banner', 'AURA WEEK!'), **o}
-FAIR = lambda **o: {'theme': 'festival', 'time': 'golden', **o}
+FAIR = lambda **o: {'theme': 'festival', 'time': 'golden', 'ambient': False, **o}
 
 # ---------------- HOOK: the world rule, stated as fact in the first seconds ----------------
 st.sc('street', "In this town, everyone has an *aura* score floating over their head. Mine is minus forty-seven *thousand.*",
       me(0, 1, 'idle', 'worried', at=[[2.4, 'facepalm', 'worried']]), A('mom', -3.2, 0.2, 'walk', 'smile', aura=12400, ry=RIGHT, to=(-1.6, 0.2)), A('dad', 3.4, -0.4, 'idle', 'happy', aura=8800, ry=-0.4),
       o=TOWN(time='morning'), cam=cam((0.6, 5.2, 15), (0, 4.6, 0), to=(0.3, 5.4, 9.5), fov=44), autoShots=False, sfx=[[2.9, 'boom', .8]],
       fx=[FX('zoom', 2.8, 0.6)])
-st.sc('street', "Hold the door for a grandma? Plus five hundred. Trip on the stairs? Minus two thousand.",
-      A('gus', -1.6, 0.4, 'walk', 'joy', aura=500, auraTo=1000, auraAt=[.05, .3], ry=RIGHT, to=(0.4, 0.4)), A('kid', -3.6, -1.6, 'hold', 'smile', aura=300, ry=0.8, look={'shirt': '#3a8bff'}),
-      A('npc', 2.8, -1.2, 'idle', 'shock', aura=1200, auraTo=-800, auraAt=[.6, .8], ry=-0.3, look={'shirt': '#7a4cff'}, at=[[1.9, 'sleep', 'dizzy']]),
-      o=TOWN(), shots=[{'at': 0, 'cam': cam((-0.4, 5.4, 12), (-0.4, 4, 0), to=(0.2, 5.2, 11))}, {'at': .52, 'cam': cam((4.6, 4.6, 8.4), (2.8, 1.6, -1.2), to=(4.2, 4.4, 7.6), fov=44)}],
-      sfx=[[0.6, 'ding', .7], [2.2, 'crunch', .8]])
+st.sc('street', "Carry someone's groceries? Plus five hundred. Trip over *nothing?* Minus two thousand.",
+      A('gus', -1.6, 0.4, 'carry', 'joy', aura=500, auraTo=1000, auraAt=[.05, .3], hold={'type': 'crate', 'w': 1.4, 'h': 1, 'd': 1, 'off': [0, -2, 1]}, ry=RIGHT, to=(0, 0.4)), A('kid', -3.6, -1.6, 'cheer', 'smile', aura=300, ry=0.8, look={'shirt': '#3a8bff'}),
+      A('npc', 2.6, -1.2, 'walk', 'smile', aura=1200, auraTo=-800, auraAt=[.6, .8], ry=-0.3, look={'shirt': '#7a4cff'}, at=[[2.4, 'sleep', 'dizzy']]),
+      o=TOWN(), shots=[{'at': 0, 'cam': cam((-0.6, 5.2, 12), (-0.6, 4, 0), to=(-0.2, 5.2, 11))}, {'at': .52, 'cam': cam((3.6, 4.6, 10), (2.6, 2.4, -1.2), to=(3.4, 4.6, 9.2), fov=46)}],
+      sfx=[[0.6, 'ding', .7], [2.6, 'crunch', .8]])
 st.sc('room', "Say you too when the waiter says enjoy your meal? *Minus* *five* *thousand.* Wave back at someone who wasn't waving at you? Ten thousand. Gone.",
       A('kid', -1.4, 0.4, 'wave', 'smile', aura=2000, auraTo=-8000, auraAt=[.55, .85], ry=0.5, look={'shirt': '#22b8a8'}, at=[[2.6, 'idle', 'worried'], [3.8, 'wave', 'happy'], [5.2, 'facepalm', 'sad']]),
       A('teacher', 2, -0.6, 'hold', 'neutral', aura=3000, ry=-0.5, hold={'type': 'cake', 'scale': .45, 'off': [0, -2.1, .5]}),
@@ -45,50 +50,56 @@ st.sc('room', "I'm Nico. In second grade, I called my teacher *Mom.* In front of
       sfx=[[2.3, 'scratch', .7]], fx=[FX('bubble', 1.6, on='me', text='Thanks, Mom!', size=34), FX('tint', 0, color='rgba(255,200,120,.12)')],
       cam=cam((0.4, 4.6, 10.4), (-0.6, 3.4, -0.4), to=(0.5, 4.4, 9.2), fov=46), autoShots=False, crowd=CR(8, [-6, 6, 2.6, 5.4], 'laugh', ry=BACK, exprs=['laughcry', 'laugh']))
 st.sc('street', "My problem? I try *way* too hard. Sunglasses at night? Minus three thousand. I walked into a pole.",
-      me(-1.4, 1, 'walk', 'smug', aura=-44000, auraTo=-47000, auraAt=[.6, .75], ry=RIGHT, to=(0.9, 1), look={'goggles': True}, at=[[2.7, 'sleep', 'dizzy']]),
+      me(-1.2, 0.2, 'walk', 'smug', aura=-44000, auraTo=-47000, auraAt=[.6, .75], ry=0.5, to=(0.6, 1), look={'goggles': True}, at=[[2.7, 'sleep', 'dizzy']]),
+      P('lamp', 1.3, 0, 0.6), P('torch', -2.8, 0, -1.2),
       o=TOWN(time='night'), sfx=[[2.6, 'crunch', 1]], fx=[FX('ring', 2.6, .8, x=.5, y=.5, color='#ffcd1f')],
-      cam=cam((2.8, 4.4, 9.6), (-0.2, 3.4, 0.8), to=(2.4, 4.2, 9), fov=46), autoShots=False, hud={})
+      cam=cam((0.2, 4.4, 9.6), (0.4, 3.4, 1), to=(0.4, 4.2, 8.6), fov=46), autoShots=False, hud={})
 
 # ---------------- RIVAL + STAKES ----------------
 st.sc('room', "And then there's Chad. Aura: one *million.* Chad doesn't even try. He just leans on stuff and the wind blows his hair.",
-      chad(-1.6, -3.6, 'idle', 'smug', ry=0.4), A('kid', 2, 0.4, 'cheer', 'love', aura=900, ry=-0.9, look={'shirt': '#ff5fa2', 'hairType': 'ponytail'}), A('kid', 3.6, -1.4, 'shock', 'star', aura=1500, ry=-0.9),
-      me(4.6, 2.6, 'idle', 'angry', ry=-1.2), o=SCHOOL(), fx=[FX('sparkle', 1.2, on='chad', r=150), FX('speed', 2.6, 1.2, dir='h')],
-      cards=[CARD('CHAD', 0.2, sub='AURA FARMER', dur=1.6, color='#ffd23a', y=.14)], sfx=[[3.0, 'whoosh', .7]])
+      chad(-0.6, -4.2, 'idle', 'smug', ry=0.5, rz=0.12), A('kid', -3.4, 0.4, 'cheer', 'love', aura=900, ry=0.6, look={'shirt': '#ff5fa2', 'hairType': 'ponytail'}),
+      me(2.4, 1.6, 'idle', 'angry', ry=-0.6), o=SCHOOL(), fx=[FX('sparkle', 1.2, on='chad', r=150), FX('speed', 2.6, 1.6, dir='h')],
+      cards=[CARD('CHAD', 0.2, sub='AURA FARMER', dur=1.6, color='#ffd23a', y=.14)], sfx=[[3.0, 'whoosh', .7]],
+      cam=cam((0.4, 4.8, 10), (0.2, 4, -2.4), to=(0.3, 4.8, 9), fov=50), autoShots=False)
 st.sc('street', "But here's the scary part. Hit minus *fifty* *thousand,* and you become an NPC. Forever.",
-      npc(-2, 0.6, ry=RIGHT, to=(1.6, 0.6)), npc(2.6, -0.6, ry=LEFT, to=(-1, -0.6), look={'shirt': '#a8a8b8'}), npc(-4.6, -1.6, 'idle', ry=0.2),
-      o=TOWN(time='dusk'), fx=[FX('tint', 0, color='rgba(80,80,120,.25)'), FX('vignette', 0)], sfx=[[2.2, 'boom', .7]],
-      cam=cam((0, 4.4, 12), (0, 3.6, 0), to=(0, 4.6, 10.4), fov=44), autoShots=False)
+      A('kid', 0, 0.6, 'idle', 'shock', aura=-49990, auraTo='NPC', auraAt=[.6, .62], look={'shirt': '#3ecf6e'}, at=[[3.0, 'walk', 'blank']]), npc(-3.2, -1, 'walk', ry=0.6, to=(-2.2, 0)), npc(3.2, -1.2, 'walk', ry=-0.6, to=(2.4, 0), look={'shirt': '#a8a8b8'}),
+      o=TOWN(time='dusk'), fx=[FX('tint', 0, color='rgba(80,80,120,.25)'), FX('vignette', 0), FX('flash', 2.9, 0.3, color='#c8c8d8')], sfx=[[2.9, 'boom', .8]],
+      cam=cam((0, 5, 14), (0, 4.2, 0), to=(0, 5, 12.4), fov=46), autoShots=False)
 st.sc('street', "They walk in circles all day, saying the same thing. <<am_onyx|Nice weather.>> <<am_onyx|Nice weather.>> That was Mr. Dale. He told one bad joke at a *funeral.*",
-      npc(0, 1, 'walk', ry=RIGHT, to=(1.8, 1), look={'hairType': 'bald'}), me(-3, 1.4, 'scared', 'scared', ry=0.9),
-      o=TOWN(time='dusk'), fx=[FX('bubble', 1.02, pos=[0.9, 7.3, 1], text='Nice weather.', size=34), FX('tint', 0, color='rgba(80,80,120,.2)')],
-      cam=cam((-1, 4.8, 9), (-0.6, 3.8, 1.2), to=(-0.8, 4.6, 8), fov=44), autoShots=False)
+      npc(1.2, -2, 'walk', ry=FRONT, to=(1.2, 1.0), look={'hairType': 'bald'}), me(-1.4, 1.4, 'scared', 'scared', ry=0.5),
+      o=TOWN(time='dusk'), fx=[FX('bubble', 1.02, pos=[1.2, 7.3, 0], text='Nice weather.', size=34), FX('tint', 0, color='rgba(80,80,120,.2)')],
+      cards=[CARD('FUNERAL JOKE', 4.4, sub='-50,000', dur=1.2, y=.14)],
+      cam=cam((0, 4.6, 10.5), (0, 4, 0), to=(0, 4.6, 9.4), fov=44), autoShots=False)
 
 # ---------------- PLAN: 7 days ----------------
 st.sc('room', "So I made a plan. Seven days. Get my aura positive before Founders Day. Step one: a skateboard trick.",
-      me(0, 1, 'think', 'smug', aura=-47000), pia(-2.8, 0, 'idle', 'neutral', hold={'type': 'cup', 'off': [0, -2.1, .5]}),
-      P('sign', 2.8, 0, -5.4, lines=['AURA PLAN', 'DAY 1 / 7', '1. SKATEBOARD'], lift=3.2, w=3.2, h=2.2, bg='#fff6dc', ink='#1d1630', posts=False),
-      o={'night': False, 'furniture': ['bed', 'desk', 'poster', 'rug', 'shelf'], 'blanket': '#ff7a1f'}, hud={1: H("DAY", "1/7", bg='#1d1630', pos='top2')})
+      me(-0.4, 1, 'think', 'smug', aura=-47000), pia(-2.6, 0.4, 'idle', 'neutral', ry=0.4, hold={'type': 'cup', 'off': [0, -2.1, .5]}),
+      P('sign', 1.8, 0, -2.6, lines=['AURA PLAN', 'DAY 1 / 7', '1. SKATEBOARD'], lift=2.8, w=2.8, h=2.0, bg='#fff6dc', ink='#1d1630'),
+      o={'night': False, 'furniture': ['bed', 'desk', 'poster', 'rug', 'shelf'], 'blanket': '#ff7a1f'}, hud={1: H("DAY", "1/7", bg='#1d1630', pos='top2')},
+      cam=cam((0.2, 4.6, 10.6), (0, 4, -1), to=(0.2, 4.6, 9.6), fov=48), autoShots=False)
 st.sc('park', "I landed it. On my *face.* Minus fifteen hundred.",
-      me(0, 0.6, 'fly', 'shock', aura=-47000, auraTo=-48500, auraAt=[.45, .7], spinZ=3, y=1.2, to=(1.6, 0.4, 0.6), at=[[1.3, 'sleep', 'dizzy']]),
-      P('crate', -2.4, 0.4, 0.8, w=2, h=.8, d=1.2), o={'time': 'afternoon'}, sfx=[[1.2, 'crunch', 1], [1.6, 'sad', .5]], hud={1: H("DAY", "2/7", bg='#1d1630', pos='top2')},
-      cam=cam((4.4, 4.2, 11), (0.8, 2.6, 0.4), to=(3.8, 4.2, 9.6), fov=46), autoShots=False)
-st.sc('room', "Day four, I tried to serenade my crush, Maya. My guitar string snapped and hit *me* in the eye.",
-      me(1, 1.2, 'hold', 'love', ry=-0.6, aura=-48500, auraTo=-49800, auraAt=[.6, .8], hold={'type': 'key', 'scale': 1.4, 'off': [0, -2, .6]}, at=[[2.8, 'facepalm', 'cry']]),
-      A('kid', -2, 0, 'idle', 'worried', aura=21000, ry=0.6, look={'hairType': 'ponytail', 'hair': '#7a3a20', 'shirt': '#c9a6ff', 'tag': 'MAYA'}),
-      o=SCHOOL(banner='AURA WEEK!'), hud={1: H("DAY", "4/7", bg='#1d1630', pos='top2')},
-      sfx=[[2.7, 'pop', .9], [3.2, 'sad', .5]], fx=[FX('bubble', 1.02, on='me', text='♪ Mayaaa ♪', size=34)])
+      me(-0.8, 0.6, 'fly', 'shock', aura=-47000, auraTo=-48500, auraAt=[.45, .7], spinZ=3, y=1.2, to=(1.4, 0, 0.6), at=[[1.2, 'sleep', 'dizzy']]),
+      P('box', -1.4, 0.2, 0.8, w=1.8, h=.15, d=.6, color='#e0483c', to=[2.6, 0.08, 1.8], rotTo=[0, 2.4, 0.3]), P('crate', -3.2, 0.4, 0.8, w=2, h=.8, d=1.2),
+      o={'time': 'afternoon'}, sfx=[[1.2, 'crunch', 1], [1.6, 'sad', .5]], hud={1: H("DAY", "2/7", bg='#1d1630', pos='top2')},
+      cam=cam((1.6, 4.4, 9.4), (0.6, 2.4, 0.6), to=(1.4, 4.2, 8.6), fov=48), autoShots=False)
+st.sc('room', "Day four, I wrote my crush Maya a love letter. I read it out loud. Over the school *speakers.* By *accident.*",
+      me(1.2, 1, 'hold', 'love', ry=-0.5, aura=-48500, auraTo=-49800, auraAt=[.6, .8], hold={'type': 'letter', 'scale': 1.4, 'off': [0, -2.2, .6]}, at=[[3.2, 'shock', 'shock']]),
+      A('kid', -1.8, 0.2, 'idle', 'shock', aura=21000, ry=0.6, look={'hairType': 'ponytail', 'hair': '#7a3a20', 'shirt': '#c9a6ff', 'tag': 'MAYA'}, at=[[3.4, 'laugh', 'laughcry']]),
+      P('speaker', 3.6, 6.2, -5.4, color='#ff4f6d'), o=SCHOOL(banner='AURA WEEK!'), hud={1: H("DAY", "4/7", bg='#1d1630', pos='top2')},
+      sfx=[[3.0, 'scratch', .9], [4.2, 'sad', .5]], fx=[FX('bubble', 1.05, on='me', text='Dear Maya...', size=34), FX('bubble', 3.3, pos=[3.6, 8.2, -5.4], text='♪ DEAR MAYA ♪', size=34)],
+      cam=cam((0.2, 4.8, 11), (0.4, 4, -0.6), to=(0.3, 4.8, 10), fov=48), autoShots=False)
 st.sc('street', "Minus forty-nine thousand, eight hundred. Two hundred points from NPC. I could hear it already. <<am_onyx|Nice weather.>>",
       me(0, 1, 'sad', 'cry', aura=-49800), npc(-3.4, -0.6, 'walk', ry=RIGHT, to=(-1.4, -0.6)), npc(3.6, -1.2, 'walk', ry=LEFT, to=(1.8, -1.2)),
       o=TOWN(time='dusk'), fx=[FX('rain', 0), FX('vignette', 0)], sfx=[[0.2, 'boom', .6]],
-      cam=cam((0, 5, 8.4), (0, 4.4, 1), to=(0, 5.2, 7), fov=42), autoShots=False)
+      cam=cam((0, 5, 11), (0, 4.2, 0), to=(0, 5.2, 9.6), fov=44), autoShots=False)
 
 # ---------------- MENTOR LINE (sets up the flip) ----------------
 st.sc('park', "My best friend Pia has zero aura. Exactly zero. She says <<af_kore|Bro. Aura isn't farmed. It's what you do when you forget everyone's watching.>>",
       pia(-1.2, 0.4, 'talk', 'neutral', ry=0.5, hold={'type': 'cup', 'off': [0, -2.1, .5]}), me(1.6, 0.8, 'sit', 'sad', y=0.6, ry=-0.6, aura=-49800), P('bench', 1.6, 0, 0.4),
-      o={'time': 'sunset'}, fx=[FX('sparkle', 3.4, on='pia', r=120)])
+      o={'time': 'sunset'}, fx=[FX('sparkle', 0.9, on='pia', r=120)])
 st.sc('park', "Then she put ketchup on her ice cream. I didn't trust her.",
-      pia(0, 1, 'hold', 'joy', hold={'type': 'cup', 'off': [0, -2.1, .5], 'color': '#e0283a'}), me(2.4, 1.4, 'facepalm', 'worried', ry=-0.7, aura=-49800),
-      o={'time': 'sunset'}, sfx=[[1.4, 'scratch', .5]], cam=cam((0.8, 4.6, 8.6), (0.6, 3.6, 1), to=(0.8, 4.4, 7.8), fov=44), autoShots=False)
+      pia(0.6, 1, 'hold', 'joy', hold={'type': 'cup', 'scale': 1.4, 'off': [0, -2.1, .5], 'color': '#e0283a'}), me(2.8, 1.4, 'facepalm', 'worried', ry=-0.7, aura=-49800),
+      o={'time': 'sunset'}, sfx=[[1.4, 'scratch', .5]], cam=cam((1.4, 4, 9.6), (1.4, 3.2, 1), to=(1.3, 4, 8.8), fov=44), autoShots=False)
 
 # ---------------- CLIMAX: Founders Day ----------------
 st.sc('street', "Founders Day. The whole town at the fair. And Chad, going for the biggest aura move in history.",
@@ -105,14 +116,13 @@ st.sc('street', "Then the bolt snapped. Chad slipped. And now he was hanging off
       fx=[FX('bubble', 2.6, on='chad', text='MOMMYYY!', size=40)], cam=cam((1, 9, 9), (0.2, 12, -5.8), to=(0.8, 10, 7.6), fov=50), autoShots=False)
 st.sc('street', "Everyone pulled out their phones. Filming. Nobody moved. Because helping looks *uncool.*",
       WH(), chad(0.35, -5.7, 'fly', 'scared', y=7.9, aura=1500000),
-      A('npc', -3, 3, 'hold', 'shock', aura=2200, ry=2.6, hold={'type': 'phone', 'off': [0, -2.1, .4]}), A('kid', 3, 3.6, 'hold', 'neutral', aura=640, ry=-2.6, hold={'type': 'phone', 'off': [0, -2.1, .4]}, look={'shirt': '#3a8bff'}),
-      A('mom', -5.6, 1.4, 'hold', 'worried', aura=12400, ry=2.4, hold={'type': 'phone', 'off': [0, -2.1, .4]}), me(5.4, 4.6, 'idle', 'worried', ry=-2.4, aura=-49800),
-      o=FAIR(), cam=cam((-2, 6.4, 19), (0.4, 6.4, -3), to=(-1.6, 6.6, 17), fov=52), autoShots=False)
+      A('npc', -3, 1.6, 'hold', 'shock', aura=2200, ry=2.0, hold={'type': 'phone', 'off': [0, -2.3, .5]}), A('kid', 2.6, 2.4, 'hold', 'neutral', aura=640, ry=-2.0, hold={'type': 'phone', 'off': [0, -2.3, .5]}, look={'shirt': '#3a8bff'}),
+      o=FAIR(), cam=cam((-7, 5, 9), (0.4, 6, -3), to=(-6, 5.2, 8), fov=52), autoShots=False)
 
 # ---------------- THE FLIP: flaw becomes the move ----------------
 st.sc('street', "And I forgot. I forgot the aura. I forgot everyone was watching. I just *ran.*",
-      me(2, 7, 'run', 'angry', ry=2.9, to=(0.6, -3), aura=-49800, keep=True), A('npc', -3.4, 3, 'shock', 'shock', aura=2200, ry=0.6), A('kid', 4.4, 3.6, 'shock', 'shock', aura=640, ry=-0.6, look={'shirt': '#3a8bff'}), WH(),
-      o=FAIR(), fx=[FX('speed', 0, 2.2)], sfx=[[0.2, 'whoosh', .8]], cam=cam((-4, 4, 12), (1.6, 3.6, 2), to=(-2, 4, 9), fov=48), autoShots=False)
+      me(1.4, -3, 'run', 'angry', ry=FRONT, to=(1.2, 3.6), aura=-49800, keep=True), A('npc', -2.6, 1.4, 'shock', 'shock', aura=2200, ry=0.8), A('kid', 4.4, 1.0, 'shock', 'shock', aura=640, ry=-0.8, look={'shirt': '#3a8bff'}), WH(),
+      o=FAIR(), fx=[FX('speed', 0, 2.2)], sfx=[[0.2, 'whoosh', .8]], cam=cam((1.2, 4.6, 13), (1.2, 3.8, 0), to=(1.2, 4.4, 11), fov=50), autoShots=False)
 st.sc('street', "Halfway up, I slipped. The number dropped. Minus forty-nine thousand, nine hundred and *ninety-nine.*",
       WH(), me(-2.2, -5.3, 'fly', 'scared', y=5.2, aura=-49800, auraTo=-49999, auraAt=[.25, .7], keep=True),
       o=FAIR(), sfx=[[0.6, 'crunch', .7], [3.4, 'boom', .9]], shake=0.5,
@@ -128,16 +138,18 @@ st.sc('street', "Dinosaur underwear. *Everyone* *saw.* I closed my eyes and wait
 # ---------------- TWIST + PAYOFF ----------------
 st.sc('street', "Then the numbers started *spinning.* Saving someone while looking THAT uncool? Turns out that's the most aura thing you can *ever* *do.*",
       me(0, 0.6, 'shock', 'star', aura=-49999, auraTo=1000000, auraAt=[.15, .7], look={'pants': '#3ecf6e'}),
-      o=FAIR(time='sunset'),       sfx=[[0.4, 'bong', .8], [1.8, 'cheer', .9]], fx=[FX('burst', 1.02), FX('confetti', 1.6), FX('sparkle', 1.1, on='me', r=170)], crowd=CR(16, [-10, 10, 3, 8], 'cheer', ry=BACK, exprs=['joy', 'star']))
+      o=FAIR(time='sunset'),       sfx=[[0.4, 'bong', .8], [1.8, 'cheer', .9]], fx=[FX('burst', 0.2), FX('confetti', 1.6), FX('sparkle', 2.4, on='me', r=120)], crowd=CR(16, [-10, 10, 3, 8], 'cheer', ry=BACK, exprs=['joy', 'star']))
 st.sc('street', "Plus one *million.* And Chad? He hugged me and said, <<am_puck|Thanks, Mom.>>",
       me(0.8, 0.6, 'hug', 'joy', ry=-0.7, aura=1000000, look={'pants': '#3ecf6e'}), chad(-0.8, 0.6, 'hug', 'cry', ry=0.7, aura=1500000, auraTo=1490000, auraAt=[.75, .9]),
       o=FAIR(time='sunset'), sfx=[[3.0, 'boom', .9]], fx=[FX('hearts', 0)],
       cam=cam((0, 4.6, 8), (0, 4, 0.6), to=(0, 4.8, 7), fov=42), autoShots=False)
-st.sc('street', "Minus ten thousand. *Karma.* Mr. Dale walked by and said nice weather. Then he winked.",
-      chad(-1.8, 0.4, 'facepalm', 'cry', ry=0.4, aura=1490000), npc(2.2, 1, 'idle', ry=-0.6, look={'hairType': 'bald'}, face='smile'), me(0.2, 1.8, 'laugh', 'laughcry', ry=-0.3, aura=1000000, look={'pants': '#3ecf6e'}),
-      o=FAIR(time='sunset'), sfx=[[3.6, 'ding', .7]], fx=[FX('bubble', 2.4, pos=[2.2, 7.3, 1], text='Nice weather. ;)', size=34)])
+st.sc('street', "Chad? Minus ten thousand for calling me Mom. *Karma.* Then Mr. Dale walked by and said nice weather. And he winked.",
+      chad(-2.2, 0.2, 'facepalm', 'cry', ry=0.4, aura=1500000, auraTo=1490000, auraAt=[.1, .3]), npc(2.0, 0.6, 'idle', ry=-0.4, look={'hairType': 'bald'}, face='smile'), me(0, 1.6, 'laugh', 'laughcry', aura=1000000, look={'pants': '#3ecf6e'}),
+      o=FAIR(time='sunset'), sfx=[[1.2, 'boom', .8], [4.6, 'ding', .7]], fx=[FX('bubble', 3.2, pos=[2.0, 7.3, 0.6], text='Nice weather. ;)', size=34)],
+      cam=cam((0, 4.6, 10.4), (0, 4, 0.6), to=(0, 4.6, 9.4), fov=46), autoShots=False)
 st.sc('street', "And Pia? Still zero. She says numbers are for nerds. Then she put ketchup on her *cotton* *candy.*",
-      pia(0, 1, 'hold', 'joy', hold={'type': 'cup', 'off': [0, -2.1, .5], 'color': '#ff7ab0'}), me(2.6, 1.4, 'facepalm', 'laughcry', ry=-0.7, aura=1000000, look={'pants': '#3ecf6e'}),
+      pia(0.6, 1, 'hold', 'joy', hold={'type': 'cup', 'scale': 1.4, 'off': [0, -2.1, .5], 'color': '#ff7ab0'}), me(2.8, 1.4, 'facepalm', 'laughcry', ry=-0.7, aura=1000000, look={'pants': '#3ecf6e'}),
+      cam=cam((1.4, 4, 9.6), (1.4, 3.2, 1), to=(1.3, 4, 8.8), fov=44), autoShots=False,
       o=FAIR(time='dusk'), sfx=[[3.2, 'sad', .45]], fx=[FX('zoom', 3.1, 0.6)])
 
 st.save()

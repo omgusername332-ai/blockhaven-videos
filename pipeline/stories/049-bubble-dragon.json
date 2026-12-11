@@ -1,0 +1,2622 @@
+{
+ "title": "My Dragon Sneezes Bubbles",
+ "mood": "epic",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.24,
+ "scenes": [
+  {
+   "set": "park",
+   "text": "In this town, every kid gets a dragon on their tenth birthday. Mine is the size of a *hamster.* And he sneezes *bubbles.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "theo",
+     "animAt": [
+      [
+       4.4,
+       "facepalm",
+       {
+        "expr": "worried"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      0.95,
+      3.75,
+      1.1
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "bubbles",
+     "pos": [
+      1.1,
+      4.2,
+      1.2
+     ],
+     "r": 0.5,
+     "h": 3.4,
+     "n": 16
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      -4.2,
+      0,
+      -3.4
+     ],
+     "rot": [
+      0,
+      -0.4,
+      0
+     ],
+     "s": 1.5,
+     "color": "#3a8bff",
+     "belly": "#bfe8ff"
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      4.6,
+      4.2,
+      -5
+     ],
+     "rot": [
+      0,
+      -2.6,
+      0
+     ],
+     "s": 1.2,
+     "color": "#7a4cff",
+     "fly": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.700000000000001,
+     15.600000000000001
+    ],
+    "look": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.44,
+     13.26
+    ]
+   },
+   "sfx": [
+    [
+     5.0,
+     "pop",
+     0.7
+    ],
+    [
+     5.3,
+     "pop",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0
+    }
+   ],
+   "vo": 5.625,
+   "dur": 5.94
+  },
+  {
+   "set": "street",
+   "text": "Maya's dragon flies her to school. Leo's dragon heats his pizza. And Brock's dragon, Inferno, once roasted a whole school bus. *On* *purpose.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      0.8
+     ],
+     "anim": "cheer",
+     "ry": 0.3,
+     "face": {
+      "expr": "joy"
+     },
+     "look": {
+      "hairType": "ponytail",
+      "shirt": "#ff5fa2"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      1.2,
+      0,
+      1.4
+     ],
+     "anim": "laugh",
+     "ry": -0.3,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      -1.2,
+      5.4,
+      -1.6
+     ],
+     "rot": [
+      0,
+      -0.4,
+      0
+     ],
+     "s": 1.0,
+     "color": "#ff7ab0",
+     "fly": true
+    },
+    {
+     "type": "bus",
+     "pos": [
+      6,
+      0,
+      -1.2
+     ],
+     "rot": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "type": "fire",
+     "pos": [
+      4.8,
+      3.8,
+      -0.6
+     ],
+     "s": 0.9
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      3.4,
+      0,
+      2.4
+     ],
+     "rot": [
+      0,
+      2.6,
+      0
+     ],
+     "s": 1.4,
+     "color": "#d8281e",
+     "belly": "#ffb03a",
+     "wing": "#8a1a14"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -0.94,
+       4.5200000000000005,
+       13.0
+      ],
+      "look": [
+       -1.2,
+       4,
+       0
+      ],
+      "fov": 42,
+      "to": [
+       -0.94,
+       4.779999999999999,
+       11.700000000000001
+      ]
+     }
+    },
+    {
+     "at": 0.45,
+     "cam": {
+      "from": [
+       2.82,
+       5.48,
+       16.900000000000002
+      ],
+      "look": [
+       3.6,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "to": [
+       2.5599999999999996,
+       5.48,
+       15.600000000000001
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     5.4,
+     "boom",
+     0.8
+    ]
+   ],
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 7.255,
+   "dur": 7.58
+  },
+  {
+   "set": "room",
+   "text": "I'm Theo. And Nugget fits in my scarf. So that's where he lives. Mostly so nobody *sees* *him.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sneak",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -3,
+      0,
+      -1
+     ],
+     "anim": "point",
+     "ry": 0.6,
+     "face": {
+      "expr": "laugh"
+     },
+     "look": {
+      "shirt": "#3ecf6e"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3,
+      0,
+      -1.4
+     ],
+     "anim": "laugh",
+     "ry": -0.6,
+     "face": {
+      "expr": "laughcry"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "DRAGON CLASS"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      0.25,
+      3.0,
+      1.75
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.22,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "bubbles",
+     "pos": [
+      0.3,
+      3.4,
+      1.9
+     ],
+     "r": 0.5,
+     "h": 3.4,
+     "n": 8
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.44,
+     13.0
+    ],
+    "look": [
+     0,
+     3.4,
+     0
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.18,
+     11.700000000000001
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.654,
+   "dur": 4.97
+  },
+  {
+   "set": "room",
+   "text": "Brock calls him *Chicken* *Nugget.* Everyone laughs. Even the *dragons.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1,
+      0,
+      0.6
+     ],
+     "anim": "point",
+     "ry": 0.4,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0,
+      1.2
+     ],
+     "anim": "sad",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#bfe0ff",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "DRAGON CLASS"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      2.95,
+      3.75,
+      1.3
+     ],
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      -3.6,
+      0,
+      -2.6
+     ],
+     "rot": [
+      0,
+      -0.2,
+      0
+     ],
+     "s": 1.3,
+     "color": "#d8281e",
+     "belly": "#ffb03a",
+     "wing": "#8a1a14"
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     -7,
+     7,
+     -4.6,
+     -3.2
+    ],
+    "anim": "laugh",
+    "exprs": [
+     "laughcry"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "on": "brock",
+     "text": "CHICKEN NUGGET!",
+     "size": 34
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.640000000000001,
+     13.520000000000001
+    ],
+    "look": [
+     0.4,
+     3.6,
+     0
+    ],
+    "fov": 48,
+    "to": [
+     0.4,
+     4.38,
+     12.22
+    ]
+   },
+   "sfx": [
+    [
+     1.0,
+     "boom",
+     0.7
+    ],
+    [
+     3.4,
+     "sad",
+     0.45
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.332,
+   "dur": 3.65
+  },
+  {
+   "set": "street",
+   "text": "Then the Fire Festival was announced. Every dragon breathes on the giant lantern. Biggest flame *wins.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2.2,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -0.4,
+      0,
+      1.2
+     ],
+     "lines": [
+      "FIRE FESTIVAL",
+      "BIGGEST FLAME WINS",
+      "SATURDAY"
+     ],
+     "lift": 1.6,
+     "w": 3.4,
+     "h": 2.4,
+     "bg": "#1d1630",
+     "ink": "#ffcd1f",
+     "border": "#ff4f6d"
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      3.1500000000000004,
+      3.75,
+      1.7000000000000002
+     ],
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     4.24,
+     12.700000000000001
+    ],
+    "look": [
+     0.8,
+     3.2,
+     1
+    ],
+    "fov": 48,
+    "to": [
+     0.8,
+     3.9799999999999995,
+     11.4
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "bong",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FESTIVAL IN:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "10 DAYS",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.01,
+   "dur": 5.33
+  },
+  {
+   "set": "street",
+   "text": "And the smallest flame gets put on the town's big screen. With a *clown* *horn.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.8,
+      0,
+      1.2
+     ],
+     "anim": "scared",
+     "ry": -0.5,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden"
+   },
+   "props": [
+    {
+     "type": "billboard",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "text": "SMALLEST",
+     "text2": "FLAME"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.1800000000000002,
+     4.4,
+     16.5
+    ],
+    "look": [
+     0.4,
+     7,
+     -3
+    ],
+    "fov": 50,
+    "to": [
+     1.1800000000000002,
+     4.4,
+     15.2
+    ]
+   },
+   "sfx": [
+    [
+     2.8,
+     "sad",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "FESTIVAL IN:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "10 DAYS",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.707,
+   "dur": 4.03
+  },
+  {
+   "set": "park",
+   "text": "So I trained him. Day one. Breathe fire! He sneezed. *Bubbles.* Day five. Breathe *FIRE!* Bubbles.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": -0.7,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      -0.8,
+      1.2,
+      1.2
+     ],
+     "rot": [
+      0,
+      -0.4,
+      0
+     ],
+     "s": 0.34,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "bubbles",
+     "pos": [
+      -0.5,
+      1.8,
+      1.2
+     ],
+     "r": 0.5,
+     "h": 4,
+     "n": 26
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.8,
+      0.4,
+      1.2
+     ],
+     "w": 1.2,
+     "h": 0.8,
+     "d": 1
+    },
+    {
+     "type": "candle",
+     "pos": [
+      -2.2,
+      0.8,
+      1.0
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "DAY 5",
+     "at": 3.4,
+     "dur": 1
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     3.96,
+     10.1
+    ],
+    "look": [
+     0.2,
+     2.4,
+     1
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     3.7,
+     9.06
+    ]
+   },
+   "sfx": [
+    [
+     2.0,
+     "pop",
+     0.7
+    ],
+    [
+     2.2,
+     "pop",
+     0.6
+    ],
+    [
+     5.2,
+     "pop",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.677,
+   "dur": 5.0
+  },
+  {
+   "set": "park",
+   "text": "Day nine. He tried *so* hard. One tiny bubble. Shaped like a *heart.* I almost cried.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.2,
+      0,
+      1
+     ],
+     "anim": "sit",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "sunset"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      -0.6,
+      1.2,
+      1.2
+     ],
+     "rot": [
+      0,
+      -0.6,
+      0
+     ],
+     "s": 0.34,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.6,
+      0.4,
+      1.2
+     ],
+     "w": 1.2,
+     "h": 0.8,
+     "d": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "at": 2.4,
+     "dur": 2
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     3.5,
+     8.8
+    ],
+    "look": [
+     0.2,
+     2.2,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.2,
+     3.24,
+     8.02
+    ]
+   },
+   "sfx": [
+    [
+     2.6,
+     "pop",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "9",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.231,
+   "dur": 4.55
+  },
+  {
+   "set": "room",
+   "text": "So I tucked him back in my scarf and said, just stay in there. Okay? He didn't sneeze for *three* *days.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug"
+    ],
+    "blanket": "#7a4cff"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      0.25,
+      3.0,
+      1.75
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.22,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "candle",
+     "pos": [
+      1.6,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,60,140,.5)"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.38,
+     10.620000000000001
+    ],
+    "look": [
+     0,
+     3.6,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     4.12,
+     9.58
+    ]
+   },
+   "sfx": [
+    [
+     4.6,
+     "sad",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "9",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.619,
+   "dur": 4.94
+  },
+  {
+   "set": "room",
+   "text": "Grandma saw. Theo. A dragon hides when its kid is hiding. Not the other way around.",
+   "actors": [
+    {
+     "char": "teacher",
+     "pos": [
+      -1.2,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#3ecf6e",
+      "sleeve": "#3ecf6e"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#ffd9b8",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      1.45,
+      3.0,
+      1.75
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.22,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "candle",
+     "pos": [
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.85,
+     "on": "gran",
+     "r": 110
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.640000000000001,
+     12.76
+    ],
+    "look": [
+     0,
+     3.6,
+     0.8
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.38,
+     11.46
+    ]
+   },
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Grandma saw."
+    ],
+    [
+     "af_heart",
+     "Theo. A dragon hides when its kid is hiding. Not the other way around."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HAMSTER",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "DAY",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "9",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.348,
+   "dur": 4.67
+  },
+  {
+   "set": "street",
+   "text": "Festival night. Brock went last. Inferno breathed so hard, the lantern lit up. And so did the stage. And the *bakery.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -2.4,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -1.2,
+      0
+     ],
+     "s": 1.8,
+     "color": "#d8281e",
+     "belly": "#ffb03a",
+     "wing": "#8a1a14"
+    },
+    {
+     "type": "fire",
+     "pos": [
+      2.4,
+      0,
+      -6.4
+     ],
+     "s": 1.6,
+     "r": 2
+    },
+    {
+     "type": "fire",
+     "pos": [
+      -1.4,
+      0,
+      -6.2
+     ],
+     "s": 1.2,
+     "r": 1.6
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -10,
+     10,
+     6.5,
+     10
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "exprs": [
+     "joy"
+    ]
+   },
+   "cam": {
+    "from": [
+     0.0,
+     11.0,
+     18.0
+    ],
+    "look": [
+     0,
+     3,
+     -3
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     10.0,
+     16.4
+    ]
+   },
+   "sfx": [
+    [
+     0.6,
+     "whoosh",
+     0.8
+    ],
+    [
+     6.2,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.782,
+   "dur": 6.1
+  },
+  {
+   "set": "street",
+   "text": "Everyone panicked. Every kid yelled, put it out! Forty fire dragons. Trying to put out a fire. With *fire.* It got *worse.*",
+   "actors": [],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      -3,
+      3,
+      -1
+     ],
+     "rot": [
+      0,
+      0.8,
+      0
+     ],
+     "s": 1.1,
+     "color": "#3a8bff",
+     "fly": true
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      3.2,
+      3.4,
+      -1.4
+     ],
+     "rot": [
+      0,
+      2.4,
+      0
+     ],
+     "s": 1.1,
+     "color": "#7a4cff",
+     "fly": true
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      0.4,
+      5,
+      -2.6
+     ],
+     "rot": [
+      0,
+      1.57,
+      0
+     ],
+     "s": 1,
+     "color": "#ff7ab0",
+     "fly": true
+    },
+    {
+     "type": "fire",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "s": 2.2,
+     "r": 3
+    },
+    {
+     "type": "fire",
+     "pos": [
+      -4,
+      0,
+      -5.6
+     ],
+     "s": 1.6,
+     "r": 2
+    },
+    {
+     "type": "fire",
+     "pos": [
+      4,
+      0,
+      -5.4
+     ],
+     "s": 1.6,
+     "r": 2
+    },
+    {
+     "type": "fire",
+     "pos": [
+      0.4,
+      3.2,
+      -1.8
+     ],
+     "s": 0.8
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -10,
+     10,
+     6.5,
+     10
+    ],
+    "anim": "scared",
+    "ry": 3.14,
+    "exprs": [
+     "scared",
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 6.5,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     10.0,
+     18.0
+    ],
+    "look": [
+     0,
+     3.4,
+     -3
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     9.4,
+     16.4
+    ]
+   },
+   "shake": 1.0,
+   "sfx": [
+    [
+     0.3,
+     "gasp",
+     0.8
+    ],
+    [
+     6.6,
+     "boom",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.718,
+   "dur": 6.04
+  },
+  {
+   "set": "street",
+   "text": "And I remembered what Grandma said. So for the first time, I took Nugget out of my scarf. In front of *everybody.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "fly",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     },
+     "hold": {
+      "type": "dragon",
+      "s": 0.34,
+      "color": "#3ecf6e",
+      "belly": "#fff3a0",
+      "off": [
+       0,
+       -2.4,
+       0.8
+      ],
+      "rot": [
+       0,
+       -1.57,
+       0
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "fire",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "s": 1.8,
+     "r": 3
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.75,
+     "on": "theo",
+     "r": 120
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.58,
+     11.4
+    ],
+    "look": [
+     0,
+     3.8,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.32,
+     10.1
+    ]
+   },
+   "sfx": [
+    [
+     5.4,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.268,
+   "dur": 5.59
+  },
+  {
+   "set": "street",
+   "text": "Brock laughed. What's he gonna do? Bubble it? Yes. Yes he *was.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "ry": 0.6,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "ry": -0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     },
+     "hold": {
+      "type": "dragon",
+      "s": 0.34,
+      "color": "#3ecf6e",
+      "belly": "#fff3a0",
+      "off": [
+       0,
+       -2.4,
+       0.8
+      ],
+      "rot": [
+       0,
+       -1.57,
+       0
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "fire",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "s": 1.8,
+     "r": 3
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "on": "brock",
+     "text": "Bubble it? LOL",
+     "size": 32
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.58,
+     12.76
+    ],
+    "look": [
+     0,
+     3.8,
+     0.8
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.32,
+     11.46
+    ]
+   },
+   "sfx": [
+    [
+     3.8,
+     "ding",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Brock laughed."
+    ],
+    [
+     "am_puck",
+     "What's he gonna do? Bubble it?"
+    ],
+    [
+     null,
+     "Yes. Yes he *was.*"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.196,
+   "dur": 3.52
+  },
+  {
+   "set": "street",
+   "text": "Nugget took the biggest breath of his life. And sneezed. A wall of bubbles. Thousands of them. And bubbles are *water.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "anim": "hold",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     },
+     "keep": true,
+     "hold": {
+      "type": "dragon",
+      "s": 0.34,
+      "color": "#3ecf6e",
+      "belly": "#fff3a0",
+      "off": [
+       0,
+       -2.4,
+       0.8
+      ],
+      "rot": [
+       0,
+       1.57,
+       0
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "bubbles",
+     "pos": [
+      0,
+      3,
+      -1
+     ],
+     "r": 4,
+     "h": 8,
+     "n": 120,
+     "speed": 0.5,
+     "spread": 1.4
+    },
+    {
+     "type": "bubbles",
+     "pos": [
+      -2,
+      1,
+      -3
+     ],
+     "r": 3,
+     "h": 7,
+     "n": 60,
+     "speed": 0.4
+    },
+    {
+     "type": "fire",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "s": 2.2,
+     "r": 3,
+     "show": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "type": "fire",
+     "pos": [
+      -4,
+      0,
+      -5.6
+     ],
+     "s": 1.6,
+     "r": 2,
+     "show": [
+      0,
+      0.55
+     ]
+    },
+    {
+     "type": "fire",
+     "pos": [
+      4,
+      0,
+      -5.4
+     ],
+     "s": 1.6,
+     "r": 2,
+     "show": [
+      0,
+      0.6
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     7.0,
+     4.6,
+     7.0
+    ],
+    "look": [
+     0,
+     4,
+     -2
+    ],
+    "fov": 52,
+    "to": [
+     6.4,
+     4.6,
+     6.4
+    ]
+   },
+   "sfx": [
+    [
+     1.6,
+     "whoosh",
+     0.9
+    ],
+    [
+     2.0,
+     "pop",
+     0.8
+    ],
+    [
+     2.2,
+     "pop",
+     0.8
+    ],
+    [
+     2.4,
+     "pop",
+     0.8
+    ],
+    [
+     7.4,
+     "bong",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.177,
+   "dur": 5.5
+  },
+  {
+   "set": "street",
+   "text": "The fire went out. The bakery was saved. The baker cried into a *croissant.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "hat": "top",
+      "hatColor": "#ffffff",
+      "shirt": "#ffffff",
+      "tag": "BAKER"
+     },
+     "hold": {
+      "type": "sandwich",
+      "scale": 0.6,
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "bubbles",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "r": 4,
+     "h": 7,
+     "n": 50,
+     "speed": 0.25
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.4,
+     "on": "dad",
+     "text": "MY CROISSANTS!!",
+     "size": 32
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.5200000000000005,
+     11.520000000000001
+    ],
+    "look": [
+     0,
+     4,
+     0.6
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     4.26,
+     10.22
+    ]
+   },
+   "sfx": [
+    [
+     3.6,
+     "sad",
+     0.4
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.528,
+   "dur": 3.85
+  },
+  {
+   "set": "street",
+   "text": "Then Inferno sneezed too. *Bubbles.* Turns out every dragon can do it. They just never tried. Because everybody laughs at *bubbles.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      2.6,
+      0,
+      1.2
+     ],
+     "anim": "shock",
+     "ry": -0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "night",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      -0.4,
+      0,
+      -1
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 1.8,
+     "color": "#d8281e",
+     "belly": "#ffb03a",
+     "wing": "#8a1a14"
+    },
+    {
+     "type": "bubbles",
+     "pos": [
+      1.6,
+      4.8,
+      -0.6
+     ],
+     "r": 1.4,
+     "h": 6,
+     "n": 70,
+     "speed": 0.45
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 1.1,
+     "dur": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     5.3,
+     17.2
+    ],
+    "look": [
+     0.6,
+     4,
+     -1
+    ],
+    "fov": 50,
+    "to": [
+     0.6,
+     5.04,
+     15.900000000000002
+    ]
+   },
+   "sfx": [
+    [
+     1.2,
+     "boom",
+     0.9
+    ],
+    [
+     1.4,
+     "pop",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.231,
+   "dur": 6.55
+  },
+  {
+   "set": "street",
+   "text": "Brock's face? *Priceless.* Nugget got a firefighter badge. Inferno? He works at the marshmallow stand now.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      1.6,
+      0,
+      1.4
+     ],
+     "anim": "sad",
+     "ry": -0.4,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "dusk",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      -0.44999999999999996,
+      3.75,
+      1.1
+     ],
+     "rot": [
+      0,
+      -1.0,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "truck",
+     "pos": [
+      3.6,
+      0,
+      -2.6
+     ],
+     "color": "#e0283a",
+     "cab": "#e0283a",
+     "text": "FIRE DEPT"
+    }
+   ],
+   "crowd": {
+    "n": 10,
+    "area": [
+     -10,
+     10,
+     4.5,
+     8
+    ],
+    "anim": "cheer",
+    "ry": 3.14,
+    "exprs": [
+     "joy",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.15
+    },
+    {
+     "type": "sparkle",
+     "at": 2.4,
+     "pos": [
+      -0.45,
+      4.1,
+      1.1
+     ],
+     "r": 90
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.84,
+     14.06
+    ],
+    "look": [
+     0,
+     3.8,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.58,
+     12.76
+    ]
+   },
+   "sfx": [
+    [
+     0.6,
+     "scratch",
+     0.6
+    ],
+    [
+     1.4,
+     "cheer",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.223,
+   "dur": 5.54
+  },
+  {
+   "set": "room",
+   "text": "And my scarf? Nugget doesn't live there anymore. He lives on my *head.* Which is worse. He sneezes in my hair every *morning.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug"
+    ],
+    "blanket": "#7a4cff"
+   },
+   "props": [
+    {
+     "type": "dragon",
+     "pos": [
+      0,
+      5.6,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    },
+    {
+     "type": "bubbles",
+     "pos": [
+      0.4,
+      6,
+      1.1
+     ],
+     "r": 0.5,
+     "h": 3.4,
+     "n": 20
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     5.12,
+     11.920000000000002
+    ],
+    "look": [
+     0,
+     4.6,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     5.12,
+     10.879999999999999
+    ]
+   },
+   "sfx": [
+    [
+     6.4,
+     "pop",
+     0.8
+    ],
+    [
+     6.6,
+     "pop",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NUGGET'S SIZE:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "HERO",
+     "slot": 0
+    }
+   ],
+   "vo": 5.735,
+   "dur": 6.06
+  }
+ ]
+}

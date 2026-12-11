@@ -99,9 +99,9 @@
    ],
    "cam": {
     "from": [
-     0.6,
-     5.2,
-     15
+     0.81,
+     5.41,
+     20.25
     ],
     "look": [
      0,
@@ -110,9 +110,9 @@
     ],
     "fov": 44,
     "to": [
-     0.3,
-     5.4,
-     9.5
+     0.405,
+     5.680000000000001,
+     12.825000000000001
     ]
    },
    "autoShots": false,
@@ -128,7 +128,7 @@
   },
   {
    "set": "street",
-   "text": "Hold the door for a grandma? Plus five hundred. Trip on the stairs? Minus two thousand.",
+   "text": "Carry someone's groceries? Plus five hundred. Trip over *nothing?* Minus two thousand.",
    "actors": [
     {
      "char": "gus",
@@ -137,13 +137,13 @@
       0,
       0.4
      ],
-     "anim": "walk",
+     "anim": "carry",
      "ry": 1.57,
      "face": {
       "expr": "joy"
      },
      "to": [
-      0.4,
+      0,
       0,
       0.4
      ],
@@ -152,7 +152,18 @@
      "auraAt": [
       0.05,
       0.3
-     ]
+     ],
+     "hold": {
+      "type": "crate",
+      "w": 1.4,
+      "h": 1,
+      "d": 1,
+      "off": [
+       0,
+       -2,
+       1
+      ]
+     }
     },
     {
      "char": "kid",
@@ -161,7 +172,7 @@
       0,
       -1.6
      ],
-     "anim": "hold",
+     "anim": "cheer",
      "ry": 0.8,
      "face": {
       "expr": "smile"
@@ -174,18 +185,18 @@
     {
      "char": "npc",
      "pos": [
-      2.8,
+      2.6,
       0,
       -1.2
      ],
-     "anim": "idle",
+     "anim": "walk",
      "ry": -0.3,
      "face": {
-      "expr": "shock"
+      "expr": "smile"
      },
      "animAt": [
       [
-       1.9,
+       2.4,
        "sleep",
        {
         "expr": "dizzy"
@@ -221,20 +232,20 @@
      "at": 0,
      "cam": {
       "from": [
-       -0.4,
-       5.4,
-       12
+       -0.6,
+       5.62,
+       16.200000000000003
       ],
       "look": [
-       -0.4,
+       -0.6,
        4,
        0
       ],
       "fov": 42,
       "to": [
-       0.2,
-       5.2,
-       11
+       -0.05999999999999994,
+       5.62,
+       14.850000000000001
       ]
      }
     },
@@ -242,20 +253,20 @@
      "at": 0.52,
      "cam": {
       "from": [
-       4.6,
-       4.6,
-       8.4
+       3.95,
+       5.369999999999999,
+       13.92
       ],
       "look": [
-       2.8,
-       1.6,
+       2.6,
+       2.4,
        -1.2
       ],
-      "fov": 44,
+      "fov": 46,
       "to": [
-       4.2,
-       4.4,
-       7.6
+       3.6799999999999997,
+       5.369999999999999,
+       12.84
       ]
      }
     }
@@ -267,13 +278,13 @@
      0.7
     ],
     [
-     2.2,
+     2.6,
      "crunch",
      0.8
     ]
    ],
-   "vo": 4.116,
-   "dur": 4.44
+   "vo": 4.11,
+   "dur": 4.43
   },
   {
    "set": "room",
@@ -502,9 +513,9 @@
    ],
    "cam": {
     "from": [
-     0.4,
-     4.6,
-     10.4
+     0.7500000000000001,
+     5.02,
+     14.180000000000001
     ],
     "look": [
      -0.6,
@@ -513,9 +524,9 @@
     ],
     "fov": 46,
     "to": [
-     0.5,
-     4.4,
-     9.2
+     0.8850000000000003,
+     4.750000000000001,
+     12.56
     ]
    },
    "sfx": [
@@ -536,17 +547,17 @@
     {
      "char": "kid",
      "pos": [
-      -1.4,
+      -1.2,
       0,
-      1
+      0.2
      ],
      "anim": "walk",
-     "ry": 1.57,
+     "ry": 0.5,
      "face": {
       "expr": "smug"
      },
      "to": [
-      0.9,
+      0.6,
       0,
       1
      ],
@@ -593,6 +604,24 @@
     ],
     "time": "night"
    },
+   "props": [
+    {
+     "type": "lamp",
+     "pos": [
+      1.3,
+      0,
+      0.6
+     ]
+    },
+    {
+     "type": "torch",
+     "pos": [
+      -2.8,
+      0,
+      -1.2
+     ]
+    }
+   ],
    "fx": [
     {
      "type": "ring",
@@ -605,20 +634,20 @@
    ],
    "cam": {
     "from": [
-     2.8,
-     4.4,
-     9.6
+     0.13,
+     4.750000000000001,
+     12.61
     ],
     "look": [
-     -0.2,
+     0.4,
      3.4,
-     0.8
+     1
     ],
     "fov": 46,
     "to": [
-     2.4,
-     4.2,
-     9
+     0.4,
+     4.48,
+     11.26
     ]
    },
    "sfx": [
@@ -639,12 +668,12 @@
     {
      "char": "bully",
      "pos": [
-      -1.6,
+      -0.6,
       0,
-      -3.6
+      -4.2
      ],
      "anim": "idle",
-     "ry": 0.4,
+     "ry": 0.5,
      "face": {
       "expr": "smug"
      },
@@ -657,17 +686,18 @@
       "pants": "#1d1630",
       "shoes": "#ffffff"
      },
-     "aura": 1000000
+     "aura": 1000000,
+     "rz": 0.12
     },
     {
      "char": "kid",
      "pos": [
-      2,
+      -3.4,
       0,
       0.4
      ],
      "anim": "cheer",
-     "ry": -0.9,
+     "ry": 0.6,
      "face": {
       "expr": "love"
      },
@@ -680,26 +710,12 @@
     {
      "char": "kid",
      "pos": [
-      3.6,
+      2.4,
       0,
-      -1.4
-     ],
-     "anim": "shock",
-     "ry": -0.9,
-     "face": {
-      "expr": "star"
-     },
-     "aura": 1500
-    },
-    {
-     "char": "kid",
-     "pos": [
-      4.6,
-      0,
-      2.6
+      1.6
      ],
      "anim": "idle",
-     "ry": -1.2,
+     "ry": -0.6,
      "face": {
       "expr": "angry"
      },
@@ -736,7 +752,7 @@
     {
      "type": "speed",
      "at": 2.6,
-     "dur": 1.2,
+     "dur": 1.6,
      "dir": "h"
     }
    ],
@@ -750,6 +766,24 @@
      "y": 0.14
     }
    ],
+   "cam": {
+    "from": [
+     0.47000000000000003,
+     5.08,
+     14.340000000000002
+    ],
+    "look": [
+     0.2,
+     4,
+     -2.4
+    ],
+    "fov": 50,
+    "to": [
+     0.33499999999999996,
+     5.08,
+     12.990000000000002
+    ]
+   },
    "sfx": [
     [
      3.0,
@@ -757,6 +791,7 @@
      0.7
     ]
    ],
+   "autoShots": false,
    "vo": 5.293,
    "dur": 5.61
   },
@@ -765,21 +800,51 @@
    "text": "But here's the scary part. Hit minus *fifty* *thousand,* and you become an NPC. Forever.",
    "actors": [
     {
-     "char": "npc",
+     "char": "kid",
      "pos": [
-      -2,
+      0,
       0,
       0.6
      ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "animAt": [
+      [
+       3.0,
+       "walk",
+       {
+        "expr": "blank"
+       }
+      ]
+     ],
+     "look": {
+      "shirt": "#3ecf6e"
+     },
+     "aura": -49990,
+     "auraTo": "NPC",
+     "auraAt": [
+      0.6,
+      0.62
+     ]
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -3.2,
+      0,
+      -1
+     ],
      "anim": "walk",
-     "ry": 1.57,
+     "ry": 0.6,
      "face": {
       "expr": "blank"
      },
      "to": [
-      1.6,
+      -2.2,
       0,
-      0.6
+      0
      ],
      "look": {
       "shirt": "#9aa0b4",
@@ -794,44 +859,22 @@
     {
      "char": "npc",
      "pos": [
-      2.6,
+      3.2,
       0,
-      -0.6
+      -1.2
      ],
      "anim": "walk",
-     "ry": -1.57,
+     "ry": -0.6,
      "face": {
       "expr": "blank"
      },
      "to": [
-      -1,
+      2.4,
       0,
-      -0.6
+      0
      ],
      "look": {
       "shirt": "#a8a8b8",
-      "stripe": "#9aa0b4",
-      "pants": "#6a7088",
-      "hair": "#6a7088",
-      "skin": "#d8d8e0"
-     },
-     "aura": "NPC",
-     "keep": true
-    },
-    {
-     "char": "npc",
-     "pos": [
-      -4.6,
-      0,
-      -1.6
-     ],
-     "anim": "idle",
-     "ry": 0.2,
-     "face": {
-      "expr": "blank"
-     },
-     "look": {
-      "shirt": "#9aa0b4",
       "stripe": "#9aa0b4",
       "pants": "#6a7088",
       "hair": "#6a7088",
@@ -864,31 +907,37 @@
     {
      "type": "vignette",
      "at": 0
+    },
+    {
+     "type": "flash",
+     "at": 2.9,
+     "dur": 0.3,
+     "color": "#c8c8d8"
     }
    ],
    "cam": {
     "from": [
-     0,
-     4.4,
-     12
+     0.0,
+     5.28,
+     18.900000000000002
     ],
     "look": [
      0,
-     3.6,
+     4.2,
      0
     ],
-    "fov": 44,
+    "fov": 46,
     "to": [
-     0,
-     4.6,
-     10.4
+     0.0,
+     5.28,
+     16.740000000000002
     ]
    },
    "sfx": [
     [
-     2.2,
+     2.9,
      "boom",
-     0.7
+     0.8
     ]
    ],
    "autoShots": false,
@@ -902,19 +951,18 @@
     {
      "char": "npc",
      "pos": [
+      1.2,
       0,
-      0,
-      1
+      -2
      ],
      "anim": "walk",
-     "ry": 1.57,
      "face": {
       "expr": "blank"
      },
      "to": [
-      1.8,
+      1.2,
       0,
-      1
+      1.0
      ],
      "look": {
       "shirt": "#9aa0b4",
@@ -930,12 +978,12 @@
     {
      "char": "kid",
      "pos": [
-      -3,
+      -1.4,
       0,
       1.4
      ],
      "anim": "scared",
-     "ry": 0.9,
+     "ry": 0.5,
      "face": {
       "expr": "scared"
      },
@@ -972,9 +1020,9 @@
      "type": "bubble",
      "at": 1.02,
      "pos": [
-      0.9,
+      1.2,
       7.3,
-      1
+      0
      ],
      "text": "Nice weather.",
      "size": 34
@@ -985,22 +1033,31 @@
      "color": "rgba(80,80,120,.2)"
     }
    ],
+   "cards": [
+    {
+     "text": "FUNERAL JOKE",
+     "at": 4.4,
+     "dur": 1.2,
+     "sub": "-50,000",
+     "y": 0.14
+    }
+   ],
    "cam": {
     "from": [
-     -1,
-     4.8,
-     9
+     0.0,
+     4.81,
+     14.175
     ],
     "look": [
-     -0.6,
-     3.8,
-     1.2
+     0,
+     4,
+     0
     ],
     "fov": 44,
     "to": [
-     -0.8,
-     4.6,
-     8
+     0.0,
+     4.81,
+     12.690000000000001
     ]
    },
    "autoShots": false,
@@ -1032,7 +1089,7 @@
     {
      "char": "kid",
      "pos": [
-      0,
+      -0.4,
       0,
       1
      ],
@@ -1056,11 +1113,12 @@
     {
      "char": "pia",
      "pos": [
-      -2.8,
+      -2.6,
       0,
-      0
+      0.4
      ],
      "anim": "idle",
+     "ry": 0.4,
      "face": {
       "expr": "neutral"
      },
@@ -1091,23 +1149,41 @@
     {
      "type": "sign",
      "pos": [
-      2.8,
+      1.8,
       0,
-      -5.4
+      -2.6
      ],
      "lines": [
       "AURA PLAN",
       "DAY 1 / 7",
       "1. SKATEBOARD"
      ],
-     "lift": 3.2,
-     "w": 3.2,
-     "h": 2.2,
+     "lift": 2.8,
+     "w": 2.8,
+     "h": 2.0,
      "bg": "#fff6dc",
-     "ink": "#1d1630",
-     "posts": false
+     "ink": "#1d1630"
     }
    ],
+   "cam": {
+    "from": [
+     0.27,
+     4.81,
+     14.66
+    ],
+    "look": [
+     0,
+     4,
+     -1
+    ],
+    "fov": 48,
+    "to": [
+     0.27,
+     4.81,
+     13.31
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "DAY",
@@ -1128,7 +1204,7 @@
     {
      "char": "kid",
      "pos": [
-      0,
+      -0.8,
       1.2,
       0.6
      ],
@@ -1137,14 +1213,14 @@
       "expr": "shock"
      },
      "to": [
-      1.6,
-      0.4,
+      1.4,
+      0,
       0.6
      ],
      "id": "me",
      "animAt": [
       [
-       1.3,
+       1.2,
        "sleep",
        {
         "expr": "dizzy"
@@ -1175,9 +1251,31 @@
    },
    "props": [
     {
+     "type": "box",
+     "pos": [
+      -1.4,
+      0.2,
+      0.8
+     ],
+     "w": 1.8,
+     "h": 0.15,
+     "d": 0.6,
+     "color": "#e0483c",
+     "to": [
+      2.6,
+      0.08,
+      1.8
+     ],
+     "rotTo": [
+      0,
+      2.4,
+      0.3
+     ]
+    },
+    {
      "type": "crate",
      "pos": [
-      -2.4,
+      -3.2,
       0.4,
       0.8
      ],
@@ -1188,20 +1286,20 @@
    ],
    "cam": {
     "from": [
-     4.4,
-     4.2,
-     11
+     1.9500000000000002,
+     5.1000000000000005,
+     12.480000000000002
     ],
     "look": [
-     0.8,
-     2.6,
-     0.4
+     0.6,
+     2.4,
+     0.6
     ],
-    "fov": 46,
+    "fov": 48,
     "to": [
-     3.8,
-     4.2,
-     9.6
+     1.6800000000000002,
+     4.83,
+     11.4
     ]
    },
    "sfx": [
@@ -1232,27 +1330,27 @@
   },
   {
    "set": "room",
-   "text": "Day four, I tried to serenade my crush, Maya. My guitar string snapped and hit *me* in the eye.",
+   "text": "Day four, I wrote my crush Maya a love letter. I read it out loud. Over the school *speakers.* By *accident.*",
    "actors": [
     {
      "char": "kid",
      "pos": [
-      1,
+      1.2,
       0,
-      1.2
+      1
      ],
      "anim": "hold",
-     "ry": -0.6,
+     "ry": -0.5,
      "face": {
       "expr": "love"
      },
      "id": "me",
      "animAt": [
       [
-       2.8,
-       "facepalm",
+       3.2,
+       "shock",
        {
-        "expr": "cry"
+        "expr": "shock"
        }
       ]
      ],
@@ -1273,11 +1371,11 @@
       0.8
      ],
      "hold": {
-      "type": "key",
+      "type": "letter",
       "scale": 1.4,
       "off": [
        0,
-       -2,
+       -2.2,
        0.6
       ]
      }
@@ -1285,15 +1383,24 @@
     {
      "char": "kid",
      "pos": [
-      -2,
+      -1.8,
       0,
-      0
+      0.2
      ],
      "anim": "idle",
      "ry": 0.6,
      "face": {
-      "expr": "worried"
+      "expr": "shock"
      },
+     "animAt": [
+      [
+       3.4,
+       "laugh",
+       {
+        "expr": "laughcry"
+       }
+      ]
+     ],
      "look": {
       "hairType": "ponytail",
       "hair": "#7a3a20",
@@ -1312,27 +1419,68 @@
     ],
     "bannerText": "AURA WEEK!"
    },
+   "props": [
+    {
+     "type": "speaker",
+     "pos": [
+      3.6,
+      6.2,
+      -5.4
+     ],
+     "color": "#ff4f6d"
+    }
+   ],
    "fx": [
     {
      "type": "bubble",
-     "at": 1.02,
+     "at": 1.05,
      "on": "me",
-     "text": "\u266a Mayaaa \u266a",
+     "text": "Dear Maya...",
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "at": 3.3,
+     "pos": [
+      3.6,
+      8.2,
+      -5.4
+     ],
+     "text": "\u266a DEAR MAYA \u266a",
      "size": 34
     }
    ],
+   "cam": {
+    "from": [
+     0.13,
+     5.08,
+     15.06
+    ],
+    "look": [
+     0.4,
+     4,
+     -0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.26499999999999996,
+     5.08,
+     13.71
+    ]
+   },
    "sfx": [
     [
-     2.7,
-     "pop",
+     3.0,
+     "scratch",
      0.9
     ],
     [
-     3.2,
+     4.2,
      "sad",
      0.5
     ]
    ],
+   "autoShots": false,
    "hud": [
     {
      "text": "DAY",
@@ -1343,8 +1491,8 @@
      "slot": 1
     }
    ],
-   "vo": 4.528,
-   "dur": 4.85
+   "vo": 5.132,
+   "dur": 5.45
   },
   {
    "set": "street",
@@ -1455,20 +1603,20 @@
    ],
    "cam": {
     "from": [
-     0,
-     5,
-     8.4
+     0.0,
+     5.28,
+     14.850000000000001
     ],
     "look": [
      0,
-     4.4,
-     1
+     4.2,
+     0
     ],
-    "fov": 42,
+    "fov": 44,
     "to": [
-     0,
-     5.2,
-     7
+     0.0,
+     5.550000000000001,
+     12.96
     ]
    },
    "sfx": [
@@ -1572,7 +1720,7 @@
    "fx": [
     {
      "type": "sparkle",
-     "at": 3.4,
+     "at": 0.9,
      "on": "pia",
      "r": 120
     }
@@ -1608,7 +1756,7 @@
     {
      "char": "pia",
      "pos": [
-      0,
+      0.6,
       0,
       1
      ],
@@ -1620,6 +1768,7 @@
      "aura": 0,
      "hold": {
       "type": "cup",
+      "scale": 1.4,
       "off": [
        0,
        -2.1,
@@ -1631,7 +1780,7 @@
     {
      "char": "kid",
      "pos": [
-      2.4,
+      2.8,
       0,
       1.4
      ],
@@ -1659,20 +1808,20 @@
    },
    "cam": {
     "from": [
-     0.8,
-     4.6,
-     8.6
+     1.4,
+     4.28,
+     12.61
     ],
     "look": [
-     0.6,
-     3.6,
+     1.4,
+     3.2,
      1
     ],
     "fov": 44,
     "to": [
-     0.8,
-     4.4,
-     7.8
+     1.2650000000000001,
+     4.28,
+     11.530000000000001
     ]
    },
    "sfx": [
@@ -1751,7 +1900,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -1789,9 +1939,9 @@
    },
    "cam": {
     "from": [
-     0,
-     6,
-     22
+     -0.3500000000000001,
+     6.0,
+     31.800000000000004
     ],
     "look": [
      1,
@@ -1800,9 +1950,9 @@
     ],
     "fov": 50,
     "to": [
-     0,
-     6.4,
-     18
+     -0.3500000000000001,
+     6.540000000000001,
+     26.400000000000006
     ]
    },
    "autoShots": false,
@@ -1860,7 +2010,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -1890,9 +2041,9 @@
    ],
    "cam": {
     "from": [
-     2,
-     7,
-     18
+     2.7,
+     4.024999999999999,
+     26.400000000000006
     ],
     "look": [
      0,
@@ -1901,9 +2052,9 @@
     ],
     "fov": 50,
     "to": [
-     1.4,
-     8.5,
-     15
+     1.89,
+     6.049999999999999,
+     22.35
     ]
    },
    "autoShots": false,
@@ -1958,7 +2109,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -1983,9 +2135,9 @@
    ],
    "cam": {
     "from": [
-     1,
-     9,
-     9
+     1.28,
+     7.949999999999999,
+     14.180000000000003
     ],
     "look": [
      0.2,
@@ -1994,9 +2146,9 @@
     ],
     "fov": 50,
     "to": [
-     0.8,
-     10,
-     7.6
+     1.0100000000000002,
+     9.3,
+     12.29
     ]
    },
    "shake": 1.2,
@@ -2058,10 +2210,10 @@
      "pos": [
       -3,
       0,
-      3
+      1.6
      ],
      "anim": "hold",
-     "ry": 2.6,
+     "ry": 2.0,
      "face": {
       "expr": "shock"
      },
@@ -2070,20 +2222,20 @@
       "type": "phone",
       "off": [
        0,
-       -2.1,
-       0.4
+       -2.3,
+       0.5
       ]
      }
     },
     {
      "char": "kid",
      "pos": [
-      3,
+      2.6,
       0,
-      3.6
+      2.4
      ],
      "anim": "hold",
-     "ry": -2.6,
+     "ry": -2.0,
      "face": {
       "expr": "neutral"
      },
@@ -2095,62 +2247,16 @@
       "type": "phone",
       "off": [
        0,
-       -2.1,
-       0.4
+       -2.3,
+       0.5
       ]
      }
-    },
-    {
-     "char": "mom",
-     "pos": [
-      -5.6,
-      0,
-      1.4
-     ],
-     "anim": "hold",
-     "ry": 2.4,
-     "face": {
-      "expr": "worried"
-     },
-     "aura": 12400,
-     "hold": {
-      "type": "phone",
-      "off": [
-       0,
-       -2.1,
-       0.4
-      ]
-     }
-    },
-    {
-     "char": "kid",
-     "pos": [
-      5.4,
-      0,
-      4.6
-     ],
-     "anim": "idle",
-     "ry": -2.4,
-     "face": {
-      "expr": "worried"
-     },
-     "id": "me",
-     "look": {
-      "hairType": "messy",
-      "hair": "#2a1a14",
-      "shirt": "#ff7a1f",
-      "stripe": "#ffcd1f",
-      "pants": "#2f3a5a",
-      "hat": "beanie",
-      "hatColor": "#3ecf6e",
-      "hatBand": "#ffffff"
-     },
-     "aura": -49800
     }
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -2166,20 +2272,20 @@
    ],
    "cam": {
     "from": [
-     -2,
-     6.4,
-     19
+     -9.590000000000002,
+     4.65,
+     13.200000000000003
     ],
     "look": [
      0.4,
-     6.4,
+     6,
      -3
     ],
     "fov": 52,
     "to": [
-     -1.6,
-     6.6,
-     17
+     -8.24,
+     4.92,
+     11.850000000000001
     ]
    },
    "autoShots": false,
@@ -2204,19 +2310,18 @@
     {
      "char": "kid",
      "pos": [
-      2,
+      1.4,
       0,
-      7
+      -3
      ],
      "anim": "run",
-     "ry": 2.9,
      "face": {
       "expr": "angry"
      },
      "to": [
-      0.6,
+      1.2,
       0,
-      -3
+      3.6
      ],
      "id": "me",
      "look": {
@@ -2235,12 +2340,12 @@
     {
      "char": "npc",
      "pos": [
-      -3.4,
+      -2.6,
       0,
-      3
+      1.4
      ],
      "anim": "shock",
-     "ry": 0.6,
+     "ry": 0.8,
      "face": {
       "expr": "shock"
      },
@@ -2251,10 +2356,10 @@
      "pos": [
       4.4,
       0,
-      3.6
+      1.0
      ],
      "anim": "shock",
-     "ry": -0.6,
+     "ry": -0.8,
      "face": {
       "expr": "shock"
      },
@@ -2266,7 +2371,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -2289,20 +2395,20 @@
    ],
    "cam": {
     "from": [
-     -4,
-     4,
-     12
+     1.2,
+     4.88,
+     17.55
     ],
     "look": [
-     1.6,
-     3.6,
-     2
+     1.2,
+     3.8,
+     0
     ],
-    "fov": 48,
+    "fov": 50,
     "to": [
-     -2,
-     4,
-     9
+     1.2,
+     4.61,
+     14.850000000000001
     ]
    },
    "sfx": [
@@ -2364,7 +2470,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -2387,9 +2494,9 @@
    ],
    "cam": {
     "from": [
-     -1,
-     8.4,
-     9
+     -0.6499999999999999,
+     8.26,
+     14.005000000000003
     ],
     "look": [
      -2,
@@ -2398,9 +2505,9 @@
     ],
     "fov": 46,
     "to": [
-     -1.6,
-     9,
-     7.6
+     -1.46,
+     9.07,
+     12.114999999999998
     ]
    },
    "sfx": [
@@ -2493,7 +2600,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "golden"
+    "time": "golden",
+    "ambient": false
    },
    "props": [
     {
@@ -2516,9 +2624,9 @@
    ],
    "cam": {
     "from": [
-     1.6,
+     2.16,
      12.4,
-     6.4
+     10.390000000000002
     ],
     "look": [
      0,
@@ -2527,9 +2635,9 @@
     ],
     "fov": 48,
     "to": [
-     1.2,
-     12.6,
-     5.2
+     1.62,
+     12.67,
+     8.77
     ]
    },
    "shake": 0.6,
@@ -2614,7 +2722,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "sunset"
+    "time": "sunset",
+    "ambient": false
    },
    "crowd": {
     "n": 14,
@@ -2632,9 +2741,9 @@
    },
    "cam": {
     "from": [
-     0.6,
-     4.4,
-     9
+     0.81,
+     4.750000000000001,
+     11.940000000000001
     ],
     "look": [
      0,
@@ -2643,9 +2752,9 @@
     ],
     "fov": 44,
     "to": [
-     0.4,
-     4.6,
-     7.8
+     0.54,
+     5.02,
+     10.32
     ]
    },
    "autoShots": false,
@@ -2699,7 +2808,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "sunset"
+    "time": "sunset",
+    "ambient": false
    },
    "crowd": {
     "n": 16,
@@ -2719,7 +2829,7 @@
    "fx": [
     {
      "type": "burst",
-     "at": 1.02
+     "at": 0.2
     },
     {
      "type": "confetti",
@@ -2727,9 +2837,9 @@
     },
     {
      "type": "sparkle",
-     "at": 1.1,
+     "at": 2.4,
      "on": "me",
-     "r": 170
+     "r": 120
     }
    ],
    "sfx": [
@@ -2818,7 +2928,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "sunset"
+    "time": "sunset",
+    "ambient": false
    },
    "fx": [
     {
@@ -2828,9 +2939,9 @@
    ],
    "cam": {
     "from": [
-     0,
-     4.6,
-     8
+     0.0,
+     4.81,
+     10.590000000000002
     ],
     "look": [
      0,
@@ -2839,9 +2950,9 @@
     ],
     "fov": 42,
     "to": [
-     0,
-     4.8,
-     7
+     0.0,
+     5.08,
+     9.24
     ]
    },
    "sfx": [
@@ -2878,14 +2989,14 @@
   },
   {
    "set": "street",
-   "text": "Minus ten thousand. *Karma.* Mr. Dale walked by and said nice weather. Then he winked.",
+   "text": "Chad? Minus ten thousand for calling me Mom. *Karma.* Then Mr. Dale walked by and said nice weather. And he winked.",
    "actors": [
     {
      "char": "bully",
      "pos": [
-      -1.8,
+      -2.2,
       0,
-      0.4
+      0.2
      ],
      "anim": "facepalm",
      "ry": 0.4,
@@ -2901,17 +3012,22 @@
       "pants": "#1d1630",
       "shoes": "#ffffff"
      },
-     "aura": 1490000
+     "aura": 1500000,
+     "auraTo": 1490000,
+     "auraAt": [
+      0.1,
+      0.3
+     ]
     },
     {
      "char": "npc",
      "pos": [
-      2.2,
+      2.0,
       0,
-      1
+      0.6
      ],
      "anim": "idle",
-     "ry": -0.6,
+     "ry": -0.4,
      "face": {
       "expr": "smile"
      },
@@ -2929,12 +3045,11 @@
     {
      "char": "kid",
      "pos": [
-      0.2,
       0,
-      1.8
+      0,
+      1.6
      ],
      "anim": "laugh",
-     "ry": -0.3,
      "face": {
       "expr": "laughcry"
      },
@@ -2954,28 +3069,53 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "sunset"
+    "time": "sunset",
+    "ambient": false
    },
    "fx": [
     {
      "type": "bubble",
-     "at": 2.4,
+     "at": 3.2,
      "pos": [
-      2.2,
+      2.0,
       7.3,
-      1
+      0.6
      ],
      "text": "Nice weather. ;)",
      "size": 34
     }
    ],
+   "cam": {
+    "from": [
+     0.0,
+     4.81,
+     13.830000000000002
+    ],
+    "look": [
+     0,
+     4,
+     0.6
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.81,
+     12.480000000000002
+    ]
+   },
    "sfx": [
     [
-     3.6,
+     1.2,
+     "boom",
+     0.8
+    ],
+    [
+     4.6,
      "ding",
      0.7
     ]
    ],
+   "autoShots": false,
    "hud": [
     {
      "text": "DAY",
@@ -2987,8 +3127,8 @@
      "carry": true
     }
    ],
-   "vo": 4.315,
-   "dur": 4.63
+   "vo": 5.701,
+   "dur": 6.02
   },
   {
    "set": "street",
@@ -2997,7 +3137,7 @@
     {
      "char": "pia",
      "pos": [
-      0,
+      0.6,
       0,
       1
      ],
@@ -3009,6 +3149,7 @@
      "aura": 0,
      "hold": {
       "type": "cup",
+      "scale": 1.4,
       "off": [
        0,
        -2.1,
@@ -3020,7 +3161,7 @@
     {
      "char": "kid",
      "pos": [
-      2.6,
+      2.8,
       0,
       1.4
      ],
@@ -3045,7 +3186,8 @@
    ],
    "setOpts": {
     "theme": "festival",
-    "time": "dusk"
+    "time": "dusk",
+    "ambient": false
    },
    "fx": [
     {
@@ -3054,6 +3196,25 @@
      "dur": 0.6
     }
    ],
+   "cam": {
+    "from": [
+     1.4,
+     4.28,
+     12.61
+    ],
+    "look": [
+     1.4,
+     3.2,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     1.2650000000000001,
+     4.28,
+     11.530000000000001
+    ]
+   },
+   "autoShots": false,
    "sfx": [
     [
      3.2,

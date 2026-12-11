@@ -1,0 +1,3003 @@
+{
+ "title": "My Dog Only Says Bro",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.24,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In this town, every pet can talk. Except mine. In five years, my dog has said exactly one word. Bro.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "morning"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      1,
+      0,
+      1.2
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    },
+    {
+     "type": "bird",
+     "pos": [
+      -2.2,
+      3.2,
+      -0.8
+     ],
+     "color": "#3ecf6e"
+    },
+    {
+     "type": "dog",
+     "pos": [
+      2.8,
+      0,
+      -1.4
+     ],
+     "rot": [
+      0,
+      -2.2,
+      0
+     ],
+     "color": "#8a6a4a",
+     "s": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "pos": [
+      -2.2,
+      4.2,
+      -0.8
+     ],
+     "text": "Lovely morning!",
+     "size": 28
+    },
+    {
+     "type": "bubble",
+     "at": 1.8,
+     "pos": [
+      2.8,
+      3.6,
+      -1.4
+     ],
+     "text": "Walkies, Harold.",
+     "size": 28
+    },
+    {
+     "type": "bubble",
+     "at": 6.0,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      1,
+      4.2,
+      1.2
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     5.02,
+     15.42
+    ],
+    "look": [
+     0,
+     3.2,
+     0.6
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.5,
+     13.340000000000002
+    ]
+   },
+   "sfx": [
+    [
+     6.2,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "In this town, every pet can talk. Except mine. In five years, my dog has said exactly one word."
+    ],
+    [
+     "am_onyx",
+     "Bro."
+    ]
+   ],
+   "vo": 5.561,
+   "dur": 5.88
+  },
+  {
+   "set": "street",
+   "text": "Mrs. Lee's parrot does her taxes. Deduct the birdseed. The Hendersons' bulldog reads the evening news.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "anim": "hold",
+     "ry": 0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "hold": {
+      "type": "letter",
+      "scale": 1.3,
+      "off": [
+       0,
+       -2.1,
+       0.6
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "BOOKS",
+     "PIZZA",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "bird",
+     "pos": [
+      -0.4,
+      4.6,
+      0.8
+     ],
+     "color": "#ff4f6d"
+    },
+    {
+     "type": "dog",
+     "pos": [
+      2.4,
+      0,
+      0.4
+     ],
+     "rot": [
+      0,
+      -1.2,
+      0
+     ],
+     "color": "#c9a37a",
+     "s": 1.3
+    },
+    {
+     "type": "tv",
+     "pos": [
+      2.4,
+      3.6,
+      -1.6
+     ],
+     "lines": [
+      "BLOCKHAVEN",
+      "NEWS"
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.05,
+     "pos": [
+      -0.4,
+      5.4,
+      0.8
+     ],
+     "text": "Deduct the birdseed.",
+     "size": 30
+    },
+    {
+     "type": "bubble",
+     "at": 3.6,
+     "pos": [
+      2.4,
+      3.6,
+      0.4
+     ],
+     "text": "Good evening, Blockhaven.",
+     "size": 28
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     5.22,
+     14.82
+    ],
+    "look": [
+     0.4,
+     3.4,
+     0
+    ],
+    "fov": 46,
+    "to": [
+     0.4,
+     4.959999999999999,
+     13.26
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "pop",
+     0.6
+    ],
+    [
+     3.6,
+     "ding",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Mrs. Lee's parrot does her taxes."
+    ],
+    [
+     "am_puck",
+     "Deduct the birdseed."
+    ],
+    [
+     null,
+     "The Hendersons' bulldog reads the evening news."
+    ]
+   ],
+   "vo": 5.075,
+   "dur": 5.39
+  },
+  {
+   "set": "park",
+   "text": "And the pigeons at the park run a gossip channel. Nobody in this town has a secret. Except the one about my dog.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2.2,
+      0,
+      -0.6
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "bird",
+     "pos": [
+      -1.2,
+      0.2,
+      1
+     ],
+     "color": "#9aa0b4",
+     "hop": 7
+    },
+    {
+     "type": "bird",
+     "pos": [
+      0,
+      0.2,
+      1.6
+     ],
+     "color": "#8a90a4",
+     "hop": 8
+    },
+    {
+     "type": "bird",
+     "pos": [
+      1.2,
+      0.2,
+      0.8
+     ],
+     "color": "#a4a8bc",
+     "hop": 6
+    },
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ]
+    },
+    {
+     "type": "dog",
+     "pos": [
+      2.9,
+      0,
+      0.5
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.1,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "pos": [
+      -1.2,
+      1.4,
+      1
+     ],
+     "text": "Did you HEAR?",
+     "size": 28
+    },
+    {
+     "type": "bubble",
+     "at": 1.5,
+     "pos": [
+      1.2,
+      1.4,
+      0.8
+     ],
+     "text": "NO WAY",
+     "size": 28
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     3.94,
+     11.58
+    ],
+    "look": [
+     0.8,
+     1.6,
+     0.4
+    ],
+    "fov": 48,
+    "to": [
+     1.3199999999999998,
+     4.2,
+     10.54
+    ]
+   },
+   "sfx": [
+    [
+     0.6,
+     "pop",
+     0.5
+    ],
+    [
+     1.2,
+     "pop",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vo": 5.397,
+   "dur": 5.72
+  },
+  {
+   "set": "room",
+   "text": "I'm Ivy. And I talk. A lot. I once argued with a GPS for forty minutes. The GPS *gave* *up.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     },
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      2.6,
+      0,
+      -0.4
+     ],
+     "anim": "facepalm",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.6,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      -0.8,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.1,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.6,
+     "pos": [
+      0,
+      7.2,
+      1.4
+     ],
+     "text": "RECALCULATING... fine.",
+     "size": 30
+    },
+    {
+     "type": "bubble",
+     "at": 0.85,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.6,
+      4.2,
+      1.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     3.6,
+     "sad",
+     0.45
+    ]
+   ],
+   "hud": [
+    {
+     "text": "WORDS PER DAY:",
+     "at": 0,
+     "bg": "#ff4f6d",
+     "val": "{n}",
+     "from": 1000,
+     "to": 40000,
+     "delay": 0.3,
+     "slot": 0
+    }
+   ],
+   "vo": 5.305,
+   "dur": 5.62
+  },
+  {
+   "set": "room",
+   "text": "So when Waffles says bro, I answer for him. Bro means he loves me. Bro means bacon. Bro means whatever *I* say it means.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.8,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": -0.4,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.2,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.06,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1
+     ]
+    },
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "on": "ivy",
+     "text": "He means BACON.",
+     "size": 30
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.760000000000001,
+     12.700000000000001
+    ],
+    "look": [
+     0,
+     3.2,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.5,
+     11.4
+    ]
+   },
+   "sfx": [
+    [
+     5.4,
+     "scratch",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vo": 6.226,
+   "dur": 6.55
+  },
+  {
+   "set": "street",
+   "text": "Then there's Kyle. His poodle Duke speaks five languages. And has a podcast. With two *million* followers.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.2,
+      0,
+      0.2
+     ],
+     "anim": "cheer",
+     "ry": -0.6,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#ff5fa2"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4,
+      0,
+      -0.6
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "love"
+     },
+     "look": {
+      "shirt": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0.6,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "color": "#f4f2f8",
+     "ear": "#e0dcea",
+     "snout": "#ffffff",
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.2,
+     "pos": [
+      0.6,
+      3.6,
+      1
+     ],
+     "text": "Bonjour. Hola. Ciao.",
+     "size": 30
+    },
+    {
+     "type": "sparkle",
+     "at": 2.0,
+     "pos": [
+      0.6,
+      2.4,
+      1
+     ],
+     "r": 120
+    }
+   ],
+   "cards": [
+    {
+     "text": "DUKE",
+     "at": 0.4,
+     "dur": 1.6,
+     "sub": "2,000,000 FOLLOWERS",
+     "color": "#ffffff",
+     "y": 0.14
+    }
+   ],
+   "cam": {
+    "from": [
+     0.06,
+     4.5600000000000005,
+     14.120000000000001
+    ],
+    "look": [
+     -0.2,
+     3,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.06,
+     4.3,
+     12.82
+    ]
+   },
+   "sfx": [
+    [
+     1.2,
+     "ding",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.854,
+   "dur": 5.17
+  },
+  {
+   "set": "street",
+   "text": "And Kyle made a bet. If Duke beats Waffles at the Talking Pet Show, I wear a shirt that says, MY DOG IS *BROKEN.* For a whole *year.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "anim": "hold",
+     "ry": 0.5,
+     "face": {
+      "expr": "evil"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.6,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "CAFE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE"
+    ],
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -0.2,
+      0,
+      1.6
+     ],
+     "lines": [
+      "MY DOG IS",
+      "BROKEN"
+     ],
+     "lift": 1.8,
+     "w": 2.6,
+     "h": 1.6,
+     "bg": "#ffffff",
+     "ink": "#e0283a",
+     "posts": false
+    },
+    {
+     "type": "dog",
+     "pos": [
+      3.4,
+      0,
+      1.8
+     ],
+     "rot": [
+      0,
+      -2.0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.1,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 0.9,
+     "text": "...bro.",
+     "size": 38,
+     "pos": [
+      3.4,
+      3.8,
+      1.8
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     4.5600000000000005,
+     14.06
+    ],
+    "look": [
+     0.2,
+     3,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     4.3,
+     12.76
+    ]
+   },
+   "sfx": [
+    [
+     4.2,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SHOW IN:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "5 DAYS",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.184,
+   "dur": 6.5
+  },
+  {
+   "set": "room",
+   "text": "Day one. Flashcards. Say hello. Bro. Say I love you. Bro. Say literally anything else. Bro.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "ry": -0.5,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "ivy",
+     "animAt": [
+      [
+       3.6,
+       "hold",
+       {
+        "expr": "worried"
+       }
+      ],
+      [
+       6.4,
+       "facepalm",
+       {
+        "expr": "angry"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     },
+     "hold": {
+      "type": "sign",
+      "lines": [
+       "SAY",
+       "HELLO"
+      ],
+      "w": 1.4,
+      "h": 1,
+      "lift": 0,
+      "posts": false,
+      "off": [
+       0,
+       -2.3,
+       0.6
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.2,
+      0,
+      1.2
+     ],
+     "rot": [
+      0,
+      -1.0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.0,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1.2
+     ]
+    },
+    {
+     "type": "bubble",
+     "at": 4.3,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1.2
+     ]
+    },
+    {
+     "type": "bubble",
+     "at": 7.0,
+     "text": "...Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1.2
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.5600000000000005,
+     12.700000000000001
+    ],
+    "look": [
+     0,
+     3,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.3,
+     11.66
+    ]
+   },
+   "sfx": [
+    [
+     2.0,
+     "pop",
+     0.5
+    ],
+    [
+     4.3,
+     "pop",
+     0.5
+    ],
+    [
+     7.0,
+     "sad",
+     0.45
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Day one. Flashcards. Say hello."
+    ],
+    [
+     "am_onyx",
+     "Bro."
+    ],
+    [
+     null,
+     "Say I love you."
+    ],
+    [
+     "am_onyx",
+     "Bro."
+    ],
+    [
+     null,
+     "Say literally anything else."
+    ],
+    [
+     "am_onyx",
+     "Bro."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "SHOW IN:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "5 DAYS",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.945,
+   "dur": 6.26
+  },
+  {
+   "set": "room",
+   "text": "Day four, I lost it. I yelled, why can't you just be a *normal* dog? Waffles didn't say anything. He just walked to his bed. Not even a *bro.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "point",
+     "ry": -0.7,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "ivy",
+     "animAt": [
+      [
+       3.4,
+       "sad",
+       {
+        "expr": "sad"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ],
+    "night": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -0.4,
+      0,
+      1.4
+     ],
+     "rot": [
+      0,
+      2.6,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false,
+     "to": [
+      -3.6,
+      0,
+      -1.8
+     ],
+     "toAt": 0.35,
+     "toEnd": 0.75,
+     "walk": 1
+    },
+    {
+     "type": "box",
+     "pos": [
+      -3.6,
+      0.15,
+      -1.8
+     ],
+     "w": 2.4,
+     "h": 0.3,
+     "d": 1.8,
+     "color": "#c0504d"
+    },
+    {
+     "type": "candle",
+     "pos": [
+      -2.2,
+      0,
+      -2.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.2,
+     "pos": [
+      1.4,
+      7.4,
+      1
+     ],
+     "text": "BE NORMAL!",
+     "size": 34
+    },
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "tint",
+     "at": 0,
+     "color": "rgba(40,60,140,.6)"
+    }
+   ],
+   "cam": {
+    "from": [
+     -0.06,
+     5.08,
+     14.3
+    ],
+    "look": [
+     0.2,
+     3,
+     0
+    ],
+    "fov": 48,
+    "to": [
+     -0.06,
+     4.82,
+     13.0
+    ]
+   },
+   "sfx": [
+    [
+     1.6,
+     "boom",
+     0.6
+    ],
+    [
+     6.6,
+     "sad",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "SHOW IN:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2 DAYS",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.651,
+   "dur": 6.97
+  },
+  {
+   "set": "street",
+   "text": "Grandpa found me on the porch. Kiddo. You talk so much, you've never heard a single word he's said.",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -1.2,
+      0,
+      0.6
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.2,
+      0.6,
+      1
+     ],
+     "anim": "sit",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      1.2,
+      0,
+      0.6
+     ]
+    },
+    {
+     "type": "torch",
+     "pos": [
+      -3.4,
+      0,
+      -1
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.85,
+     "on": "gus",
+     "r": 110
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.5,
+     13.340000000000002
+    ],
+    "look": [
+     0,
+     3.2,
+     0.6
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.24,
+     12.040000000000001
+    ]
+   },
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Grandpa found me on the porch."
+    ],
+    [
+     "bm_george",
+     "Kiddo. You talk so much, you've never heard a single word he's said."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "SHOW IN:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "2 DAYS",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.815,
+   "dur": 5.13
+  },
+  {
+   "set": "room",
+   "text": "So for the first time in my life, I shut *up.* And I *listened.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.8,
+      0,
+      1
+     ],
+     "anim": "sit",
+     "ry": -0.6,
+     "face": {
+      "expr": "neutral"
+     },
+     "id": "ivy",
+     "animAt": [
+      [
+       2.4,
+       "sit",
+       {
+        "expr": "love"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ],
+    "night": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.7,
+      0,
+      1.3
+     ],
+     "rot": [
+      0,
+      -0.6,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    },
+    {
+     "type": "candle",
+     "pos": [
+      -0.2,
+      0,
+      1.8
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     3.96,
+     10.879999999999999
+    ],
+    "look": [
+     0,
+     2.4,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     3.7,
+     9.84
+    ]
+   },
+   "sfx": [
+    [
+     1.6,
+     "ding",
+     0.4
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "BROS DECODED:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "0",
+     "slot": 0
+    },
+    {
+     "text": "SHOW IN:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1 DAY",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 2.932,
+   "dur": 3.25
+  },
+  {
+   "set": "room",
+   "text": "Short bro means food. Long bro means the mailman. Bro with a question means, where'd you go? Fourteen different bros. And one I'd never heard. Low. Scary. BRO.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.5,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     },
+     "hold": {
+      "type": "sign",
+      "lines": [
+       "BRO DICTIONARY",
+       "bro = food",
+       "bro? = where"
+      ],
+      "w": 1.8,
+      "h": 1.4,
+      "lift": 0,
+      "posts": false,
+      "off": [
+       0,
+       -2.3,
+       0.7
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ],
+    "night": true
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.2,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -0.9,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1
+     ]
+    },
+    {
+     "type": "bubble",
+     "at": 2.2,
+     "text": "Brooooo",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1
+     ]
+    },
+    {
+     "type": "bubble",
+     "at": 4.0,
+     "text": "Bro?",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1
+     ]
+    },
+    {
+     "type": "bubble",
+     "at": 9.4,
+     "text": "BRO.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1
+     ]
+    },
+    {
+     "type": "zoom",
+     "at": 9.3,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.3,
+     11.4
+    ],
+    "look": [
+     0,
+     3,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.04,
+     10.36
+    ]
+   },
+   "sfx": [
+    [
+     9.4,
+     "boom",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Short bro means food. Long bro means the mailman. Bro with a question means, where'd you go? Fourteen different bros. And one I'd never heard. Low. Scary."
+    ],
+    [
+     "am_onyx",
+     "BRO."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "SHOW IN:",
+     "at": 0,
+     "bg": "#7a4cff",
+     "val": "1 DAY",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    },
+    {
+     "text": "BROS DECODED:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "{n}",
+     "from": 1,
+     "to": 14,
+     "delay": 0.4,
+     "dur": 6,
+     "slot": 0
+    }
+   ],
+   "vo": 7.762,
+   "dur": 8.08
+  },
+  {
+   "set": "stage",
+   "text": "Show night. Duke went first. French poetry. An opera. The crowd lost their *minds.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -2.6,
+      1.2,
+      -4.6
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "color": "#f4f2f8",
+     "ear": "#e0dcea",
+     "snout": "#ffffff",
+     "s": 1.1
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -11,
+     11,
+     8.5,
+     12.5
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "joy",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.05,
+     "pos": [
+      0,
+      4.6,
+      -4
+     ],
+     "text": "\u266a La donna \u00e8 mobile \u266a",
+     "size": 30
+    },
+    {
+     "type": "confetti",
+     "at": 3.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     12.0,
+     19.0
+    ],
+    "look": [
+     0,
+     2.6,
+     -4
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     10.6,
+     17.0
+    ]
+   },
+   "sfx": [
+    [
+     3.6,
+     "cheer",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 3.865,
+   "dur": 4.19
+  },
+  {
+   "set": "stage",
+   "text": "Then Waffles walked out. And said nothing. Everyone laughed. Kyle laughed the *loudest.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      3.0,
+      1.2,
+      -4.6
+     ],
+     "anim": "laugh",
+     "ry": -0.5,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -4,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false,
+     "to": [
+      0,
+      1.2,
+      -4
+     ],
+     "toAt": 0,
+     "toEnd": 0.4,
+     "walk": 1
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -11,
+     11,
+     8.5,
+     12.5
+    ],
+    "anim": "laugh",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "laughcry",
+     "laugh"
+    ]
+   },
+   "cam": {
+    "from": [
+     0.0,
+     12.0,
+     19.0
+    ],
+    "look": [
+     0.4,
+     2.6,
+     -4
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     10.6,
+     17.0
+    ]
+   },
+   "sfx": [
+    [
+     2.6,
+     "gasp",
+     0.4
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.918,
+   "dur": 4.24
+  },
+  {
+   "set": "stage",
+   "text": "I wanted to run out and talk for him. Like always. But I didn't. I *waited.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -6.4,
+      1.2,
+      -3
+     ],
+     "anim": "idle",
+     "ry": 0.8,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "ivy",
+     "animAt": [
+      [
+       2.6,
+       "idle",
+       {
+        "expr": "neutral"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -3.6,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      -0.6,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.1,
+     "tongue": false
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      -5,
+      1.2,
+      -6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -4.4,
+     5.6,
+     11.0
+    ],
+    "look": [
+     -4.8,
+     3.6,
+     -3.4
+    ],
+    "fov": 46,
+    "to": [
+     -4.4,
+     5.4,
+     10.0
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.608,
+   "dur": 3.93
+  },
+  {
+   "set": "stage",
+   "text": "Then Waffles turned. Looked straight at Kyle. And said the scary one. BRO.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      3.0,
+      1.2,
+      -4.8
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0.2,
+      1.2,
+      -3.6
+     ],
+     "rot": [
+      0,
+      -0.5,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    },
+    {
+     "type": "dog",
+     "pos": [
+      4.0,
+      1.2,
+      -5.2
+     ],
+     "rot": [
+      0,
+      -2.4,
+      0
+     ],
+     "color": "#f4f2f8",
+     "ear": "#e0dcea",
+     "snout": "#ffffff",
+     "s": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 3.9,
+     "text": "BRO.",
+     "size": 38,
+     "pos": [
+      0.2,
+      5,
+      -3.6
+     ]
+    },
+    {
+     "type": "zoom",
+     "at": 3.8,
+     "dur": 0.7
+    }
+   ],
+   "cam": {
+    "from": [
+     1.8,
+     4.6,
+     7.6000000000000005
+    ],
+    "look": [
+     1.8,
+     3.2,
+     -4.2
+    ],
+    "fov": 48,
+    "to": [
+     1.8,
+     4.4,
+     6.6000000000000005
+    ]
+   },
+   "sfx": [
+    [
+     3.8,
+     "boom",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Then Waffles turned. Looked straight at Kyle. And said the scary one."
+    ],
+    [
+     "am_onyx",
+     "BRO."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.579,
+   "dur": 3.9
+  },
+  {
+   "set": "stage",
+   "text": "The scary bro means: that guy is lying. He ran straight at Kyle and ripped open his jacket. Out fell a *speaker.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      3,
+      1.2,
+      -4.4
+     ],
+     "anim": "shock",
+     "ry": -0.7,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false,
+     "to": [
+      1.8,
+      1.2,
+      -4
+     ],
+     "toAt": 0,
+     "toEnd": 0.3,
+     "walk": 1
+    },
+    {
+     "type": "speaker",
+     "pos": [
+      3.2,
+      3.6,
+      -3.6
+     ],
+     "to": [
+      3.4,
+      1.2,
+      -2.8
+     ],
+     "toAt": 0.45,
+     "toEnd": 0.6,
+     "color": "#5ff3ff",
+     "i": 2
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "at": 0,
+     "dur": 1.4
+    }
+   ],
+   "cam": {
+    "from": [
+     1.6,
+     4.4,
+     6.4
+    ],
+    "look": [
+     1.8,
+     2.8,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     1.6,
+     4.2,
+     5.6
+    ]
+   },
+   "shake": 0.5,
+   "sfx": [
+    [
+     1.4,
+     "slash",
+     0.8
+    ],
+    [
+     2.8,
+     "crunch",
+     0.8
+    ],
+    [
+     3.4,
+     "gasp",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 5.304,
+   "dur": 5.62
+  },
+  {
+   "set": "stage",
+   "text": "The speaker was still on. And it said, in Kyle's voice. Bonjour. I am Duke. Duke never talked. Not once. Kyle did. For *three* *years.* Bro got exposed. By a *bro.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      2.2,
+      1.2,
+      -4.4
+     ],
+     "anim": "facepalm",
+     "ry": -0.3,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "speaker",
+     "pos": [
+      3.4,
+      1.2,
+      -2.8
+     ],
+     "color": "#5ff3ff",
+     "i": 3
+    },
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      1.2,
+      -4.2
+     ],
+     "rot": [
+      0,
+      -1.57,
+      0
+     ],
+     "color": "#f4f2f8",
+     "ear": "#e0dcea",
+     "snout": "#ffffff",
+     "s": 1.1
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -11,
+     11,
+     8.5,
+     12.5
+    ],
+    "anim": "shock",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "shock"
+    ]
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 2.2,
+     "pos": [
+      3.4,
+      3.4,
+      -2.8
+     ],
+     "text": "Bonjour. I am Duke.",
+     "size": 30
+    }
+   ],
+   "cards": [
+    {
+     "text": "3 YEARS",
+     "at": 7.4,
+     "dur": 1.4,
+     "sub": "OF FAKE PODCASTS",
+     "y": 0.14
+    }
+   ],
+   "cam": {
+    "from": [
+     1.6,
+     12.0,
+     19.0
+    ],
+    "look": [
+     1.6,
+     2.6,
+     -3.6
+    ],
+    "fov": 46,
+    "to": [
+     1.6,
+     4.4,
+     6.4
+    ]
+   },
+   "sfx": [
+    [
+     1.8,
+     "scratch",
+     1
+    ],
+    [
+     7.6,
+     "boom",
+     0.8
+    ],
+    [
+     9.6,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "The speaker was still on. And it said, in Kyle's voice."
+    ],
+    [
+     "am_puck",
+     "Bonjour. I am Duke."
+    ],
+    [
+     null,
+     "Duke never talked. Not once. Kyle did. For *three* *years.* Bro got exposed. By a *bro.*"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 8.007,
+   "dur": 8.33
+  },
+  {
+   "set": "stage",
+   "text": "Duke walked over to Waffles. Looked him in the eye. And barked his first real word ever. Woof. Waffles said, Bro.",
+   "actors": [],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      2.6,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      -2.4,
+      0
+     ],
+     "color": "#f4f2f8",
+     "ear": "#e0dcea",
+     "snout": "#ffffff",
+     "s": 1.1,
+     "to": [
+      1.2,
+      1.2,
+      -4
+     ],
+     "toAt": 0,
+     "toEnd": 0.35,
+     "walk": 1
+    },
+    {
+     "type": "dog",
+     "pos": [
+      -1.2,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      -0.6,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 5.4,
+     "pos": [
+      1.2,
+      4.8,
+      -4
+     ],
+     "text": "Woof.",
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "at": 6.6,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      5,
+      -4
+     ]
+    },
+    {
+     "type": "hearts",
+     "at": 5.8
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     3.4,
+     8.4
+    ],
+    "look": [
+     0,
+     2.2,
+     -4
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     3.2,
+     7.4
+    ]
+   },
+   "sfx": [
+    [
+     5.4,
+     "pop",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Duke walked over to Waffles. Looked him in the eye. And barked his first real word ever."
+    ],
+    [
+     "am_fenrir",
+     "Woof."
+    ],
+    [
+     null,
+     "Waffles said,"
+    ],
+    [
+     "am_onyx",
+     "Bro."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 6.152,
+   "dur": 6.47
+  },
+  {
+   "set": "stage",
+   "text": "Waffles won. Most honest pet in Blockhaven *history.* And Kyle? He's wearing the shirt now.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2,
+      1.2,
+      -4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      3.4,
+      1.2,
+      -4.4
+     ],
+     "anim": "hold",
+     "ry": -0.4,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "kyle",
+     "look": {
+      "hairType": "short",
+      "hair": "#f0c040",
+      "shirt": "#1d3a7a",
+      "stripe": "#ffffff",
+      "pants": "#1d1630"
+     },
+     "hold": {
+      "type": "sign",
+      "lines": [
+       "MY DOG IS",
+       "BROKEN"
+      ],
+      "w": 1.6,
+      "h": 1,
+      "posts": false,
+      "lift": 0,
+      "ink": "#e0283a",
+      "off": [
+       0,
+       -2.3,
+       0.6
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "TALKING PET SHOW",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      0,
+      1.2,
+      -4
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": false
+    },
+    {
+     "type": "trophy",
+     "pos": [
+      1.4,
+      1.2,
+      -4.2
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 18,
+    "area": [
+     -11,
+     11,
+     8.5,
+     12.5
+    ],
+    "anim": "cheer",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "joy",
+     "star"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.2
+    },
+    {
+     "type": "bubble",
+     "at": 0.85,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      0,
+      4.6,
+      -4
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.3999999999999999,
+     12.0,
+     19.0
+    ],
+    "look": [
+     3.4,
+     3.2,
+     -4.4
+    ],
+    "fov": 46,
+    "to": [
+     3.2,
+     4.6,
+     5.0
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "bong",
+     0.7
+    ],
+    [
+     1,
+     "cheer",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "PET SHOW",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.325,
+   "dur": 4.65
+  },
+  {
+   "set": "room",
+   "text": "I still talk a lot. But now I listen first. Which is how I learned bro number fifteen. It means, Ivy. Stop *narrating.* Bro.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.8,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "ry": -0.4,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "ivy",
+     "look": {
+      "hairType": "ponytail",
+      "hair": "#c0392b",
+      "shirt": "#ffcd1f",
+      "stripe": "#ff7a1f",
+      "pants": "#2f3a5a",
+      "hat": "bucket",
+      "hatColor": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "floor": "#9a6a42",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "rug",
+     "plant",
+     "clock"
+    ]
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      -1.2,
+      0,
+      1
+     ],
+     "rot": [
+      0,
+      -1.0,
+      0
+     ],
+     "color": "#c8975a",
+     "ear": "#7a4a22",
+     "s": 1.25,
+     "tongue": true
+    },
+    {
+     "type": "trophy",
+     "pos": [
+      3.4,
+      0,
+      -4.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 7.0,
+     "text": "Bro.",
+     "size": 38,
+     "pos": [
+      -1.2,
+      4.2,
+      1
+     ]
+    },
+    {
+     "type": "zoom",
+     "at": 6.9,
+     "dur": 0.5
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.5600000000000005,
+     12.700000000000001
+    ],
+    "look": [
+     0,
+     3,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.3,
+     11.4
+    ]
+   },
+   "sfx": [
+    [
+     7.0,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "I still talk a lot. But now I listen first. Which is how I learned bro number fifteen. It means, Ivy. Stop *narrating.*"
+    ],
+    [
+     "am_onyx",
+     "Bro."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "BROS DECODED:",
+     "at": 0,
+     "bg": "#1d9a5a",
+     "val": "15",
+     "slot": 0
+    }
+   ],
+   "vo": 6.172,
+   "dur": 6.49
+  }
+ ]
+}

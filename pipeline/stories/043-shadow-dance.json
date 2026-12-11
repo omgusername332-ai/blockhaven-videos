@@ -7,33 +7,59 @@
  "scenes": [
   {
    "set": "room",
-   "text": "Sam was the shyest kid in Blockhaven. When the talent show sign-up went around... he passed it on *without* *writing* *a* *thing.*",
+   "text": "My shadow signed me up for the talent show. *I* *didn't.* I'm Sam. The shyest kid in Blockhaven. And Rex says I dance like a *broken* *robot.*",
    "actors": [
     {
      "char": "kid",
      "pos": [
-      1.4,
+      1.6,
       0,
-      0.6
+      0.8
      ],
-     "anim": "idle",
-     "ry": -0.4,
+     "anim": "shock",
+     "ry": -0.5,
      "face": {
-      "expr": "worried"
+      "expr": "shock"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
-     "char": "pia",
+     "char": "shadow",
      "pos": [
-      -1.8,
+      -1,
       0,
-      0.4
+      -5.8
      ],
-     "anim": "talk",
-     "ry": 0.5,
+     "anim": "point",
      "face": {
-      "expr": "happy"
+      "expr": "smile"
+     },
+     "id": "shade",
+     "scale": 1.3,
+     "flat": true,
+     "noFace": true
+    },
+    {
+     "char": "bully",
+     "pos": [
+      4.2,
+      0,
+      1.6
+     ],
+     "anim": "laugh",
+     "ry": -0.7,
+     "face": {
+      "expr": "smug"
+     },
+     "look": {
+      "tag": "REX"
      }
     }
    ],
@@ -49,29 +75,69 @@
    },
    "props": [
     {
-     "type": "letter",
+     "type": "sign",
      "pos": [
+      -2.4,
       0,
-      3.6,
+      -5.4
+     ],
+     "lines": [
+      "TALENT SHOW",
+      "3. SAM - DANCE"
+     ],
+     "lift": 3.4,
+     "w": 2.4,
+     "h": 1.4,
+     "bg": "#fff6dc",
+     "ink": "#1d1630",
+     "posts": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 4.6,
+     "pos": [
+      4.2,
+      7.4,
       1.6
      ],
-     "scale": 1.6
+     "text": "beep boop ROBOT",
+     "size": 34
     }
    ],
    "cards": [
     {
      "text": "TALENT SHOW",
-     "at": 0.2,
+     "at": 3.2,
      "dur": 1.6,
-     "sub": "SIGN UP TODAY!"
+     "sub": "SIGN UP TODAY!",
+     "y": 0.14
     }
    ],
-   "vo": 7.02,
-   "dur": 7.34
+   "cam": {
+    "from": [
+     0.6,
+     5,
+     11
+    ],
+    "look": [
+     0,
+     3.8,
+     -2.4
+    ],
+    "fov": 48,
+    "to": [
+     0.6,
+     4.8,
+     10
+    ]
+   },
+   "autoShots": false
   },
   {
    "set": "room",
-   "text": "But at home, with the door locked, Sam danced. Every night. Spins. Slides. The *moonwalk.* Nobody ever saw. Except his *shadow.*",
+   "text": "But at home, with the door locked, I danced. Every night. Spins. Slides. The *moonwalk.* Nobody ever saw. Except my *shadow.*",
    "actors": [
     {
      "char": "kid",
@@ -85,6 +151,13 @@
       "expr": "joy"
      },
      "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     },
      "spin": 1
     },
     {
@@ -92,14 +165,16 @@
      "pos": [
       0,
       0,
-      -5.2
+      -5.8
      ],
      "anim": "cheer",
      "face": {
-      "expr": "joy"
+      "expr": "smile"
      },
      "id": "shade",
-     "scale": 1.3
+     "scale": 1.3,
+     "flat": true,
+     "noFace": true
     }
    ],
    "setOpts": {
@@ -120,13 +195,11 @@
      "y": 0.5,
      "r": 160
     }
-   ],
-   "vo": 7.326,
-   "dur": 7.65
+   ]
   },
   {
    "set": "street",
-   "text": "Monday morning, Mrs. Lopez waved at Sam. Sam was too shy to wave back. But his shadow on the wall... *waved.*",
+   "text": "Monday morning, Mrs. Lopez waved at me. I was too shy to wave back. But my shadow on the sidewalk... *waved.*",
    "actors": [
     {
      "char": "kid",
@@ -140,20 +213,30 @@
      "face": {
       "expr": "shock"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "shadow",
      "pos": [
-      -0.6,
       0,
-      -1.4
+      0.15,
+      1.2999999999999998
      ],
      "anim": "wave",
      "face": {
       "expr": "smile"
      },
-     "id": "shade"
+     "id": "shade",
+     "flat": true,
+     "noFace": true,
+     "rx": -1.57
     },
     {
      "char": "mom",
@@ -201,9 +284,7 @@
      "val": "1",
      "slot": 0
     }
-   ],
-   "vo": 6.803,
-   "dur": 7.12
+   ]
   },
   {
    "set": "room",
@@ -220,21 +301,30 @@
      "face": {
       "expr": "shock"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "shadow",
      "pos": [
       -1.4,
       0,
-      -5.2
+      -5.8
      ],
      "anim": "point",
      "face": {
-      "expr": "happy"
+      "expr": "smile"
      },
      "id": "shade",
-     "scale": 1.2
+     "scale": 1.2,
+     "flat": true,
+     "noFace": true
     }
    ],
    "setOpts": {
@@ -276,22 +366,23 @@
   },
   {
    "set": "room",
-   "text": "And at lunch, it did the *worm* across the cafeteria wall. Everyone turned and stared at *Sam.*",
+   "text": "And at lunch, it did the *worm* across the cafeteria wall. Everyone turned and stared at *me.*",
    "actors": [
     {
      "char": "shadow",
      "pos": [
       -1.2,
       1.6,
-      -4.8
+      -5.8
      ],
      "anim": "fly",
      "face": {
-      "expr": "joy"
+      "expr": "smile"
      },
      "id": "shade",
      "scale": 1.2,
-     "spin": 1
+     "flat": true,
+     "noFace": true
     },
     {
      "char": "kid",
@@ -305,7 +396,14 @@
      "face": {
       "expr": "worried"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "npc",
@@ -392,13 +490,11 @@
      "val": "9",
      "slot": 0
     }
-   ],
-   "vo": 5.321,
-   "dur": 5.64
+   ]
   },
   {
    "set": "room",
-   "text": "Then Sam checked the sign-up sheet. At the very bottom, in wobbly shadow-gray letters, was his *name.*",
+   "text": "Then I checked the sign-up sheet. At the very bottom, in wobbly shadow-gray letters, was my *name.*",
    "actors": [],
    "setOpts": {
     "wall": "#bfe0ff",
@@ -469,13 +565,11 @@
      "val": "10",
      "slot": 0
     }
-   ],
-   "vo": 5.607,
-   "dur": 5.93
+   ]
   },
   {
    "set": "room",
-   "text": "Sam ran home and pulled the curtains. NO talent show! he yelled at the wall. The shadow just... *crossed* *its* *arms.*",
+   "text": "I ran home and pulled the curtains. NO talent show! I yelled at the wall. My shadow just... *crossed* *its* *arms.*",
    "actors": [
     {
      "char": "kid",
@@ -489,21 +583,30 @@
      "face": {
       "expr": "angry"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "shadow",
      "pos": [
       1.6,
       0,
-      -5.2
+      -5.8
      ],
      "anim": "idle",
      "face": {
-      "expr": "angry"
+      "expr": "smile"
      },
      "id": "shade",
-     "scale": 1.2
+     "scale": 1.2,
+     "flat": true,
+     "noFace": true
     }
    ],
    "setOpts": {
@@ -533,13 +636,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 6.563,
-   "dur": 6.88
+   ]
   },
   {
    "set": "room",
-   "text": "That night, Sam woke up. The lamp was off. But his shadow was still there. And then it *peeled* *off* *the* *wall.*",
+   "text": "That night, I woke up. The lamp was off. But my shadow was still there. And then it *peeled* *off* *the* *wall.*",
    "actors": [
     {
      "char": "shadow",
@@ -558,7 +659,9 @@
       -1.6
      ],
      "id": "shade",
-     "scale": 1.15
+     "scale": 1.15,
+     "flat": false,
+     "noFace": false
     },
     {
      "char": "kid",
@@ -572,7 +675,14 @@
      "face": {
       "expr": "scared"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     }
    ],
    "setOpts": {
@@ -603,13 +713,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 5.695,
-   "dur": 6.01
+   ]
   },
   {
    "set": "room",
-   "text": "Sam pulled the blanket over his head. Something tapped his shoulder. *Tap.* *Tap.*",
+   "text": "I pulled the blanket over my head. Something tapped my shoulder. *Tap.* *Tap.*",
    "actors": [
     {
      "char": "kid",
@@ -622,7 +730,14 @@
      "face": {
       "expr": "scared"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     }
    ],
    "setOpts": {
@@ -673,13 +788,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 4.133,
-   "dur": 4.45
+   ]
   },
   {
    "set": "room",
-   "text": "He peeked out. The shadow was holding a drawing. A stage. A spotlight. And two dancers. One kid... and one *shadow.*",
+   "text": "I peeked out. My shadow was holding a drawing. A stage. A spotlight. And two dancers. One kid... and one *shadow.*",
    "actors": [
     {
      "char": "shadow",
@@ -693,7 +806,9 @@
       "expr": "happy"
      },
      "id": "shade",
-     "scale": 1.1
+     "scale": 1.1,
+     "flat": false,
+     "noFace": false
     }
    ],
    "setOpts": {
@@ -762,13 +877,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 6.714,
-   "dur": 7.03
+   ]
   },
   {
    "set": "street",
-   "text": "The next day, Sam told Grandpa Gus everything. Gus didn't laugh. He nodded slowly, like he'd heard it *before.*",
+   "text": "The next day, I told Grandpa Gus everything. Gus didn't laugh. He nodded slowly, like he'd heard it *before.*",
    "actors": [
     {
      "char": "gus",
@@ -795,7 +908,14 @@
      "face": {
       "expr": "worried"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     }
    ],
    "setOpts": {
@@ -831,9 +951,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 6.472,
-   "dur": 6.79
+   ]
   },
   {
    "set": "street",
@@ -903,20 +1021,30 @@
      "face": {
       "expr": "sad"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "shadow",
      "pos": [
-      1.2,
       0,
-      -1.6
+      0.15,
+      0.9
      ],
-     "anim": "idle",
+     "anim": "sad",
      "face": {
-      "expr": "sad"
+      "expr": "smile"
      },
-     "id": "shade"
+     "id": "shade",
+     "flat": true,
+     "noFace": true,
+     "rx": -1.57
     }
    ],
    "setOpts": {
@@ -954,7 +1082,7 @@
   },
   {
    "set": "stage",
-   "text": "Friday. Three hundred people. Sam stood in the spotlight... and *froze.*",
+   "text": "Friday. Three hundred people. I stood in the spotlight... and *froze.*",
    "actors": [
     {
      "char": "kid",
@@ -967,7 +1095,14 @@
      "face": {
       "expr": "scared"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     }
    ],
    "setOpts": {
@@ -1012,13 +1147,11 @@
      "to": 0,
      "slot": 0
     }
-   ],
-   "vo": 3.856,
-   "dur": 4.18
+   ]
   },
   {
    "set": "stage",
-   "text": "Somebody coughed. Somebody giggled. Sam's legs were shaking so hard his shoes *squeaked.*",
+   "text": "Somebody coughed. Rex yelled, beep boop, *robot!* My legs were shaking so hard my shoes *squeaked.*",
    "actors": [
     {
      "char": "bully",
@@ -1031,6 +1164,9 @@
      "ry": 3.14,
      "face": {
       "expr": "smug"
+     },
+     "look": {
+      "tag": "REX"
      }
     }
    ],
@@ -1059,13 +1195,32 @@
      "at": 1.2,
      "pos": [
       0,
-      9,
+      7.6,
       4
      ],
-     "text": "hehehe",
+     "text": "beep boop ROBOT!",
      "size": 36
     }
    ],
+   "cam": {
+    "from": [
+     0.4,
+     6.2,
+     -3.4
+    ],
+    "look": [
+     0,
+     4.6,
+     5
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     6,
+     -3
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "APPLAUSE:",
@@ -1075,27 +1230,27 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 4.959,
-   "dur": 5.28
+   ]
   },
   {
    "set": "stage",
-   "text": "Then the spotlight flickered... and a GIANT shadow rose up on the curtain behind him. It *bowed.*",
+   "text": "Then the spotlight flickered... and a GIANT shadow rose up on the curtain behind me. It *bowed.*",
    "actors": [
     {
      "char": "shadow",
      "pos": [
       0,
       1.2,
-      -6
+      -10.1
      ],
      "anim": "wave",
      "face": {
       "expr": "joy"
      },
      "id": "shade",
-     "scale": 2.4
+     "scale": 2.4,
+     "flat": true,
+     "noFace": true
     },
     {
      "char": "kid",
@@ -1108,7 +1263,14 @@
      "face": {
       "expr": "shock"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     }
    ],
    "setOpts": {
@@ -1171,28 +1333,27 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 5.392,
-   "dur": 5.71
+   ]
   },
   {
    "set": "stage",
-   "text": "And then it started to *dance.* Spin. Slide. Moonwalk. Exactly like Sam did in his room. Sam took one breath... and *danced* *with* *it.*",
+   "text": "And then it started to *dance.* Spin. Slide. Moonwalk. Exactly like I did in my room. I took one breath... and *danced* *with* *it.*",
    "actors": [
     {
      "char": "shadow",
      "pos": [
       0,
       1.2,
-      -6
+      -10.1
      ],
-     "anim": "cheer",
+     "anim": "dance",
      "face": {
       "expr": "joy"
      },
      "id": "shade",
      "scale": 2.4,
-     "spin": 1
+     "flat": true,
+     "noFace": true
     },
     {
      "char": "kid",
@@ -1201,12 +1362,18 @@
       1.2,
       -3.6
      ],
-     "anim": "cheer",
+     "anim": "dance",
      "face": {
       "expr": "joy"
      },
      "id": "sam",
-     "spin": 1
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     }
    ],
    "setOpts": {
@@ -1251,13 +1418,11 @@
      "delay": 0.6,
      "slot": 0
     }
-   ],
-   "vo": 7.647,
-   "dur": 7.97
+   ]
   },
   {
    "set": "stage",
-   "text": "Perfect sync. Every move. The crowd jumped out of their seats. Even Rex was *clapping.*",
+   "text": "Perfect sync. Every move. The crowd jumped out of their seats. And Rex? Rex was *clapping.* Like a *broken* *robot.*",
    "actors": [
     {
      "char": "kid",
@@ -1270,7 +1435,30 @@
      "face": {
       "expr": "joy"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
+    },
+    {
+     "char": "bully",
+     "pos": [
+      1.6,
+      0,
+      4
+     ],
+     "anim": "cheer",
+     "ry": 3.14,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "tag": "REX"
+     }
     }
    ],
    "setOpts": {
@@ -1296,13 +1484,21 @@
     {
      "type": "confetti",
      "at": 0.4
-    },
-    {
-     "type": "burst",
-     "at": 1.6,
-     "color": "#7a4cff"
     }
    ],
+   "cam2": {
+    "from": [
+     1.2,
+     6.2,
+     -3.2
+    ],
+    "look": [
+     1.6,
+     4.8,
+     4
+    ],
+    "fov": 44
+   },
    "hud": [
     {
      "text": "APPLAUSE:",
@@ -1311,13 +1507,11 @@
      "val": "100%",
      "slot": 0
     }
-   ],
-   "vo": 5.028,
-   "dur": 5.35
+   ]
   },
   {
    "set": "stage",
-   "text": "First place. Sam held the trophy up high. And his shadow held up a shadow trophy right *beside* *it.*",
+   "text": "First place. I held the trophy up high. And my shadow held up a shadow trophy right *beside* *it.*",
    "actors": [
     {
      "char": "kid",
@@ -1330,21 +1524,30 @@
      "face": {
       "expr": "joy"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "shadow",
      "pos": [
       1.6,
       1.2,
-      -6.2
+      -10.1
      ],
      "anim": "cheer",
      "face": {
       "expr": "joy"
      },
      "id": "shade",
-     "scale": 1.4
+     "scale": 2,
+     "flat": true,
+     "noFace": true
     }
    ],
    "setOpts": {
@@ -1398,13 +1601,11 @@
      "ink": "#1d1630",
      "slot": 0
     }
-   ],
-   "vo": 5.764,
-   "dur": 6.08
+   ]
   },
   {
    "set": "street",
-   "text": "After that, Sam's shadow went back to normal. Copying him. Being a regular, boring *shadow.*",
+   "text": "After that, my shadow went back to normal. Copying me. Being a regular, boring *shadow.*",
    "actors": [
     {
      "char": "kid",
@@ -1417,20 +1618,30 @@
      "face": {
       "expr": "happy"
      },
-     "id": "sam"
+     "id": "sam",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "hat": "beanie",
+      "hatColor": "#ff7a1f",
+      "hatBand": "#ffcd1f"
+     }
     },
     {
      "char": "shadow",
      "pos": [
-      -0.6,
       0,
-      -1.4
+      0.15,
+      0.9
      ],
      "anim": "wave",
      "face": {
-      "expr": "happy"
+      "expr": "smile"
      },
-     "id": "shade"
+     "id": "shade",
+     "flat": true,
+     "noFace": true,
+     "rx": -1.57
     }
    ],
    "setOpts": {
@@ -1455,9 +1666,7 @@
      "val": "0",
      "slot": 0
     }
-   ],
-   "vo": 5.284,
-   "dur": 5.6
+   ]
   },
   {
    "set": "room",
@@ -1480,7 +1689,7 @@
      "pos": [
       -1.4,
       0,
-      -5.2
+      -5.8
      ],
      "anim": "talk",
      "face": {
@@ -1489,7 +1698,9 @@
      "scale": 1.2,
      "look": {
       "hairType": "buns"
-     }
+     },
+     "flat": true,
+     "noFace": true
     }
    ],
    "setOpts": {

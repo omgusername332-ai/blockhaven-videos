@@ -1,0 +1,2574 @@
+{
+ "title": "Every Lie Becomes a Goblin",
+ "mood": "funny",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.24,
+ "scenes": [
+  {
+   "set": "street",
+   "text": "In this world, every lie you tell turns into a little *goblin.* And it follows you. Forever. I have forty-*seven.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "anim": "walk",
+     "face": {
+      "expr": "smug"
+     },
+     "to": [
+      0,
+      0,
+      2.6
+     ],
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "time": "morning"
+   },
+   "crowd": {
+    "n": 14,
+    "area": [
+     -3.2,
+     3.2,
+     -3.6,
+     0.2
+    ],
+    "anim": "sneak",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false
+   },
+   "cam": {
+    "from": [
+     0.0,
+     5.14,
+     15.600000000000001
+    ],
+    "look": [
+     0,
+     2.8,
+     0
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.62,
+     13.520000000000001
+    ]
+   },
+   "sfx": [
+    [
+     5.6,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0
+    }
+   ],
+   "vo": 5.268,
+   "dur": 5.59
+  },
+  {
+   "set": "room",
+   "text": "Say you're five minutes away while you're still in bed? *Goblin.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.75,
+      0.4
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": null,
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.2,
+      0,
+      1.6
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "laugh"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#22b8a8",
+    "bedX": 0
+   },
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.02,
+     "pos": [
+      0,
+      3.6,
+      -1.4
+     ],
+     "text": "5 mins away!",
+     "size": 32
+    },
+    {
+     "type": "burst",
+     "at": 0.7,
+     "x": 0.75,
+     "y": 0.7
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8600000000000001,
+     7.2,
+     12.06
+    ],
+    "look": [
+     0.6,
+     2,
+     -1.2
+    ],
+    "fov": 50,
+    "to": [
+     0.8600000000000001,
+     6.9399999999999995,
+     11.02
+    ]
+   },
+   "sfx": [
+    [
+     3.0,
+     "pop",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.808,
+   "dur": 3.13
+  },
+  {
+   "set": "room",
+   "text": "Tell your teacher the dog ate your homework? *Goblin.* Plus now the dog's mad at you.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.2,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "worried"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      0.2,
+      0,
+      2.4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "evil"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffe7a8",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "HOMEWORK DUE"
+   },
+   "props": [
+    {
+     "type": "dog",
+     "pos": [
+      3.2,
+      0,
+      2
+     ],
+     "rot": [
+      0,
+      -2.4,
+      0
+     ],
+     "color": "#8a6a4a",
+     "s": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 4.0,
+     "pos": [
+      3.2,
+      3.4,
+      2
+     ],
+     "text": "GRRR.",
+     "size": 32
+    }
+   ],
+   "cam": {
+    "from": [
+     0.8,
+     4.82,
+     14.06
+    ],
+    "look": [
+     0.8,
+     3,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.8,
+     4.5600000000000005,
+     12.76
+    ]
+   },
+   "sfx": [
+    [
+     1.9,
+     "pop",
+     0.8
+    ],
+    [
+     4.0,
+     "boom",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.948,
+   "dur": 4.27
+  },
+  {
+   "set": "street",
+   "text": "Say I'm fine when you're not fine? That one's the biggest goblin. And he never *talks.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.8,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.4,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "blank"
+     },
+     "scale": 0.75,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f",
+      "tag": "I'M FINE"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "time": "dusk"
+   },
+   "cam": {
+    "from": [
+     0.3,
+     4.760000000000001,
+     14.120000000000001
+    ],
+    "look": [
+     0.3,
+     3.2,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.3,
+     4.5,
+     12.82
+    ]
+   },
+   "sfx": [
+    [
+     3.6,
+     "boom",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.835,
+   "dur": 4.16
+  },
+  {
+   "set": "street",
+   "text": "I'm Max. And my goblins have names. That's Gary. He's from when I said I could do a *backflip.* I can't.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": 0.4,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.2,
+      0,
+      1.4
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "laugh"
+     },
+     "scale": 0.45,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f",
+      "tag": "GARY"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "crowd": {
+    "n": 8,
+    "area": [
+     -4,
+     4,
+     -3.4,
+     -1.2
+    ],
+    "anim": "idle",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false
+   },
+   "cam": {
+    "from": [
+     0.0,
+     4.5600000000000005,
+     13.340000000000002
+    ],
+    "look": [
+     0,
+     3,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.3,
+     12.040000000000001
+    ]
+   },
+   "sfx": [
+    [
+     5.4,
+     "scratch",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0
+    }
+   ],
+   "vo": 4.875,
+   "dur": 5.2
+  },
+  {
+   "set": "room",
+   "text": "I don't lie to be mean. I lie so people *like* me. And it works. Kind of. Until you count the *goblins.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      0.2
+     ],
+     "anim": "laugh",
+     "ry": 0.6,
+     "face": {
+      "expr": "laughcry"
+     },
+     "look": {
+      "shirt": "#ff5fa2"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "anim": "cheer",
+     "ry": -0.6,
+     "face": {
+      "expr": "star"
+     },
+     "look": {
+      "shirt": "#3a8bff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffe7a8",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "VOTE!"
+   },
+   "crowd": {
+    "n": 12,
+    "area": [
+     -5,
+     5,
+     -4.6,
+     -2.4
+    ],
+    "anim": "dance",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false
+   },
+   "cam": {
+    "from": [
+     0.0,
+     5.02,
+     14.3
+    ],
+    "look": [
+     0,
+     3.2,
+     0
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     4.760000000000001,
+     13.0
+    ]
+   },
+   "sfx": [
+    [
+     5.2,
+     "sad",
+     0.45
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.88,
+   "dur": 5.2
+  },
+  {
+   "set": "room",
+   "text": "Then there's Stella. Class president. *Zero* goblins. Teachers love her. Her backpack is... *suspiciously* *large.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -0.4,
+      0,
+      0.6
+     ],
+     "anim": "wave",
+     "ry": 0.35,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "stella",
+     "scale": 0.86,
+     "look": {
+      "hairType": "long",
+      "hair": "#24182e",
+      "shirt": "#ffffff",
+      "stripe": "#ff5fa2",
+      "pants": "#ff5fa2",
+      "tag": "PRESIDENT"
+     }
+    },
+    {
+     "char": "teacher",
+     "pos": [
+      2.4,
+      0,
+      -0.4
+     ],
+     "anim": "cheer",
+     "ry": -0.5,
+     "face": {
+      "expr": "love"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.6,
+      0,
+      1.6
+     ],
+     "anim": "idle",
+     "ry": -0.7,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffe7a8",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "STELLA FOR PRESIDENT"
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -0.4,
+      2.534,
+      -0.35
+     ],
+     "w": 2.7520000000000002,
+     "h": 3.268,
+     "d": 1.204,
+     "color": "#ff5fa2",
+     "rot": [
+      0,
+      0.35,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 1.4,
+     "on": "stella",
+     "r": 140
+    },
+    {
+     "type": "zoom",
+     "at": 6.2,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.4,
+     4.760000000000001,
+     14.3
+    ],
+    "look": [
+     0.4,
+     3.2,
+     0
+    ],
+    "fov": 50,
+    "to": [
+     0.4,
+     4.5,
+     13.0
+    ]
+   },
+   "sfx": [
+    [
+     6.4,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "STELLA'S GOBLINS:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "0",
+     "pos": "top2"
+    }
+   ],
+   "vo": 5.346,
+   "dur": 5.67
+  },
+  {
+   "set": "room",
+   "text": "And this year, I ran against her. For president. Debate on *Friday.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      1.2
+     ],
+     "anim": "point",
+     "ry": -0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffe7a8",
+    "furniture": [
+     "lockers",
+     "clock",
+     "banner"
+    ],
+    "bannerText": "VOTE!"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.4,
+      0,
+      0.6
+     ],
+     "lines": [
+      "ELECTION",
+      "MAX vs STELLA",
+      "FRIDAY"
+     ],
+     "lift": 1.6,
+     "w": 3,
+     "h": 2.2,
+     "bg": "#fff6dc",
+     "ink": "#1d1630"
+    }
+   ],
+   "crowd": {
+    "n": 6,
+    "area": [
+     0,
+     5,
+     -3.6,
+     -1.6
+    ],
+    "anim": "cheer",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false
+   },
+   "cam": {
+    "from": [
+     0.2,
+     4.3,
+     12.76
+    ],
+    "look": [
+     0.2,
+     3,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     4.04,
+     11.46
+    ]
+   },
+   "sfx": [
+    [
+     3.4,
+     "ding",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "47",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.405,
+   "dur": 3.72
+  },
+  {
+   "set": "street",
+   "text": "So I campaigned. I promised free pizza Fridays. *Goblin.* A pool on the roof. *Goblin.* I said Stella was secretly a robot. Big *goblin.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "evil"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.6,
+      0,
+      2
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "laugh"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -1.4,
+      0,
+      2.6
+     ],
+     "anim": "dance",
+     "face": {
+      "expr": "evil"
+     },
+     "scale": 0.38,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "anim": "sneak",
+     "face": {
+      "expr": "evil"
+     },
+     "scale": 0.6,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -2.6,
+      0,
+      -1
+     ],
+     "lines": [
+      "FREE PIZZA",
+      "FRIDAYS!"
+     ],
+     "lift": 1.8,
+     "w": 2.4,
+     "h": 1.4,
+     "bg": "#ffcd1f"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.82,
+     14.120000000000001
+    ],
+    "look": [
+     0,
+     3,
+     0.6
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     4.5600000000000005,
+     12.82
+    ]
+   },
+   "sfx": [
+    [
+     2.2,
+     "pop",
+     0.7
+    ],
+    [
+     4.4,
+     "pop",
+     0.7
+    ],
+    [
+     7.4,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "{n}",
+     "from": 47,
+     "to": 50,
+     "delay": 1.2,
+     "dur": 6,
+     "slot": 0
+    }
+   ],
+   "vo": 7.022,
+   "dur": 7.34
+  },
+  {
+   "set": "room",
+   "text": "By Thursday, I couldn't fit through the door. Fifty goblins. Mom had to pass me dinner through the *window.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anim": "sad",
+     "ry": 0.2,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      2.8,
+      0,
+      1.4
+     ],
+     "anim": "hold",
+     "ry": -0.7,
+     "face": {
+      "expr": "worried"
+     },
+     "hold": {
+      "type": "sandwich",
+      "scale": 0.5,
+      "off": [
+       0,
+       -2.1,
+       0.5
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#22b8a8"
+   },
+   "crowd": {
+    "n": 18,
+    "area": [
+     -6,
+     6,
+     -4.6,
+     3
+    ],
+    "anim": "sneak",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false
+   },
+   "cam": {
+    "from": [
+     0.4,
+     7.02,
+     15.600000000000001
+    ],
+    "look": [
+     0.4,
+     2.6,
+     0
+    ],
+    "fov": 52,
+    "to": [
+     0.4,
+     6.5,
+     14.3
+    ]
+   },
+   "sfx": [
+    [
+     5.2,
+     "sad",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "50",
+     "slot": 0
+    }
+   ],
+   "vo": 4.657,
+   "dur": 4.98
+  },
+  {
+   "set": "room",
+   "text": "My little sister June looked at me. Just say the true thing. Even if it's boring. She has zero goblins. She's *six.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.2,
+      0,
+      1.2
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "neutral"
+     },
+     "scale": 0.7,
+     "look": {
+      "hairType": "buns",
+      "shirt": "#ffcd1f"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      0.8
+     ],
+     "anim": "sit",
+     "ry": -0.5,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "furniture": [
+     "bed",
+     "lamp",
+     "poster",
+     "rug",
+     "shelf"
+    ],
+    "blanket": "#22b8a8",
+    "time": "dusk"
+   },
+   "crowd": {
+    "n": 6,
+    "area": [
+     -5,
+     5,
+     -4.6,
+     -3
+    ],
+    "anim": "idle",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.8,
+     "pos": [
+      -1.2,
+      2.6,
+      1.2
+     ],
+     "r": 90
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.16,
+     12.24
+    ],
+    "look": [
+     0,
+     2.6,
+     0.8
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     3.9000000000000004,
+     10.940000000000001
+    ]
+   },
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "My little sister June looked at me."
+    ],
+    [
+     "af_sky",
+     "Just say the true thing. Even if it's boring."
+    ],
+    [
+     null,
+     "She has zero goblins. She's *six.*"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "50",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.754,
+   "dur": 6.07
+  },
+  {
+   "set": "stage",
+   "text": "Debate night. Stella went first. Perfect answers. Perfect hair. Not one goblin.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -2.2,
+      1.2,
+      -4.2
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "stella",
+     "scale": 0.86,
+     "look": {
+      "hairType": "long",
+      "hair": "#24182e",
+      "shirt": "#ffffff",
+      "stripe": "#ff5fa2",
+      "pants": "#ff5fa2",
+      "tag": "PRESIDENT"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.4,
+      1.2,
+      -4.4
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "CLASS DEBATE",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -2.2,
+      3.5659999999999994,
+      -5.15
+     ],
+     "w": 2.7520000000000002,
+     "h": 3.268,
+     "d": 1.204,
+     "color": "#ff5fa2",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -11,
+     11,
+     8.5,
+     12.5
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "joy"
+    ]
+   },
+   "cam": {
+    "from": [
+     0.0,
+     11.0,
+     19.0
+    ],
+    "look": [
+     0,
+     3,
+     -4
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     9.6,
+     16.6
+    ]
+   },
+   "sfx": [
+    [
+     4.8,
+     "ding",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "50",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.218,
+   "dur": 4.54
+  },
+  {
+   "set": "stage",
+   "text": "Then it was my turn. Fifty goblins behind me. I opened my mouth to promise free pizza. And instead I said... the *true* thing.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -3.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "worried"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "CLASS DEBATE",
+    "seats": false
+   },
+   "crowd": {
+    "n": 20,
+    "area": [
+     -6,
+     6,
+     -9,
+     -5.2
+    ],
+    "anim": "sneak",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false,
+    "y": 1.2
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.6,
+     6.0
+    ],
+    "look": [
+     0,
+     3.6,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     4.4,
+     4.800000000000001
+    ]
+   },
+   "sfx": [
+    [
+     7.4,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "50",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 6.057,
+   "dur": 6.38
+  },
+  {
+   "set": "stage",
+   "text": "I can't do a backflip. *Pop.* There's no pool. *Pop.* Stella's not a robot. *Pop.* And I'm not fine. I lied because I thought nobody would like the *real* me.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -3.6
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.6,
+      1.2,
+      -3
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "shock"
+     },
+     "scale": 0.45,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f",
+      "tag": "GARY"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "banner": "CLASS DEBATE",
+    "seats": false
+   },
+   "crowd": {
+    "n": 12,
+    "area": [
+     -6,
+     6,
+     -9,
+     -5.2
+    ],
+    "anim": "shock",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false,
+    "y": 1.2
+   },
+   "fx": [
+    {
+     "type": "burst",
+     "at": 1.4,
+     "x": 0.8,
+     "y": 0.78
+    },
+    {
+     "type": "confetti",
+     "at": 3.0,
+     "dur": 2
+    },
+    {
+     "type": "confetti",
+     "at": 7.0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.8,
+     8.6
+    ],
+    "look": [
+     0,
+     3.6,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     4.6,
+     7.4
+    ]
+   },
+   "sfx": [
+    [
+     1.4,
+     "pop",
+     0.9
+    ],
+    [
+     3.0,
+     "pop",
+     0.9
+    ],
+    [
+     4.6,
+     "pop",
+     0.9
+    ],
+    [
+     7.0,
+     "pop",
+     0.9
+    ],
+    [
+     7.3,
+     "pop",
+     0.9
+    ],
+    [
+     7.6,
+     "pop",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "{n}",
+     "from": 50,
+     "to": 1,
+     "delay": 0.8,
+     "dur": 9,
+     "slot": 0
+    }
+   ],
+   "vo": 7.189,
+   "dur": 7.51
+  },
+  {
+   "set": "stage",
+   "text": "Every goblin popped. Into *confetti.* And the gym was quiet. Then someone started clapping. Then *everyone.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      1.2,
+      -3.6
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "max",
+     "animAt": [
+      [
+       3.4,
+       "cheer",
+       {
+        "expr": "joy"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "CLASS DEBATE",
+    "seats": false
+   },
+   "crowd": {
+    "n": 16,
+    "area": [
+     -11,
+     11,
+     8.5,
+     12.5
+    ],
+    "anim": "idle",
+    "layout": "rows",
+    "ry": 3.14,
+    "exprs": [
+     "joy"
+    ],
+    "anims": [
+     "idle",
+     "cheer",
+     "cheer"
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     11.0,
+     19.0
+    ],
+    "look": [
+     0,
+     3,
+     -4
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     6.0,
+     9.0
+    ]
+   },
+   "sfx": [
+    [
+     3.2,
+     "cheer",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "0",
+     "slot": 0
+    }
+   ],
+   "vo": 5.057,
+   "dur": 5.38
+  },
+  {
+   "set": "stage",
+   "text": "Stella stood up. Well, I have never told a single lie. And her backpack... *unzipped.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -0.6,
+      1.2,
+      -4.2
+     ],
+     "anim": "talk",
+     "face": {
+      "expr": "smug"
+     },
+     "id": "stella",
+     "scale": 0.86,
+     "look": {
+      "hairType": "long",
+      "hair": "#24182e",
+      "shirt": "#ffffff",
+      "stripe": "#ff5fa2",
+      "pants": "#ff5fa2",
+      "tag": "PRESIDENT"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.8,
+      1.2,
+      -4
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "CLASS DEBATE",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -0.6,
+      3.5659999999999994,
+      -5.15
+     ],
+     "w": 2.7520000000000002,
+     "h": 3.268,
+     "d": 1.204,
+     "color": "#ff5fa2",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "show": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.6,
+      2.2,
+      -5.4
+     ],
+     "w": 2.4,
+     "h": 0.6,
+     "d": 1.6,
+     "color": "#ff5fa2",
+     "show": [
+      0.8,
+      1.01
+     ],
+     "rot": [
+      0.6,
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 6.8,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.6,
+     7.4
+    ],
+    "look": [
+     0.6,
+     3.6,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     0.6,
+     4.4,
+     6.4
+    ]
+   },
+   "sfx": [
+    [
+     7.0,
+     "scratch",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Stella stood up."
+    ],
+    [
+     "af_nicole",
+     "Well, I have never told a single lie."
+    ],
+    [
+     null,
+     "And her backpack... *unzipped.*"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.694,
+   "dur": 5.01
+  },
+  {
+   "set": "stage",
+   "text": "Nine *hundred* goblins. She'd been stuffing them in there since *first* *grade.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -0.6,
+      1.2,
+      -4.2
+     ],
+     "anim": "scared",
+     "face": {
+      "expr": "shock"
+     },
+     "id": "stella",
+     "scale": 0.86,
+     "look": {
+      "hairType": "long",
+      "hair": "#24182e",
+      "shirt": "#ffffff",
+      "stripe": "#ff5fa2",
+      "pants": "#ff5fa2",
+      "tag": "PRESIDENT"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "CLASS DEBATE",
+    "seats": false
+   },
+   "crowd": {
+    "n": 30,
+    "area": [
+     -8,
+     8,
+     -8,
+     -2.4
+    ],
+    "anim": "run",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false,
+    "y": 1.2
+   },
+   "cam": {
+    "from": [
+     0.0,
+     7.0,
+     12.0
+    ],
+    "look": [
+     0,
+     3,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     6.4,
+     10.6
+    ]
+   },
+   "shake": 1.0,
+   "sfx": [
+    [
+     0.2,
+     "boom",
+     1
+    ],
+    [
+     0.8,
+     "gasp",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "STELLA'S GOBLINS:",
+     "at": 0,
+     "bg": "#ff5fa2",
+     "val": "{n}",
+     "from": 0,
+     "to": 900,
+     "delay": 0.2,
+     "dur": 2.6,
+     "pos": "top2"
+    }
+   ],
+   "vo": 3.23,
+   "dur": 3.55
+  },
+  {
+   "set": "stage",
+   "text": "Stella's face? *Priceless.* She went full goblin *mode.* I won by four hundred votes.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.8,
+      1.2,
+      -4.2
+     ],
+     "anim": "cry",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "stella",
+     "scale": 0.86,
+     "look": {
+      "hairType": "long",
+      "hair": "#24182e",
+      "shirt": "#ffffff",
+      "stripe": "#ff5fa2",
+      "pants": "#ff5fa2",
+      "tag": "PRESIDENT"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      1.2,
+      -4
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "max",
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    }
+   ],
+   "setOpts": {
+    "banner": "NEW PRESIDENT: MAX",
+    "seats": false
+   },
+   "props": [
+    {
+     "type": "trophy",
+     "pos": [
+      3.0,
+      1.2,
+      -4.4
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 16,
+    "area": [
+     -8,
+     -2.6,
+     -8,
+     -2.4
+    ],
+    "anim": "dance",
+    "char": "npc",
+    "scale": 0.38,
+    "look": {
+     "skin": "#7ac74f",
+     "shirt": "#6b4a2a",
+     "stripe": "#6b4a2a",
+     "sleeve": "#6b4a2a",
+     "pants": "#4a3a22",
+     "shoes": "#4a3a22",
+     "hairType": "bald",
+     "hair": "#7ac74f"
+    },
+    "exprs": [
+     "evil",
+     "smug",
+     "laugh"
+    ],
+    "gap": 0.9,
+    "clear": false,
+    "y": 1.2
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 3.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     5.0,
+     9.6
+    ],
+    "look": [
+     0,
+     3.4,
+     -4
+    ],
+    "fov": 50,
+    "to": [
+     0.0,
+     4.8,
+     8.6
+    ]
+   },
+   "sfx": [
+    [
+     2.0,
+     "boom",
+     0.8
+    ],
+    [
+     3.4,
+     "bong",
+     0.7
+    ],
+    [
+     3.8,
+     "cheer",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "0",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.134,
+   "dur": 4.45
+  },
+  {
+   "set": "street",
+   "text": "And I made one promise. I said, I will *never* lie again. And then... *Gary* came back.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.8,
+      0,
+      1
+     ],
+     "anim": "talk",
+     "ry": 0.3,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "max",
+     "animAt": [
+      [
+       4.4,
+       "shock",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "messy",
+      "hair": "#e8b030",
+      "shirt": "#22b8a8",
+      "stripe": "#ffffff",
+      "pants": "#3a2a20",
+      "hat": "beanie",
+      "hatColor": "#e0483c",
+      "hatBand": "#ffffff"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      1.4,
+      0,
+      1.6
+     ],
+     "anim": "wave",
+     "face": {
+      "expr": "evil"
+     },
+     "scale": 0.45,
+     "look": {
+      "skin": "#7ac74f",
+      "shirt": "#6b4a2a",
+      "stripe": "#6b4a2a",
+      "sleeve": "#6b4a2a",
+      "pants": "#4a3a22",
+      "shoes": "#4a3a22",
+      "hairType": "bald",
+      "hair": "#7ac74f",
+      "tag": "GARY"
+     },
+     "keep": true,
+     "show": [
+      0.6,
+      1.01
+     ]
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "ARCADE",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "CAFE"
+    ],
+    "time": "sunset"
+   },
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 4.3,
+     "dur": 0.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.3,
+     4.5600000000000005,
+     12.76
+    ],
+    "look": [
+     0.3,
+     3,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.3,
+     4.3,
+     11.46
+    ]
+   },
+   "sfx": [
+    [
+     4.4,
+     "pop",
+     0.9
+    ],
+    [
+     4.8,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "MY GOBLINS:",
+     "at": 0,
+     "bg": "#3a8a2a",
+     "val": "1",
+     "slot": 0
+    }
+   ],
+   "vo": 4.129,
+   "dur": 4.45
+  }
+ ]
+}

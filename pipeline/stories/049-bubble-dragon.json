@@ -469,7 +469,7 @@
     {
      "char": "kid",
      "pos": [
-      2,
+      1.6,
       0,
       1.2
      ],
@@ -502,7 +502,7 @@
     {
      "type": "dragon",
      "pos": [
-      2.95,
+      2.55,
       3.75,
       1.3
      ],
@@ -519,16 +519,16 @@
     {
      "type": "dragon",
      "pos": [
-      -3.6,
+      -0.4,
       0,
-      -2.6
+      -3
      ],
      "rot": [
       0,
-      -0.2,
+      -1.3,
       0
      ],
-     "s": 1.3,
+     "s": 1.1,
      "color": "#d8281e",
      "belly": "#ffb03a",
      "wing": "#8a1a14"
@@ -607,7 +607,7 @@
     {
      "char": "kid",
      "pos": [
-      2.2,
+      2.4,
       0,
       1.6
      ],
@@ -634,7 +634,7 @@
     {
      "type": "sign",
      "pos": [
-      -0.4,
+      -0.2,
       0,
       1.2
      ],
@@ -653,7 +653,7 @@
     {
      "type": "dragon",
      "pos": [
-      3.1500000000000004,
+      3.3499999999999996,
       3.75,
       1.7000000000000002
      ],
@@ -666,22 +666,31 @@
      "color": "#3ecf6e",
      "belly": "#fff3a0",
      "fly": true
+    },
+    {
+     "type": "fire",
+     "pos": [
+      1.4,
+      6.2,
+      -6
+     ],
+     "s": 0.6
     }
    ],
    "cam": {
     "from": [
-     0.8,
+     0.6,
      4.24,
      12.700000000000001
     ],
     "look": [
-     0.8,
+     0.6,
      3.2,
      1
     ],
     "fov": 48,
     "to": [
-     0.8,
+     0.6,
      3.9799999999999995,
      11.4
     ]
@@ -755,23 +764,40 @@
      ],
      "text": "SMALLEST",
      "text2": "FLAME"
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      2.75,
+      3.75,
+      1.3
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
     }
    ],
    "cam": {
     "from": [
      1.1800000000000002,
-     4.4,
+     5.34,
      16.5
     ],
     "look": [
      0.4,
-     7,
+     8.2,
      -3
     ],
     "fov": 50,
     "to": [
      1.1800000000000002,
-     4.4,
+     5.34,
      15.2
     ]
    },
@@ -894,19 +920,19 @@
    "cam": {
     "from": [
      0.2,
-     3.96,
-     10.1
+     4.5,
+     11.4
     ],
     "look": [
      0.2,
-     2.4,
+     3.2,
      1
     ],
     "fov": 48,
     "to": [
      0.2,
-     3.7,
-     9.06
+     4.24,
+     10.620000000000001
     ]
    },
    "sfx": [
@@ -1012,25 +1038,31 @@
     {
      "type": "hearts",
      "at": 2.4,
-     "dur": 2
+     "dur": 2,
+     "pos": [
+      -0.4,
+      2.6,
+      1.3
+     ],
+     "r": 40
     }
    ],
    "cam": {
     "from": [
      0.2,
-     3.5,
-     8.8
+     4.04,
+     10.620000000000001
     ],
     "look": [
      0.2,
-     2.2,
+     3,
      1
     ],
     "fov": 46,
     "to": [
      0.2,
-     3.24,
-     8.02
+     3.7800000000000002,
+     9.84
     ]
    },
    "sfx": [
@@ -1064,7 +1096,7 @@
   },
   {
    "set": "room",
-   "text": "So I tucked him back in my scarf and said, just stay in there. Okay? He didn't sneeze for *three* *days.*",
+   "text": "So I tucked him back in my scarf and said, just stay in there. Okay? He didn't sneeze. Not once. Not even at *dinner.*",
    "actors": [
     {
      "char": "kid",
@@ -1127,10 +1159,6 @@
    ],
    "fx": [
     {
-     "type": "rain",
-     "at": 0
-    },
-    {
      "type": "tint",
      "at": 0,
      "color": "rgba(40,60,140,.5)"
@@ -1172,17 +1200,16 @@
      "carry": true
     },
     {
-     "text": "DAY",
+     "text": "FESTIVAL IN:",
      "at": 0,
-     "bg": "#7a4cff",
-     "val": "9",
+     "bg": "#e0283a",
+     "val": "1 DAY",
      "pos": "top2",
-     "slot": 1,
-     "carry": true
+     "slot": 1
     }
    ],
-   "vo": 4.619,
-   "dur": 4.94
+   "vo": 5.339,
+   "dur": 5.66
   },
   {
    "set": "room",
@@ -1315,10 +1342,10 @@
      "carry": true
     },
     {
-     "text": "DAY",
+     "text": "FESTIVAL IN:",
      "at": 0,
-     "bg": "#7a4cff",
-     "val": "9",
+     "bg": "#e0283a",
+     "val": "1 DAY",
      "pos": "top2",
      "slot": 1,
      "carry": true
@@ -1350,6 +1377,28 @@
       "shirt": "#e0283a",
       "stripe": "#1d1630",
       "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      4.2,
+      0,
+      2.6
+     ],
+     "anim": "scared",
+     "ry": -0.4,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
      }
     }
    ],
@@ -1406,6 +1455,32 @@
      ],
      "s": 1.2,
      "r": 1.6
+    },
+    {
+     "type": "fire",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "s": 1.4
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      5.15,
+      3.75,
+      2.7
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
     }
    ],
    "crowd": {
@@ -1413,10 +1488,10 @@
     "area": [
      -10,
      10,
-     6.5,
+     7,
      10
     ],
-    "anim": "cheer",
+    "anim": "idle",
     "ry": 3.14,
     "exprs": [
      "joy"
@@ -1580,10 +1655,10 @@
     "area": [
      -10,
      10,
-     6.5,
+     7,
      10
     ],
-    "anim": "scared",
+    "anim": "idle",
     "ry": 3.14,
     "exprs": [
      "scared",
@@ -1654,7 +1729,7 @@
       0,
       1
      ],
-     "anim": "fly",
+     "anim": "hold",
      "face": {
       "expr": "angry"
      },
@@ -1674,8 +1749,8 @@
       "belly": "#fff3a0",
       "off": [
        0,
-       -2.4,
-       0.8
+       -2.1,
+       0.9
       ],
       "rot": [
        0,
@@ -1717,8 +1792,12 @@
     {
      "type": "sparkle",
      "at": 0.75,
-     "on": "theo",
-     "r": 120
+     "pos": [
+      0,
+      3.0,
+      1.9
+     ],
+     "r": 90
     }
    ],
    "cam": {
@@ -1768,7 +1847,7 @@
     {
      "char": "bully",
      "pos": [
-      -1.4,
+      -0.9,
       0,
       0.6
      ],
@@ -1789,7 +1868,7 @@
     {
      "char": "kid",
      "pos": [
-      1.4,
+      1.1,
       0,
       1
      ],
@@ -1857,7 +1936,11 @@
     {
      "type": "bubble",
      "at": 1.02,
-     "on": "brock",
+     "pos": [
+      -0.9,
+      7.6,
+      0.6
+     ],
      "text": "Bubble it? LOL",
      "size": 32
     }
@@ -1865,19 +1948,19 @@
    "cam": {
     "from": [
      0.0,
-     4.58,
-     12.76
+     4.9799999999999995,
+     13.54
     ],
     "look": [
      0,
-     3.8,
+     4.2,
      0.8
     ],
     "fov": 46,
     "to": [
      0.0,
-     4.32,
-     11.46
+     4.72,
+     12.24
     ]
    },
    "sfx": [
@@ -1923,12 +2006,12 @@
     {
      "char": "kid",
      "pos": [
+      0.6,
       0,
-      0,
-      3
+      0.4
      ],
      "anim": "hold",
-     "ry": 3.14,
+     "ry": 0.25,
      "face": {
       "expr": "shock"
      },
@@ -1954,7 +2037,7 @@
       ],
       "rot": [
        0,
-       1.57,
+       -1.57,
        0
       ]
      }
@@ -1980,11 +2063,11 @@
     {
      "type": "bubbles",
      "pos": [
-      0,
-      3,
-      -1
+      0.8,
+      2.4,
+      1.6
      ],
-     "r": 4,
+     "r": 3,
      "h": 8,
      "n": 120,
      "speed": 0.5,
@@ -2047,20 +2130,20 @@
    ],
    "cam": {
     "from": [
-     7.0,
+     0.6,
      4.6,
-     7.0
+     13.0
     ],
     "look": [
-     0,
-     4,
+     0.6,
+     4.4,
      -2
     ],
     "fov": 52,
     "to": [
-     6.4,
+     0.6,
      4.6,
-     6.4
+     11.4
     ]
    },
    "sfx": [
@@ -2107,7 +2190,7 @@
   },
   {
    "set": "street",
-   "text": "The fire went out. The bakery was saved. The baker cried into a *croissant.*",
+   "text": "The fire went out. The bakery was saved. The baker cried into a *sandwich.*",
    "actors": [
     {
      "char": "dad",
@@ -2172,26 +2255,26 @@
      "type": "bubble",
      "at": 1.4,
      "on": "dad",
-     "text": "MY CROISSANTS!!",
+     "text": "MY BAKERY!!",
      "size": 32
     }
    ],
    "cam": {
     "from": [
      0.0,
-     4.5200000000000005,
-     11.520000000000001
+     4.659999999999999,
+     12.82
     ],
     "look": [
      0,
-     4,
+     4.4,
      0.6
     ],
     "fov": 44,
     "to": [
      0.0,
-     4.26,
-     10.22
+     4.4,
+     11.520000000000001
     ]
    },
    "sfx": [
@@ -2213,7 +2296,7 @@
      "carry": true
     }
    ],
-   "vo": 3.528,
+   "vo": 3.526,
    "dur": 3.85
   },
   {
@@ -2239,6 +2322,28 @@
       "shirt": "#e0283a",
       "stripe": "#1d1630",
       "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      1.6
+     ],
+     "anim": "laugh",
+     "ry": 0.5,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a3a24",
+      "shirt": "#7a4cff",
+      "stripe": "#ffcd1f",
+      "pants": "#2f3a5a",
+      "scarf": "#ff7a1f"
      }
     }
    ],
@@ -2287,6 +2392,23 @@
      "h": 6,
      "n": 70,
      "speed": 0.45
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      -1.6500000000000001,
+      3.75,
+      1.7000000000000002
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
     }
    ],
    "fx": [
@@ -2343,7 +2465,122 @@
   },
   {
    "set": "street",
-   "text": "Brock's face? *Priceless.* Nugget got a firefighter badge. Inferno? He works at the marshmallow stand now.",
+   "text": "And this year's smallest flame on the big screen? *Inferno.* Clown horn. Brock's face? *Priceless.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0.4,
+      0,
+      1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "brock",
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0283a",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    }
+   ],
+   "setOpts": {
+    "theme": "festival",
+    "time": "dusk",
+    "ambient": false,
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ]
+   },
+   "props": [
+    {
+     "type": "billboard",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "text": "SMALLEST",
+     "text2": "INFERNO"
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      -1.2500000000000002,
+      3.75,
+      0.5
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 0.3,
+     "color": "#3ecf6e",
+     "belly": "#fff3a0",
+     "fly": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     6.0,
+     13.0
+    ],
+    "look": [
+     0.2,
+     6.4,
+     -3
+    ],
+    "fov": 50,
+    "to": [
+     0.2,
+     5.0,
+     10.0
+    ]
+   },
+   "sfx": [
+    [
+     2.6,
+     "sad",
+     0.7
+    ],
+    [
+     4.6,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "LIVE:",
+     "at": 0,
+     "bg": "#e0283a",
+     "val": "FIRE FESTIVAL",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 4.849,
+   "dur": 5.17
+  },
+  {
+   "set": "street",
+   "text": "Nugget got a firefighter badge. Inferno? He works at the marshmallow stand now.",
    "actors": [
     {
      "char": "kid",
@@ -2364,27 +2601,6 @@
       "stripe": "#ffcd1f",
       "pants": "#2f3a5a",
       "scarf": "#ff7a1f"
-     }
-    },
-    {
-     "char": "bully",
-     "pos": [
-      1.6,
-      0,
-      1.4
-     ],
-     "anim": "sad",
-     "ry": -0.4,
-     "face": {
-      "expr": "cry"
-     },
-     "id": "brock",
-     "look": {
-      "hairType": "spiky",
-      "hair": "#1f1a1a",
-      "shirt": "#e0283a",
-      "stripe": "#1d1630",
-      "pants": "#1d1630"
      }
     }
    ],
@@ -2432,6 +2648,36 @@
      "color": "#e0283a",
      "cab": "#e0283a",
      "text": "FIRE DEPT"
+    },
+    {
+     "type": "dragon",
+     "pos": [
+      3.6,
+      0,
+      -1.6
+     ],
+     "rot": [
+      0,
+      -1.3,
+      0
+     ],
+     "s": 1.1,
+     "color": "#d8281e",
+     "belly": "#ffb03a",
+     "wing": "#8a1a14"
+    },
+    {
+     "type": "sign",
+     "pos": [
+      3.6,
+      0,
+      0.6
+     ],
+     "lines": [
+      "MARSHMALLOWS"
+     ],
+     "w": 2.6,
+     "h": 1.2
     }
    ],
    "crowd": {
@@ -2439,11 +2685,10 @@
     "area": [
      -10,
      10,
-     4.5,
-     8
+     -5.5,
+     -3.5
     ],
     "anim": "cheer",
-    "ry": 3.14,
     "exprs": [
      "joy",
      "star"
@@ -2467,20 +2712,20 @@
    ],
    "cam": {
     "from": [
-     0.0,
+     1.0,
      4.84,
-     14.06
+     15.48
     ],
     "look": [
-     0,
+     1,
      3.8,
-     0.8
+     0.4
     ],
-    "fov": 48,
+    "fov": 50,
     "to": [
-     0.0,
+     1.0,
      4.58,
-     12.76
+     14.18
     ]
    },
    "sfx": [
@@ -2507,8 +2752,8 @@
      "carry": true
     }
    ],
-   "vo": 5.223,
-   "dur": 5.54
+   "vo": 3.959,
+   "dur": 4.28
   },
   {
    "set": "room",

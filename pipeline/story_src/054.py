@@ -30,8 +30,8 @@ st.sc('street', "In this town, every porch light glows as bright as the people i
       LIGHT(-10.6, -5.2, 1.0, 40, y=3.4), LIGHT(1.4, -5.2, 0.12, 1.5, '#8a7a5a', y=3.4), LIGHT(13.4, -5.2, 0.9, 36, y=3.4), nina(-1.2, 3, 'idle', 'worried', ry=0.4),
       o=NIGHTST(), hud=METER('2%'), fx=[FX('snow', 0)], sfx=[[7.0, 'boom', .6]],
       cam=_sb.cam((11, 5, 13), (12, 4.2, -5), to=(0.4, 5, 13), lookTo=(0, 4.2, -5), fov=50), autoShots=False)
-st.sc('street', "The bakery's light? *Blinding.* Grandma Rose? You need *sunglasses.* Even the dog park glows.",
-      LIGHT(0, -5.2, 1.2, 60, y=5), A('mom', 0, 0.6, 'wave', 'joy', look={'shirt': '#ffffff', 'hat': 'top', 'hatColor': '#ffffff'}), A('kid', 2.2, 1.2, 'idle', 'smug', ry=-0.4, look={'goggles': True, 'shirt': '#3ecf6e'}),
+st.sc('street', "The bakery? *Blinding.* Grandma Rose? You need *goggles* just to say hi.",
+      LIGHT(1.0, -5.2, 1.2, 60, y=3.8), A('mom', 0, 0.6, 'wave', 'joy', look={'shirt': '#ffffff', 'hat': 'top', 'hatColor': '#ffffff'}), A('kid', 2.2, 1.2, 'idle', 'smug', ry=-0.4, look={'goggles': True, 'shirt': '#3ecf6e'}),
       o={'time': 'night', 'theme': 'snow', 'shops': shops('BAKERY')}, fx=[FX('snow', 0), FX('sparkle', 0.2, pos=[0, 5, -5.2], r=160)], sfx=[[0.4, 'ding', .6]],
       cam=cam((0.6, 4.6, 11), (0.6, 4, 0), to=(0.6, 4.4, 10), fov=50), autoShots=False)
 
@@ -43,15 +43,15 @@ st.sc('room', "I'm Nina. And I believed *everything* people said about Mr. Holli
       cam=cam((0.3, 4.4, 11), (0.3, 3.6, 0.4), to=(0.3, 4.2, 10), fov=50), autoShots=False)
 st.sc('room', "And then there's Kayleigh. Her porch light is so bright, planes *land* on it. She has two million followers. She says Hollis is *creepy.*",
       kay(-0.6, 0.6, 'hold', 'smug', ry=0.3, hold={'type': 'phone', 'off': [0, -2.1, .4]}), nina(2.0, 1.2, 'idle', 'worried', ry=-0.5),
-      o={'wall': '#bfe0ff', 'furniture': ['lockers', 'clock', 'banner'], 'bannerText': 'WINTER LIGHTS FESTIVAL'}, cards=[CARD('KAYLEIGH', 0.2, sub='LIGHT: 100%', dur=1.6, color='#ff5fa2', y=.12)],
+      o={'wall': '#bfe0ff', 'furniture': ['lockers', 'clock', 'banner'], 'bannerText': 'WINTER LIGHTS FESTIVAL'}, cards=[CARD('KAYLEIGH', 0.2, sub='LIGHT: 100%', dur=1.6, color='#ff5fa2', y=.2)],
       fx=[FX('sparkle', 0.3, on='kay', r=150)], sfx=[[2.6, 'fanfare', .6]],
       cam=cam((0.6, 4.4, 10.4), (0.6, 3.6, 0.6), to=(0.6, 4.2, 9.4), fov=50), autoShots=False)
 
 # ---------------- THE DARE ----------------
 st.sc('street', "Kayleigh dared me. <<af_nicole|Knock on the haunted house. Or you're *cringe* forever.>> So I knocked.",
-      kay(-2.4, 1.6, 'point', 'evil', ry=0.6), nina(0.6, -3.4, 'idle', 'scared', ry=2.6, keep=True), LIGHT(0, -5.6, 0.12, 1.5, '#8a7a5a'), P('door', 0, 2.2, -5.9),
+      kay(-1.6, 0.8, 'point', 'evil', ry=0.9), nina(0.6, -3.4, 'sneak', 'scared', ry=1.2, keep=True), LIGHT(0, -5.6, 0.12, 1.5, '#8a7a5a'), P('door', 0, 2.2, -5.9),
       o=NIGHTST(), fx=[FX('snow', 0)], sfx=[[5.6, 'crunch', .9], [6.0, 'crunch', .9], [6.4, 'crunch', .9]],
-      cam=cam((2.4, 5, 9), (-0.4, 3.6, -3), to=(2.2, 4.8, 8), fov=52, k=1.0), autoShots=False)
+      cam=cam((3.4, 4.8, 6), (-0.2, 3.8, -3), to=(3.0, 4.6, 5.2), fov=52, k=1.0), autoShots=False)
 st.sc('street', "The door creaked open. Mr. Hollis looked at me. And said, <<bm_lewis|Are you... selling cookies?>> I panicked. I said *yes.*",
       hollis(0, -4.2, 'idle', 'shock'), nina(2.2, -1.2, 'idle', 'shock', ry=-2.2), P('door', -1.3, 2.2, -5.4, rot=[0, 1.2, 0]), LIGHT(1.2, -5.6, 0.12, 1.5, '#8a7a5a'),
       o=NIGHTST(), fx=[FX('snow', 0)], sfx=[[7.8, 'boom', .6]],
@@ -63,21 +63,21 @@ st.sc('room', "I didn't have cookies. So he made *us* some. He was terrible at i
 
 # ---------------- DEVELOPMENT ----------------
 st.sc('room', "So I came back. Every day. He taught me chess. He *cheats* at chess. He showed me photos. Of a wife. Of a dog. Of a *quiet* house.",
-      hollis(-1, 0.6, 'sit', 'smile', ry=0.5), nina(1.2, 0.6, 'sit', 'happy', ry=-0.5), P('table', 0, 0, 0.8), P('photo', 0, 5.4, -5.86, scale=1.3),
+      hollis(-1, 0.6, 'sit', 'smile', ry=0.5), nina(1.2, 0.6, 'sit', 'happy', ry=-0.5), P('table', 0, 0, 0.8), P('photo', 0, 5.4, -5.86, scale=1.3), P('sign', 0, 0, 1.6, lines=['CHESS', 'HOLLIS 47', 'NINA 0'], lift=1.6, w=1.4, h=1.1, posts=False),
       o={'wall': '#c8a888', 'furniture': ['lamp', 'frames', 'clock', 'rug', 'plant']}, hud={0: H("MR. HOLLIS'S LIGHT:", "{n}%", frm=5, to=14, delay=1, dur=6, bg='#c08a20'), 1: H("DAY", "{n}", frm=1, to=12, delay=1, dur=6, bg='#7a4cff', pos='top2')},
       sfx=[[3.0, 'pop', .5], [8.6, 'sad', .3]], cam=cam((0, 4.6, 10.4), (0, 3.6, 0), to=(0, 4.4, 9.4), fov=50), autoShots=False)
 st.sc('room', "Then I found a box in his garage. Forty years of notebooks. Every page, an address. And one word. *Shoveled.*",
-      nina(0.4, 1, 'hold', 'shock', hold={'type': 'sign', 'lines': ['12 MAPLE ST', 'SHOVELED', '1986'], 'w': 1.6, 'h': 1.3, 'lift': 0, 'posts': False, 'bg': '#fff6dc', 'off': [0, -2.3, .7]}),
-      P('crate', -1.8, 0.5, 0.8, w=1.6, h=1, d=1.2), P('book', -1.8, 1.15, 0.8, scale=1.4), o={'night': True, 'wall': '#8a8a9a', 'furniture': ['shelf']}, hud={1: None},
+      nina(-0.6, 1, 'hold', 'shock', hold={'type': 'sign', 'lines': ['12 MAPLE ST', 'SHOVELED', '1986'], 'w': 1.6, 'h': 1.3, 'lift': 0, 'posts': False, 'bg': '#fff6dc', 'off': [0.2, -2.3, .9]}),
+      P('crate', -2.2, 0.5, 0.8, w=1.6, h=1, d=1.2), P('book', -2.2, 1.15, 0.8, scale=1.4), o={'night': True, 'wall': '#8a8a9a', 'furniture': ['shelf']}, hud={1: None},
       sfx=[[8.4, 'boom', .7]], fx=[FX('zoom', 8.3, 0.6), FX('vignette', 0)], cam=cam((0, 4.2, 9), (0, 3.6, 1), to=(0, 4, 8), fov=46), autoShots=False)
-st.sc('street', "Every snowy morning for forty years, someone shoveled the whole street before anyone woke up. Nobody knew who. It was *him.*",
+st.sc('street', "Every snowy morning for forty years, someone shoveled the whole street before anyone woke up. Nobody knew who. It was *him.* He didn't eat gravel. He *shoveled* it.",
       hollis(0.6, 1, 'carry', 'smile', y=0, hold={'type': 'box', 'w': .25, 'h': 2.6, 'd': .25, 'color': '#6b4a2a', 'off': [0, -2.4, .9]}), P('snowman', -2.6, 0, -0.6),
-      o={'time': 'morning', 'theme': 'snow', 'shops': False}, fx=[FX('snow', 0), FX('sparkle', 7.4, on='hollis', r=130)], sfx=[[7.6, 'bong', .5]],
+      o={'time': 'morning', 'theme': 'snow', 'shops': False}, fx=[FX('snow', 0), FX('sparkle', 7.4, on='hollis', r=130)], sfx=[[7.6, 'bong', .5], [10.4, 'boom', .7]],
       cam=cam((0.2, 4.2, 10), (0.2, 3.4, 0.6), to=(0.2, 4, 9), fov=48), autoShots=False)
 
 # ---------------- CLIMAX ----------------
 st.sc('room', "So I did the one thing Kayleigh does best. I *posted.* One photo. One notebook. Forty years. The caption: he never told anyone.",
-      nina(0, 1, 'hold', 'angry', hold={'type': 'phone', 'off': [0, -2.1, .4]}), P('sign', 1.6, 0, 2.2, lines=['NEW POST', 'HE NEVER', 'TOLD ANYONE.'], lift=3, w=1.5, h=1.9, posts=False, bg='#1d1630', ink='#7fffb0', border='#555566'),
+      nina(0, 1, 'hold', 'happy', hold={'type': 'phone', 'off': [0, -2.1, .4]}), P('sign', 2.0, 0, 2.2, lines=['NEW POST', 'HE NEVER', 'TOLD ANYONE.'], lift=3, w=1.5, h=1.9, posts=False, bg='#1d1630', ink='#7fffb0', border='#555566'),
       o={'night': True, 'furniture': ['bed', 'lamp', 'poster', 'rug'], 'blanket': '#ff7a1f'}, sfx=[[2.6, 'pop', .7], [8.4, 'ding', .7]],
       hud={1: H("LIKES:", "{n}", frm=0, to=48000, delay=6, dur=3, bg='#ff5fa2', pos='top2')}, cam=cam((0.4, 4.2, 9.6), (0.4, 3.6, 1), to=(0.4, 4, 8.6), fov=48), autoShots=False)
 st.sc('street', "Festival night, the whole street showed up at his door. Every house he'd ever shoveled. Hundreds of people. *Knocking.*",
@@ -85,14 +85,14 @@ st.sc('street', "Festival night, the whole street showed up at his door. Every h
       o=NIGHTST(), crowds=[CR(8, [-8, -2.2, -1.5, 3], 'wave', ry=2.6, exprs=['joy', 'love']), CR(8, [2.6, 8, -1.5, 3], 'wave', ry=-2.6, exprs=['joy', 'love'], seed=3)], hud={0: H("MR. HOLLIS'S LIGHT:", "{n}%", frm=14, to=60, delay=2, dur=5, bg='#c08a20'), 1: None},
       fx=[FX('snow', 0)], sfx=[[1.0, 'cheer', .7]], cam=cam((0, 11, 16), (0, 4, -4.4), to=(0, 10, 14.6), fov=50, k=1.0), autoShots=False)
 st.sc('street', "And his porch light went up. And *up.* Until it was the brightest light on the street. Planes could land on *it* now.",
-      hollis(0, -3.6, 'cry', 'cry'), LIGHT(1.4, -5.6, 1.6, 120, y=4.6), nina(1.8, -1.4, 'hug', 'cry', ry=-1.0), o=NIGHTST(),
+      hollis(-0.6, -3.2, 'cheer', 'cry'), LIGHT(1.4, -5.6, 1.6, 120, y=6.2), nina(1.6, -1.6, 'hug', 'cry', ry=-1.4), o=NIGHTST(),
       hud={0: H("MR. HOLLIS'S LIGHT:", "{n}%", frm=60, to=100, delay=0.4, dur=3, bg='#c08a20')}, sfx=[[3.2, 'bong', .8], [3.6, 'cheer', .8]],
-      fx=[FX('snow', 0), FX('sparkle', 1.2, pos=[1.4, 4.6, -5.6], r=170)],
-      cam=cam((0.4, 5, 7), (0.6, 4.4, -4), to=(0.4, 4.8, 6), fov=50, k=1.0), autoShots=False)
+      fx=[FX('snow', 0), FX('sparkle', 1.2, pos=[1.4, 6.2, -5.6], r=170)],
+      cam=cam((2.4, 5.6, 6.5), (0.6, 5.2, -4.6), to=(2.0, 5.4, 5.8), fov=52, k=1.0), autoShots=False)
 
 # ---------------- TWIST + BUTTON ----------------
 st.sc('street', "And Kayleigh's light? It *flickered.* Turns out two million followers... were *bots.* Kayleigh's light? Four-oh-four. Not found.",
-      kay(0, 1, 'facepalm', 'cry', hold={'type': 'phone', 'off': [0, -2.1, .4]}), LIGHT(1.6, -3, 0.15, 1.2, '#ff9ec1'), o=NIGHTST(),
+      kay(0, 1, 'facepalm', 'cry', aura='2M BOTS', hold={'type': 'phone', 'off': [0, -2.1, .4]}), LIGHT(1.4, -1.5, 0.15, y=5.4), o=NIGHTST(),
       fx=[FX('glitch', 1.6, 0.8), FX('snow', 0)], sfx=[[1.6, 'scratch', .8], [7.6, 'sad', .6]],
       cam=cam((0.4, 4.4, 10), (0.4, 3.6, 0.4), to=(0.4, 4.2, 9), fov=48), autoShots=False)
 st.sc('street', "Now every snowy morning, the street is already shoveled. By *two* people. He still cheats at chess. Bro was the main character the *whole* time.",

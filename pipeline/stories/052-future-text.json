@@ -1,0 +1,1720 @@
+{
+ "title": "Don't Open the Door",
+ "mood": "spooky",
+ "v": 3,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.22,
+ "scenes": [
+  {
+   "set": "room",
+   "text": "In this town, once a year, everyone gets one text. From their *future* self. This year, mine said: don't open the *door.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.6,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "ry": 0.3,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": false,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5,
+    "time": "dusk"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0.6,
+      0,
+      2.2
+     ],
+     "lines": [
+      "FUTURE ME:",
+      "DON'T OPEN",
+      "THE DOOR."
+     ],
+     "lift": 3.0,
+     "w": 1.5,
+     "h": 1.9,
+     "posts": false,
+     "bg": "#1d1630",
+     "ink": "#7fffb0",
+     "border": "#555566"
+    },
+    {
+     "type": "candle",
+     "pos": [
+      -1.6,
+      0,
+      1.8
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "zoom",
+     "at": 6.4,
+     "dur": 0.7
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.640000000000001,
+     11.4
+    ],
+    "look": [
+     0,
+     3.6,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     0.0,
+     4.12,
+     9.58
+    ]
+   },
+   "sfx": [
+    [
+     1.4,
+     "ding",
+     0.7
+    ],
+    [
+     6.6,
+     "boom",
+     1
+    ]
+   ],
+   "autoShots": false,
+   "vo": 5.547,
+   "dur": 5.87
+  },
+  {
+   "set": "street",
+   "text": "Last year, Mrs. Kim's said: bring an umbrella. Mr. Diaz's said: do *not* eat the fish tacos.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "smug"
+     },
+     "hold": {
+      "type": "umbrella",
+      "off": [
+       0,
+       -2.1,
+       0.3
+      ]
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.8,
+      0,
+      0.2
+     ],
+     "anim": "facepalm",
+     "ry": -0.4,
+     "face": {
+      "expr": "dizzy"
+     },
+     "look": {
+      "shirt": "#3ecf6e"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "fx": [
+    {
+     "type": "rain",
+     "at": 0,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.700000000000001,
+     14.18
+    ],
+    "look": [
+     0,
+     3.4,
+     0.4
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.44,
+     12.88
+    ]
+   },
+   "sfx": [
+    [
+     4.4,
+     "sad",
+     0.45
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.721,
+   "dur": 5.04
+  },
+  {
+   "set": "street",
+   "text": "And my neighbor Gus got: buy Bitcoin. In twenty *ten.* He got it in twenty *twenty-four.*",
+   "actors": [
+    {
+     "char": "gus",
+     "pos": [
+      -0.6,
+      0,
+      1
+     ],
+     "anim": "facepalm",
+     "face": {
+      "expr": "cry"
+     }
+    }
+   ],
+   "setOpts": {
+    "shops": [
+     "BAKERY",
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
+    ],
+    "time": "afternoon"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0.9,
+      0,
+      2.0
+     ],
+     "lines": [
+      "FUTURE GUS:",
+      "BUY BITCOIN",
+      "(2010)"
+     ],
+     "lift": 3.0,
+     "w": 1.5,
+     "h": 1.9,
+     "posts": false,
+     "bg": "#1d1630",
+     "ink": "#7fffb0",
+     "border": "#555566"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.38,
+     12.18
+    ],
+    "look": [
+     0,
+     3.6,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     4.12,
+     10.879999999999999
+    ]
+   },
+   "sfx": [
+    [
+     4.0,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.346,
+   "dur": 4.67
+  },
+  {
+   "set": "room",
+   "text": "I'm Rosa. And I open *everything.* Birthday presents. In *November.* My brother's diary. The microwave, before it beeps.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.6,
+      0,
+      1
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     },
+     "hold": {
+      "type": "box",
+      "w": 0.9,
+      "h": 0.9,
+      "d": 0.9,
+      "color": "#ff4f6d",
+      "off": [
+       0,
+       -2.2,
+       0.7
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -1.6,
+      0.45,
+      1.4
+     ],
+     "w": 0.9,
+     "h": 0.9,
+     "d": 0.9,
+     "color": "#3a8bff"
+    },
+    {
+     "type": "box",
+     "pos": [
+      -2.4,
+      0.45,
+      0.6
+     ],
+     "w": 0.9,
+     "h": 0.9,
+     "d": 0.9,
+     "color": "#3ecf6e"
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 1.8,
+     "dur": 1.2
+    }
+   ],
+   "cam": {
+    "from": [
+     0.06,
+     4.5,
+     12.700000000000001
+    ],
+    "look": [
+     -0.2,
+     3.2,
+     1
+    ],
+    "fov": 48,
+    "to": [
+     0.06,
+     4.24,
+     11.4
+    ]
+   },
+   "sfx": [
+    [
+     1.8,
+     "pop",
+     0.6
+    ],
+    [
+     3.6,
+     "pop",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "vo": 5.921,
+   "dur": 6.24
+  },
+  {
+   "set": "room",
+   "text": "So my big brother Marco laughed. You? Not open a door? You'll last five minutes.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1,
+      0,
+      0.6
+     ],
+     "anim": "laugh",
+     "ry": 0.4,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "marco",
+     "scale": 1.12,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#1f1a1a",
+      "shirt": "#e0483c",
+      "stripe": "#1d1630",
+      "pants": "#1d1630"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "anim": "idle",
+     "ry": -0.5,
+     "face": {
+      "expr": "angry"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug",
+     "plant"
+    ]
+   },
+   "cam": {
+    "from": [
+     0.0,
+     4.84,
+     13.340000000000002
+    ],
+    "look": [
+     0,
+     3.8,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.58,
+     12.040000000000001
+    ]
+   },
+   "sfx": [
+    [
+     1.2,
+     "pop",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "So my big brother Marco laughed."
+    ],
+    [
+     "am_puck",
+     "You? Not open a door? You'll last five minutes."
+    ]
+   ],
+   "vo": 3.601,
+   "dur": 3.92
+  },
+  {
+   "set": "room",
+   "text": "That night, Mom and Dad went upstairs. Marco went to *bed.* I sat in the living room. Staring at the door.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "ry": 0.6,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      2.4,
+      2.2,
+      -5.75
+     ],
+     "scale": 1.15
+    },
+    {
+     "type": "candle",
+     "pos": [
+      0.6,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     -2.4399999999999995,
+     4.3,
+     12.42
+    ],
+    "look": [
+     1.2,
+     3,
+     -2.4
+    ],
+    "fov": 50,
+    "to": [
+     -2.1799999999999997,
+     4.04,
+     11.120000000000001
+    ]
+   },
+   "sfx": [
+    [
+     6.0,
+     "ding",
+     0.3
+    ]
+   ],
+   "autoShots": false,
+   "vo": 5.027,
+   "dur": 5.35
+  },
+  {
+   "set": "room",
+   "text": "Eleven fifty-nine. *Knock.* Knock. Knock.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.4,
+      0,
+      0.6
+     ],
+     "anim": "scared",
+     "ry": 0.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      2.4,
+      2.2,
+      -5.75
+     ],
+     "scale": 1.15
+    },
+    {
+     "type": "candle",
+     "pos": [
+      0.6,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "11:59 PM",
+     "at": 0.05,
+     "dur": 1.2,
+     "color": "#ff4f6d",
+     "y": 0.14
+    }
+   ],
+   "cam": {
+    "from": [
+     0.06000000000000005,
+     4.3,
+     11.48
+    ],
+    "look": [
+     2.4,
+     3,
+     -3.6
+    ],
+    "fov": 48,
+    "to": [
+     0.31999999999999984,
+     4.04,
+     10.440000000000001
+    ]
+   },
+   "shake": 0.3,
+   "sfx": [
+    [
+     1.4,
+     "crunch",
+     0.9
+    ],
+    [
+     2.0,
+     "crunch",
+     0.9
+    ],
+    [
+     2.6,
+     "crunch",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "KNOCKS:",
+     "at": 0,
+     "bg": "#7a1a2a",
+     "val": "{n}",
+     "from": 0,
+     "to": 3,
+     "delay": 1.4,
+     "dur": 1.6,
+     "slot": 0
+    }
+   ],
+   "vo": 2.345,
+   "dur": 2.67
+  },
+  {
+   "set": "room",
+   "text": "Then a voice. Mom's voice. Rosa, sweetie? I locked myself out. Open the door.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.4,
+      0,
+      0.6
+     ],
+     "anim": "idle",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "rosa",
+     "animAt": [
+      [
+       1.6,
+       "hold",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      2.4,
+      2.2,
+      -5.75
+     ],
+     "scale": 1.15
+    },
+    {
+     "type": "candle",
+     "pos": [
+      0.6,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 1.6,
+     "pos": [
+      3.6,
+      5.6,
+      -5.4
+     ],
+     "text": "Rosa, sweetie?",
+     "size": 32
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -2.12,
+     4.44,
+     11.78
+    ],
+    "look": [
+     1,
+     3.4,
+     -2
+    ],
+    "fov": 48,
+    "to": [
+     -1.8600000000000003,
+     4.18,
+     10.48
+    ]
+   },
+   "sfx": [
+    [
+     5.6,
+     "gasp",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Then a voice. Mom's voice."
+    ],
+    [
+     "af_heart",
+     "Rosa, sweetie? I locked myself out. Open the door."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "KNOCKS:",
+     "at": 0,
+     "bg": "#7a1a2a",
+     "val": "3",
+     "delay": 1.4,
+     "dur": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.077,
+   "dur": 4.4
+  },
+  {
+   "set": "room",
+   "text": "My hand was on the knob. I *always* open things. But Mom... was *upstairs.* I could hear her *snoring.*",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      2.6,
+      0,
+      -4.4
+     ],
+     "anim": "point",
+     "ry": 0.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     },
+     "keep": true
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      2.4,
+      2.2,
+      -5.75
+     ],
+     "scale": 1.15
+    }
+   ],
+   "fx": [
+    {
+     "type": "bubble",
+     "at": 4.2,
+     "pos": [
+      -3,
+      8.4,
+      -3
+     ],
+     "text": "zzZZzz",
+     "size": 30
+    },
+    {
+     "type": "zoom",
+     "at": 2.9,
+     "dur": 0.6
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6000000000000001,
+     4.6,
+     3.2
+    ],
+    "look": [
+     2.8,
+     4,
+     -4.8
+    ],
+    "fov": 48,
+    "to": [
+     0.8,
+     4.4,
+     2.3999999999999995
+    ]
+   },
+   "sfx": [
+    [
+     3.0,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "KNOCKS:",
+     "at": 0,
+     "bg": "#7a1a2a",
+     "val": "3",
+     "delay": 1.4,
+     "dur": 1.6,
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.793,
+   "dur": 5.11
+  },
+  {
+   "set": "room",
+   "text": "The knocking got louder. Then something *scratched* the door. Top to bottom. Slowly.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -0.4,
+      0,
+      0.6
+     ],
+     "anim": "scared",
+     "ry": 0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      2.4,
+      2.2,
+      -5.75
+     ],
+     "scale": 1.15
+    },
+    {
+     "type": "candle",
+     "pos": [
+      0.6,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "glitch",
+     "at": 2.6,
+     "dur": 0.4
+    },
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -2.2399999999999998,
+     4.24,
+     11.18
+    ],
+    "look": [
+     1.4,
+     3.2,
+     -2.6
+    ],
+    "fov": 48,
+    "to": [
+     -1.9799999999999995,
+     3.9799999999999995,
+     10.140000000000002
+    ]
+   },
+   "shake": 0.8,
+   "sfx": [
+    [
+     0.4,
+     "crunch",
+     1
+    ],
+    [
+     1.0,
+     "crunch",
+     1
+    ],
+    [
+     2.6,
+     "scratch",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "KNOCKS:",
+     "at": 0,
+     "bg": "#7a1a2a",
+     "val": "{n}",
+     "from": 3,
+     "to": 47,
+     "delay": 0.2,
+     "dur": 4,
+     "slot": 0
+    }
+   ],
+   "vo": 3.832,
+   "dur": 4.15
+  },
+  {
+   "set": "room",
+   "text": "And for the first time in my *whole* life... I didn't open it. I stayed on that couch. All. Night.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "angry"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#6a7aa0",
+    "floor": "#5a4a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug"
+    ],
+    "winX": -3.5
+   },
+   "props": [
+    {
+     "type": "candle",
+     "pos": [
+      1.2,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "text": "3:00 AM",
+     "at": 3.6,
+     "dur": 1.2,
+     "y": 0.14
+    },
+    {
+     "text": "5:00 AM",
+     "at": 5.4,
+     "dur": 1.2,
+     "y": 0.14
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.04,
+     11.0
+    ],
+    "look": [
+     0,
+     3,
+     0.6
+    ],
+    "fov": 46,
+    "to": [
+     0.0,
+     3.7800000000000002,
+     9.96
+    ]
+   },
+   "sfx": [
+    [
+     6.6,
+     "ding",
+     0.4
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.217,
+   "dur": 4.54
+  },
+  {
+   "set": "street",
+   "text": "In the morning, Mom opened the door to get the paper. And in the bush, shivering, was a *monster.*",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "anim": "shock",
+     "ry": 0.6,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "robe": "#ff9ec1"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.4,
+      0,
+      0.4
+     ],
+     "anim": "scared",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "skin": "#8a6ab0",
+      "shirt": "#4a2a6a",
+      "stripe": "#6a4a8a",
+      "sleeve": "#4a2a6a",
+      "pants": "#3a1a5a",
+      "shoes": "#2a1a3a",
+      "hairType": "messy",
+      "hair": "#2a0a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow"
+   },
+   "props": [
+    {
+     "type": "plant",
+     "pos": [
+      1.8,
+      0,
+      -0.6
+     ],
+     "scale": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.640000000000001,
+     14.18
+    ],
+    "look": [
+     0,
+     3.6,
+     0.4
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.38,
+     12.88
+    ]
+   },
+   "sfx": [
+    [
+     5.2,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.351,
+   "dur": 4.67
+  },
+  {
+   "set": "street",
+   "text": "It was *Marco.* In a monster costume. With Mom's voice on a *voice* *changer.* He sent the text himself. To prank me.",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0.4,
+      0,
+      0.6
+     ],
+     "anim": "cry",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "marco",
+     "scale": 1.12,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#2a0a3a",
+      "shirt": "#4a2a6a",
+      "stripe": "#6a4a8a",
+      "pants": "#3a1a5a",
+      "skin": "#8a6ab0",
+      "sleeve": "#4a2a6a",
+      "shoes": "#2a1a3a"
+     },
+     "hold": {
+      "type": "phone",
+      "off": [
+       0,
+       -2.1,
+       0.4
+      ]
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.2,
+      0,
+      1.2
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "smug"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow"
+   },
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     -0.6,
+     4.640000000000001,
+     14.120000000000001
+    ],
+    "look": [
+     -0.6,
+     3.6,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     -0.6,
+     4.38,
+     12.82
+    ]
+   },
+   "sfx": [
+    [
+     1.2,
+     "scratch",
+     1
+    ],
+    [
+     6.8,
+     "gasp",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vo": 5.594,
+   "dur": 5.91
+  },
+  {
+   "set": "street",
+   "text": "But he forgot one thing. He'd locked *himself* out. At midnight. In *December.* Bro played *himself.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      0.4,
+      0,
+      0.6
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "marco",
+     "scale": 1.12,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#2a0a3a",
+      "shirt": "#4a2a6a",
+      "stripe": "#6a4a8a",
+      "pants": "#3a1a5a",
+      "skin": "#8a6ab0",
+      "sleeve": "#4a2a6a",
+      "shoes": "#2a1a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning",
+    "theme": "snow"
+   },
+   "props": [
+    {
+     "type": "snowman",
+     "pos": [
+      2.8,
+      0,
+      -1.6
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow",
+     "at": 0
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     4.640000000000001,
+     12.82
+    ],
+    "look": [
+     0.6,
+     3.6,
+     0.6
+    ],
+    "fov": 48,
+    "to": [
+     0.6,
+     4.38,
+     11.520000000000001
+    ]
+   },
+   "sfx": [
+    [
+     5.8,
+     "boom",
+     0.9
+    ],
+    [
+     6.4,
+     "sad",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vo": 4.798,
+   "dur": 5.12
+  },
+  {
+   "set": "room",
+   "text": "And his *real* future-self text? He showed me. It said: don't prank your *sister.*",
+   "actors": [
+    {
+     "char": "bully",
+     "pos": [
+      -1.0,
+      0,
+      0.6
+     ],
+     "anim": "hold",
+     "face": {
+      "expr": "sad"
+     },
+     "id": "marco",
+     "scale": 1.12,
+     "look": {
+      "hairType": "spiky",
+      "hair": "#2a0a3a",
+      "shirt": "#4a2a6a",
+      "stripe": "#6a4a8a",
+      "pants": "#3a1a5a",
+      "skin": "#8a6ab0",
+      "sleeve": "#4a2a6a",
+      "shoes": "#2a1a3a"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      1
+     ],
+     "anim": "laugh",
+     "ry": -0.5,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      0.3,
+      0,
+      2.6
+     ],
+     "lines": [
+      "FUTURE MARCO:",
+      "DON'T PRANK",
+      "YOUR SISTER."
+     ],
+     "lift": 3.0,
+     "w": 1.5,
+     "h": 1.9,
+     "posts": false,
+     "bg": "#1d1630",
+     "ink": "#7fffb0",
+     "border": "#555566"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     4.640000000000001,
+     12.76
+    ],
+    "look": [
+     0.2,
+     3.6,
+     0.8
+    ],
+    "fov": 48,
+    "to": [
+     0.2,
+     4.38,
+     11.46
+    ]
+   },
+   "sfx": [
+    [
+     5.2,
+     "ding",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "vo": 3.944,
+   "dur": 4.26
+  },
+  {
+   "set": "room",
+   "text": "And mine? Turns out my real text came *late.* It said: you did good. Now go open your *presents.* It's *December.* Finally.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "anim": "cheer",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "rosa",
+     "look": {
+      "hairType": "bob",
+      "hair": "#5a2a1a",
+      "shirt": "#7a4cff",
+      "stripe": "#ffffff",
+      "pants": "#2f3a5a",
+      "hat": "beanie",
+      "hatColor": "#ffcd1f",
+      "hatBand": "#ff7a1f"
+     },
+     "hold": {
+      "type": "box",
+      "w": 0.9,
+      "h": 0.9,
+      "d": 0.9,
+      "color": "#ff4f6d",
+      "off": [
+       0,
+       -2.2,
+       0.7
+      ]
+     }
+    }
+   ],
+   "setOpts": {
+    "wall": "#ffd9b8",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "frames",
+     "clock",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -1.6,
+      0.45,
+      1.4
+     ],
+     "w": 0.9,
+     "h": 0.9,
+     "d": 0.9,
+     "color": "#3a8bff"
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 6.0
+    },
+    {
+     "type": "bubble",
+     "at": 1.4,
+     "pos": [
+      0,
+      7.2,
+      1
+     ],
+     "text": "FUTURE ME: you did good.",
+     "size": 28
+    }
+   ],
+   "cam": {
+    "from": [
+     0.0,
+     4.44,
+     12.700000000000001
+    ],
+    "look": [
+     0,
+     3.4,
+     1
+    ],
+    "fov": 48,
+    "to": [
+     0.0,
+     4.18,
+     11.4
+    ]
+   },
+   "sfx": [
+    [
+     1.2,
+     "ding",
+     0.7
+    ],
+    [
+     6.0,
+     "pop",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vo": 5.625,
+   "dur": 5.95
+  }
+ ]
+}

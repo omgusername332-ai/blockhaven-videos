@@ -7,7 +7,7 @@
  "scenes": [
   {
    "set": "street",
-   "text": "Every morning at six, a newspaper landed on Milo's porch. *Thwack.* Which was weird... because nobody in Blockhaven *delivers* *newspapers* *anymore.*",
+   "text": "Every morning at six, a newspaper hits my porch. *Thwack.* Weird, because nobody in Blockhaven *delivers* *newspapers* *anymore.* And nobody ever *throws* *it.*",
    "actors": [
     {
      "char": "milo",
@@ -39,13 +39,24 @@
    },
    "props": [
     {
-     "type": "letter",
+     "type": "box",
      "pos": [
-      0.8,
-      0.15,
+      7,
+      4,
       3.2
      ],
-     "scale": 1.4
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc",
+     "to": [
+      0.8,
+      0.2,
+      3.2
+     ],
+     "toAt": 0.05,
+     "toEnd": 0.25,
+     "arc": 1.5
     }
    ],
    "fx": [
@@ -62,7 +73,8 @@
     {
      "text": "6:00 AM",
      "at": 0.2,
-     "dur": 1.2
+     "dur": 1.2,
+     "y": 0.14
     }
    ],
    "hud": [
@@ -73,13 +85,11 @@
      "val": "0 \u2713",
      "slot": 0
     }
-   ],
-   "vo": 9.23,
-   "dur": 9.55
+   ]
   },
   {
    "set": "room",
-   "text": "He unrolled it at breakfast. The Blockhaven Times. And the date at the top said... *tomorrow.*",
+   "text": "I unrolled it at breakfast. The Blockhaven Times. And the date at the top said... *tomorrow.*",
    "actors": [
     {
      "char": "milo",
@@ -115,7 +125,7 @@
       "BAKERY BURNS 300 MUFFINS",
       "SURPRISE HAIL AT 3 PM"
      ],
-     "size": 30
+     "size": 42
     }
    ],
    "hud": [
@@ -127,13 +137,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 5.139,
-   "dur": 5.46
+   ]
   },
   {
    "set": "room",
-   "text": "Probably a prank, Dad said, buttering his toast. Muffins don't just *burn.*",
+   "text": "Probably a prank, Dad said, buttering his toast. Muffins don't just *burn,* buddy.",
    "actors": [
     {
      "char": "dad",
@@ -181,9 +189,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 4.283,
-   "dur": 4.6
+   ]
   },
   {
    "set": "street",
@@ -311,9 +317,14 @@
    },
    "fx": [
     {
+     "type": "snow",
+     "at": 0,
+     "n": 200
+    },
+    {
      "type": "rain",
      "at": 0,
-     "n": 120
+     "n": 60
     },
     {
      "type": "flash",
@@ -383,7 +394,7 @@
       "MAYOR SNEEZES ON TV",
       "NO MORE VANILLA"
      ],
-     "size": 30
+     "size": 42
     }
    ],
    "hud": [
@@ -402,31 +413,72 @@
    "dur": 9.89
   },
   {
-   "set": "room",
-   "text": "Milo started using it. He knew the pop quiz answers. He knew when to bring an umbrella. He was basically a *wizard.*",
+   "set": "street",
+   "text": "So I started showing off. Pop quiz answers. Umbrella days. I even told Mr. Grant, the festival manager, his hat would blow off at the parade. It did. In front of *everyone.*",
    "actors": [
     {
      "char": "milo",
      "pos": [
-      0,
+      -1.6,
       0,
       1
      ],
      "anim": "laugh",
+     "ry": 0.4,
      "face": {
       "expr": "smug"
      },
      "id": "milo"
+    },
+    {
+     "char": "dad",
+     "pos": [
+      2,
+      0,
+      0.4
+     ],
+     "anim": "shock",
+     "ry": -0.5,
+     "face": {
+      "expr": "shock"
+     },
+     "look": {
+      "shirt": "#ff4f6d",
+      "hat": null,
+      "hatColor": "#1d1630",
+      "tag": "MR. GRANT"
+     }
     }
    ],
    "setOpts": {
-    "furniture": [
-     "desks",
-     "board",
-     "clock"
+    "time": "afternoon",
+    "shops": [
+     "ICE CREAM",
+     "POST OFFICE",
+     "TOY SHOP",
+     "PIZZA",
+     "BAKERY",
+     "BOOKS",
+     "FLOWERS",
+     "ARCADE",
+     "CAFE"
     ],
-    "wall": "#bfe0ff"
+    "theme": "festival"
    },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      3.4,
+      0.2,
+      1.6
+     ],
+     "w": 1.4,
+     "h": 0.3,
+     "d": 1.4,
+     "color": "#1d1630"
+    }
+   ],
    "fx": [
     {
      "type": "sparkle",
@@ -454,13 +506,11 @@
      "pos": "top2",
      "slot": 1
     }
-   ],
-   "vo": 6.74,
-   "dur": 7.06
+   ]
   },
   {
    "set": "street",
-   "text": "Then Thursday morning, he opened the paper... and his breakfast went *cold.*",
+   "text": "Then Thursday morning, I opened the paper... and my breakfast went *cold.*",
    "actors": [
     {
      "char": "milo",
@@ -492,13 +542,16 @@
    },
    "props": [
     {
-     "type": "letter",
+     "type": "box",
      "pos": [
       0.8,
-      0.15,
+      0.2,
       3.2
      ],
-     "scale": 1.4
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc"
     }
    ],
    "fx": [
@@ -522,9 +575,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 3.995,
-   "dur": 4.32
+   ]
   },
   {
    "set": "park",
@@ -564,7 +615,7 @@
       "20 TRAPPED AT FESTIVAL",
       "FRIDAY 4:00 PM"
      ],
-     "size": 30,
+     "size": 42,
      "bg": "#ffe6e6"
     },
     {
@@ -607,7 +658,7 @@
   },
   {
    "set": "park",
-   "text": "He told the festival manager. The manager laughed. Kid, this wheel was inspected *yesterday.*",
+   "text": "I ran to Mr. Grant. He remembered me. You made a fool of me once, kid. Not again. Nobody believed the kid who cried *newspaper.*",
    "actors": [
     {
      "char": "dad",
@@ -623,7 +674,9 @@
      },
      "look": {
       "shirt": "#ff4f6d",
-      "cap": "#ffcd1f"
+      "hat": "top",
+      "hatColor": "#1d1630",
+      "tag": "MR. GRANT"
      }
     },
     {
@@ -673,13 +726,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 5.418,
-   "dur": 5.74
+   ]
   },
   {
    "set": "street",
-   "text": "He told Pia. Pia said, Milo... the paper has been right *nine* *times.* She grabbed her bike. Let's *go.*",
+   "text": "Except Pia. She said, Milo... it's been right *nine* *times.* She grabbed her bike. Let's *go.*",
    "actors": [
     {
      "char": "pia",
@@ -743,9 +794,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 5.881,
-   "dur": 6.2
+   ]
   },
   {
    "set": "park",
@@ -833,7 +882,7 @@
   },
   {
    "set": "park",
-   "text": "Milo ran under the wheel. And there it was. A bolt. Wobbling. Unscrewing itself. One turn at a *time.*",
+   "text": "I ran under the wheel. And there it was. A bolt. Wobbling. Unscrewing itself. One turn at a *time.*",
    "actors": [
     {
      "char": "milo",
@@ -913,9 +962,7 @@
      "slot": 1,
      "carry": true
     }
-   ],
-   "vo": 6.478,
-   "dur": 6.8
+   ]
   },
   {
    "set": "park",
@@ -1000,7 +1047,7 @@
   },
   {
    "set": "park",
-   "text": "The bolt dropped out. *Clink.* Right into Milo's hand. Four o'clock. Nobody was *trapped.*",
+   "text": "The bolt dropped out. *Clink.* Right into my hand. Four o'clock. Nobody was *trapped.*",
    "actors": [
     {
      "char": "milo",
@@ -1009,7 +1056,7 @@
       0,
       1
      ],
-     "anim": "idle",
+     "anim": "hold",
      "face": {
       "expr": "shock"
      },
@@ -1029,13 +1076,17 @@
    },
    "props": [
     {
-     "type": "key",
+     "type": "box",
      "pos": [
-      0,
-      4.2,
+      0.6,
+      3.6,
       1.8
      ],
-     "scale": 1.4
+     "w": 0.35,
+     "h": 0.7,
+     "d": 0.35,
+     "color": "#8a8f9a",
+     "hold": null
     }
    ],
    "fx": [
@@ -1063,13 +1114,11 @@
      "pos": "top2",
      "slot": 1
     }
-   ],
-   "vo": 5.12,
-   "dur": 5.44
+   ]
   },
   {
    "set": "park",
-   "text": "The crowd went *wild.* The manager went very, very *pale.*",
+   "text": "The crowd went *wild.* Mr. Grant went very, very *pale.* Then he shook my hand. And I *didn't* *show* *off.* Not even a little.",
    "actors": [
     {
      "char": "milo",
@@ -1094,6 +1143,25 @@
      "anim": "cheer",
      "face": {
       "expr": "joy"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      3.6,
+      0,
+      1.6
+     ],
+     "anim": "wave",
+     "ry": -0.6,
+     "face": {
+      "expr": "cry"
+     },
+     "look": {
+      "shirt": "#ff4f6d",
+      "hat": "top",
+      "hatColor": "#1d1630",
+      "tag": "MR. GRANT"
      }
     }
    ],
@@ -1151,13 +1219,11 @@
      "slot": 1,
      "carry": true
     }
-   ],
-   "vo": 3.432,
-   "dur": 3.75
+   ]
   },
   {
    "set": "street",
-   "text": "Saturday morning. *Thwack.* One more paper. LOCAL KIDS SAVE FESTIVAL. With a photo of Milo and Pia... *on* *the* *front* *page.*",
+   "text": "Saturday morning. *Thwack.* One more paper. LOCAL KIDS SAVE FESTIVAL. With a photo of me and Pia... *on* *the* *front* *page.*",
    "actors": [
     {
      "char": "milo",
@@ -1189,13 +1255,24 @@
    },
    "props": [
     {
-     "type": "letter",
+     "type": "box",
      "pos": [
-      0.8,
-      0.15,
+      7,
+      4,
       3.2
      ],
-     "scale": 1.4
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc",
+     "to": [
+      0.8,
+      0.2,
+      3.2
+     ],
+     "toAt": 0.05,
+     "toEnd": 0.3,
+     "arc": 1.5
     }
    ],
    "fx": [
@@ -1208,7 +1285,7 @@
       "LOCAL KIDS SAVE FESTIVAL!",
       "(PHOTO: MILO & PIA)"
      ],
-     "size": 30,
+     "size": 42,
      "bg": "#fffbe0"
     }
    ],
@@ -1220,13 +1297,11 @@
      "val": "10 \u2713",
      "slot": 0
     }
-   ],
-   "vo": 7.434,
-   "dur": 7.75
+   ]
   },
   {
    "set": "street",
-   "text": "But that afternoon, Milo hid behind the bushes at five fifty-nine... to finally see who was *delivering* *them.*",
+   "text": "That night I hid behind the bushes at five fifty-nine... to finally see who was *throwing* *them.*",
    "actors": [
     {
      "char": "milo",
@@ -1282,9 +1357,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 6.539,
-   "dur": 6.86
+   ]
   },
   {
    "set": "street",
@@ -1306,13 +1379,20 @@
    },
    "props": [
     {
-     "type": "letter",
+     "type": "box",
      "pos": [
       0.8,
-      0.15,
+      0.2,
       3.2
      ],
-     "scale": 1.4
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc",
+     "show": [
+      0.3,
+      99
+     ]
     }
    ],
    "fx": [
@@ -1364,7 +1444,7 @@
   },
   {
    "set": "room",
-   "text": "Except for one line at the bottom. In handwriting Milo knew *really* well. Because it was *his.*",
+   "text": "Except for one line at the bottom. In handwriting I knew *really* well. Because it was *mine.*",
    "actors": [
     {
      "char": "milo",
@@ -1400,7 +1480,7 @@
       "Your turn. Write tomorrow.",
       "\u2014 Milo (age 40)"
      ],
-     "size": 30,
+     "size": 42,
      "bg": "#ffffff"
     }
    ],
@@ -1432,13 +1512,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 5.594,
-   "dur": 5.91
+   ]
   },
   {
    "set": "room",
-   "text": "On his desk sat a brand-new pen. And a stack of blank newspapers. Every one of them... dated *tomorrow.*",
+   "text": "On my desk sat a brand-new pen. And a stack of blank newspapers. Every one of them... dated *tomorrow.*",
    "actors": [
     {
      "char": "milo",
@@ -1467,22 +1545,40 @@
    },
    "props": [
     {
-     "type": "letter",
+     "type": "box",
      "pos": [
       1.4,
-      4.1,
+      4.05,
       -4.4
      ],
-     "scale": 1.2
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc"
     },
     {
-     "type": "letter",
+     "type": "box",
      "pos": [
-      1.6,
-      4.2,
+      1.5,
+      4.45,
       -4.4
      ],
-     "scale": 1.2
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc"
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.4,
+      4.85,
+      -4.4
+     ],
+     "w": 1.4,
+     "h": 0.38,
+     "d": 0.55,
+     "color": "#efe6cc"
     }
    ],
    "fx": [
@@ -1514,9 +1610,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 6.183,
-   "dur": 6.5
+   ]
   }
  ]
 }

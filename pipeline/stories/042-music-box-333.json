@@ -6,8 +6,123 @@
  "speed": 1.16,
  "scenes": [
   {
+   "set": "room",
+   "text": "Every night at three thirty-three, Grandma's music box moved *one* *room* *closer* to the kitchen. And I'm the kid who sleeps *with* *the* *light* *on.*",
+   "actors": [
+    {
+     "char": "pia",
+     "pos": [
+      -1.6,
+      0.5,
+      -0.6
+     ],
+     "anim": "point",
+     "ry": 0.7,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "rose",
+     "look": {
+      "skin": "#e6efff",
+      "shirt": "#d6e2ff",
+      "stripe": "#eef3ff",
+      "pants": "#c8d6ff",
+      "shoes": "#c8d6ff",
+      "hair": "#dfe8ff"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#d9a7a0",
+    "floor": "#8a5a3a",
+    "furniture": [
+     "sofa",
+     "lamp",
+     "clock",
+     "frames",
+     "rug",
+     "plant"
+    ]
+   },
+   "props": [
+    {
+     "type": "musicbox",
+     "pos": [
+      1.6,
+      0.2,
+      1.8
+     ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      1.6,
+      0.5,
+      2.42
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    },
+    {
+     "type": "sparkle",
+     "at": 0.3,
+     "x": 0.62,
+     "y": 0.66,
+     "r": 110
+    },
+    {
+     "type": "glitch",
+     "at": 3.2,
+     "dur": 0.4
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     3.6,
+     9.4
+    ],
+    "look": [
+     0.4,
+     2.4,
+     0.4
+    ],
+    "fov": 44,
+    "to": [
+     0.3,
+     3.2,
+     8.4
+    ]
+   },
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "NIGHT:",
+     "at": 0,
+     "bg": "#3a2a6a",
+     "val": "4",
+     "slot": 0
+    },
+    {
+     "text": "TIME:",
+     "at": 0,
+     "bg": "#1d1630",
+     "val": "3:33 AM",
+     "pos": "top2",
+     "slot": 1
+    }
+   ]
+  },
+  {
    "set": "street",
-   "text": "Milo was staying a whole week at Grandma June's house. Cookies. Puzzles. Bed by nine. And one strange *rule.*",
+   "text": "I was staying a whole week at Grandma June's. Cookies. Puzzles. Bed by nine. My night-light. And one strange *rule.*",
    "actors": [
     {
      "char": "milo",
@@ -64,11 +179,10 @@
      "text": "GRANDMA'S HOUSE",
      "at": 0.2,
      "dur": 1.6,
-     "sub": "7 NIGHTS"
+     "sub": "7 NIGHTS",
+     "y": 0.14
     }
-   ],
-   "vo": 6.937,
-   "dur": 7.26
+   ]
   },
   {
    "set": "room",
@@ -131,6 +245,16 @@
       3.6,
       -4.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      3.9,
+      -3.9799999999999995
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -142,13 +266,11 @@
      "y": 0.42,
      "color": "#ffcd1f"
     }
-   ],
-   "vo": 6.856,
-   "dur": 7.18
+   ]
   },
   {
    "set": "room",
-   "text": "What happened to Rose? But Grandma just smiled... and changed the *subject.*",
+   "text": "What happened to Rose? I asked. Grandma just smiled... and changed the *subject.*",
    "actors": [
     {
      "char": "mom",
@@ -189,13 +311,11 @@
      "type": "vignette",
      "at": 1.4
     }
-   ],
-   "vo": 4.122,
-   "dur": 4.44
+   ]
   },
   {
    "set": "room",
-   "text": "That night, Milo woke up to music. Tiny, tinkly music. The clock said *three* *thirty-three.*",
+   "text": "That night, I woke up to music. Tiny, tinkly music. The clock said *three* *thirty-three.*",
    "actors": [
     {
      "char": "milo",
@@ -263,14 +383,36 @@
      "pos": "top2",
      "slot": 1
     }
-   ],
-   "vo": 5.311,
-   "dur": 5.63
+   ]
   },
   {
    "set": "room",
-   "text": "He tiptoed downstairs. The music box was open. Playing. *All* *by* *itself.*",
-   "actors": [],
+   "text": "I tiptoed downstairs, holding my lamp like a sword. The music box was open. Playing. *All* *by* *itself.*",
+   "actors": [
+    {
+     "char": "milo",
+     "pos": [
+      2.4,
+      0,
+      -1.4
+     ],
+     "anim": "hold",
+     "ry": -0.7,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo",
+     "hold": {
+      "type": "candle",
+      "off": [
+       0,
+       -2.1,
+       0.35
+      ],
+      "power": 1.6
+     }
+    }
+   ],
    "setOpts": {
     "night": true,
     "wall": "#d9a7a0",
@@ -292,6 +434,16 @@
       3.6,
       -4.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      3.9,
+      -3.9799999999999995
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -309,20 +461,20 @@
    ],
    "cam": {
     "from": [
-     0.4,
-     5.0,
-     -0.39999999999999947
+     1.6,
+     5,
+     4.4
     ],
     "look": [
      0,
-     3.9,
+     4,
      -4.6
     ],
-    "fov": 38,
+    "fov": 42,
     "to": [
-     0.2,
+     1.2,
      4.8,
-     -1.1999999999999997
+     3.6
     ]
    },
    "autoShots": false,
@@ -344,9 +496,7 @@
      "slot": 1,
      "carry": true
     }
-   ],
-   "vo": 4.676,
-   "dur": 5.0
+   ]
   },
   {
    "set": "room",
@@ -388,6 +538,16 @@
       3.6,
       -4.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      3.9,
+      -3.9799999999999995
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -420,9 +580,7 @@
      "slot": 1,
      "carry": true
     }
-   ],
-   "vo": 1.912,
-   "dur": 2.23
+   ]
   },
   {
    "set": "room",
@@ -449,6 +607,16 @@
       2.2,
       1
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      2.5,
+      1.62
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     },
     {
      "type": "box",
@@ -508,9 +676,7 @@
      "pos": "top2",
      "slot": 1
     }
-   ],
-   "vo": 6.294,
-   "dur": 6.61
+   ]
   },
   {
    "set": "room",
@@ -537,6 +703,16 @@
       0.2,
       2.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      4,
+      0.5,
+      3.22
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -586,23 +762,21 @@
      "pos": "top2",
      "slot": 1
     }
-   ],
-   "vo": 5.701,
-   "dur": 6.02
+   ]
   },
   {
    "set": "room",
-   "text": "So Milo set up his phone to film the shelf all night. Whatever was moving it... he'd *see* *it.*",
+   "text": "So I set up my phone to film the shelf all night. Whatever was moving it... I'd *see* *it.*",
    "actors": [
     {
      "char": "milo",
      "pos": [
+      1.6,
       0,
-      0,
-      1
+      0.4
      ],
      "anim": "point",
-     "ry": 3.14,
+     "ry": -2.6,
      "face": {
       "expr": "angry"
      },
@@ -626,10 +800,11 @@
     {
      "type": "phone",
      "pos": [
-      0,
-      3.6,
+      0.4,
+      3.4,
       -1.6
-     ]
+     ],
+     "scale": 1.6
     },
     {
      "type": "musicbox",
@@ -638,6 +813,16 @@
       3.6,
       -4.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      3.9,
+      -3.9799999999999995
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -646,6 +831,25 @@
      "at": 0
     }
    ],
+   "cam": {
+    "from": [
+     3.6,
+     5.4,
+     6
+    ],
+    "look": [
+     0,
+     3.8,
+     -3
+    ],
+    "fov": 44,
+    "to": [
+     3,
+     5.2,
+     5
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "NIGHT:",
@@ -664,22 +868,21 @@
      "slot": 1,
      "carry": true
     }
-   ],
-   "vo": 5.133,
-   "dur": 5.45
+   ]
   },
   {
    "set": "room",
-   "text": "In the morning he pressed play. Three thirty-two. Nothing. Three thirty-three...",
+   "text": "In the morning I pressed play. Three thirty-two. Nothing. Three thirty-three...",
    "actors": [
     {
      "char": "milo",
      "pos": [
+      1.4,
       0,
-      0,
-      1
+      0.6
      ],
      "anim": "idle",
+     "ry": 3.14,
      "face": {
       "expr": "worried"
      },
@@ -714,6 +917,25 @@
      "ink": "#ffffff"
     }
    ],
+   "cam": {
+    "from": [
+     2.8,
+     6.2,
+     3.6
+    ],
+    "look": [
+     0,
+     4.6,
+     -5.7
+    ],
+    "fov": 42,
+    "to": [
+     2.6,
+     6,
+     3.2
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "TIME:",
@@ -725,9 +947,7 @@
      "delay": 0.6,
      "slot": 0
     }
-   ],
-   "vo": 3.953,
-   "dur": 4.27
+   ]
   },
   {
    "set": "room",
@@ -776,6 +996,16 @@
       3.6,
       -4.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      3.9,
+      -3.9799999999999995
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -821,13 +1051,11 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 4.962,
-   "dur": 5.28
+   ]
   },
   {
    "set": "room",
-   "text": "Milo showed Grandma. Her hands started to *shake.* That's Rose, she whispered. Age ten. *Exactly* *like* *I* *remember* *her.*",
+   "text": "I showed Grandma. Her hands started to *shake.* That's Rose, she whispered. Age ten. *Exactly* *like* *I* *remember* *her.*",
    "actors": [
     {
      "char": "mom",
@@ -883,9 +1111,7 @@
      "type": "vignette",
      "at": 0.8
     }
-   ],
-   "vo": 6.818,
-   "dur": 7.14
+   ]
   },
   {
    "set": "room",
@@ -933,6 +1159,16 @@
       3.6,
       -4.6
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      -2.4,
+      3.9,
+      -3.9799999999999995
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -945,9 +1181,7 @@
      "type": "vignette",
      "at": 0
     }
-   ],
-   "vo": 6.106,
-   "dur": 6.43
+   ]
   },
   {
    "set": "room",
@@ -986,13 +1220,11 @@
      "at": 0.6,
      "dur": 1
     }
-   ],
-   "vo": 1.747,
-   "dur": 2.07
+   ]
   },
   {
    "set": "room",
-   "text": "Night four. Three thirty-three. The music wasn't tinkly anymore. It was *LOUD.* Like the box was *screaming.*",
+   "text": "Night four. Three thirty-three. The music wasn't tinkly anymore. It was *LOUD.* And it was coming from the *dark* *kitchen.*",
    "actors": [
     {
      "char": "milo",
@@ -1052,23 +1284,21 @@
      "pos": "top2",
      "slot": 1
     }
-   ],
-   "vo": 5.883,
-   "dur": 6.2
+   ]
   },
   {
    "set": "room",
-   "text": "It was in the kitchen doorway now. Lid snapping open and shut. Open and shut. *Follow* *me.*",
+   "text": "The kid who sleeps with the light on... walked into the dark. The box was in the doorway. Snapping open and shut. *Follow* *me.*",
    "actors": [
     {
      "char": "pia",
      "pos": [
-      -2.6,
+      -1.8,
       0.5,
-      -1
+      0
      ],
      "anim": "point",
-     "ry": 1.57,
+     "ry": 0.6,
      "face": {
       "expr": "worried"
      },
@@ -1081,6 +1311,20 @@
       "shoes": "#c8d6ff",
       "hair": "#dfe8ff"
      }
+    },
+    {
+     "char": "milo",
+     "pos": [
+      2.6,
+      0,
+      3.6
+     ],
+     "anim": "sneak",
+     "ry": -2.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "milo"
     }
    ],
    "setOpts": {
@@ -1099,10 +1343,20 @@
     {
      "type": "musicbox",
      "pos": [
-      0,
+      0.6,
       0.2,
       2
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0.6,
+      0.5,
+      2.62
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     }
    ],
    "fx": [
@@ -1124,6 +1378,25 @@
      "r": 120
     }
    ],
+   "cam": {
+    "from": [
+     3.6,
+     4.6,
+     10.4
+    ],
+    "look": [
+     0,
+     2.6,
+     0.6
+    ],
+    "fov": 46,
+    "to": [
+     3.2,
+     4.4,
+     9.4
+    ]
+   },
+   "autoShots": false,
    "hud": [
     {
      "text": "NIGHT:",
@@ -1142,13 +1415,11 @@
      "slot": 1,
      "carry": true
     }
-   ],
-   "vo": 5.232,
-   "dur": 5.55
+   ]
   },
   {
    "set": "room",
-   "text": "Then Milo smelled it. Like rotten eggs. The old stove knob was turned on just a crack. *Gas.*",
+   "text": "Then I smelled it. Like rotten eggs. The old stove knob was turned on just a crack. *Gas.*",
    "actors": [
     {
      "char": "milo",
@@ -1176,6 +1447,26 @@
     ],
     "cakes": false
    },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      3,
+      0,
+      -3.6
+     ],
+     "lines": [
+      "STOVE",
+      "\u26a0 GAS ON"
+     ],
+     "lift": 3.2,
+     "w": 2.2,
+     "h": 1.4,
+     "bg": "#ffe0e0",
+     "ink": "#c0283a",
+     "posts": false
+    }
+   ],
    "fx": [
     {
      "type": "tint",
@@ -1220,13 +1511,11 @@
      "pos": "top3",
      "slot": 2
     }
-   ],
-   "vo": 5.792,
-   "dur": 6.11
+   ]
   },
   {
    "set": "room",
-   "text": "GRANDMA! WAKE UP! He grabbed her hand and they ran out the front door in their *pajamas.*",
+   "text": "GRANDMA! WAKE UP! I grabbed her hand and we ran out the front door in our *pajamas.*",
    "actors": [
     {
      "char": "milo",
@@ -1349,9 +1638,7 @@
      "slot": 2,
      "carry": true
     }
-   ],
-   "vo": 4.862,
-   "dur": 5.18
+   ]
   },
   {
    "set": "street",
@@ -1475,9 +1762,7 @@
      "pos": "top3",
      "slot": 2
     }
-   ],
-   "vo": 6.243,
-   "dur": 6.56
+   ]
   },
   {
    "set": "street",
@@ -1487,8 +1772,8 @@
      "char": "pia",
      "pos": [
       0,
-      3.6,
-      -2
+      3.4,
+      -2.4
      ],
      "anim": "wave",
      "face": {
@@ -1502,6 +1787,27 @@
       "pants": "#c8d6ff",
       "shoes": "#c8d6ff",
       "hair": "#dfe8ff"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      2,
+      0,
+      4.2
+     ],
+     "anim": "idle",
+     "ry": -2.7,
+     "face": {
+      "expr": "cry"
+     },
+     "id": "gran",
+     "look": {
+      "hair": "#dcdce6",
+      "shirt": "#a070c0",
+      "face": {
+       "glasses": true
+      }
      }
     }
    ],
@@ -1519,6 +1825,32 @@
      "CAFE"
     ]
    },
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0,
+      4.6,
+      -3.2
+     ],
+     "w": 16,
+     "h": 9.2,
+     "d": 0.4,
+     "color": "#d9a7a0"
+    },
+    {
+     "type": "box",
+     "pos": [
+      0,
+      5.6,
+      -2.98
+     ],
+     "w": 3.4,
+     "h": 3.8,
+     "d": 0.1,
+     "color": "#ffd27a"
+    }
+   ],
    "fx": [
     {
      "type": "sparkle",
@@ -1534,20 +1866,20 @@
    ],
    "cam": {
     "from": [
-     0,
-     6,
-     6
+     4,
+     3.8,
+     11
     ],
     "look": [
      0,
-     6.6,
-     -2
+     5.6,
+     -2.4
     ],
-    "fov": 40,
+    "fov": 46,
     "to": [
-     0,
-     6.2,
-     4.6
+     3.6,
+     4,
+     10
     ]
    },
    "autoShots": false,
@@ -1561,9 +1893,7 @@
      "slot": 2,
      "carry": true
     }
-   ],
-   "vo": 4.525,
-   "dur": 4.85
+   ]
   },
   {
    "set": "street",
@@ -1634,9 +1964,7 @@
      "slot": 2,
      "carry": true
     }
-   ],
-   "vo": 5.896,
-   "dur": 6.22
+   ]
   },
   {
    "set": "room",
@@ -1705,9 +2033,7 @@
      "delay": 0.6,
      "slot": 0
     }
-   ],
-   "vo": 6.608,
-   "dur": 6.93
+   ]
   },
   {
    "set": "room",
@@ -1733,6 +2059,16 @@
       2.2,
       1
      ]
+    },
+    {
+     "type": "nametag",
+     "pos": [
+      0,
+      2.5,
+      1.62
+     ],
+     "text": "ROSE \u266a",
+     "s": 0.42
     },
     {
      "type": "box",
@@ -1813,9 +2149,7 @@
      "slot": 0,
      "carry": true
     }
-   ],
-   "vo": 6.884,
-   "dur": 7.2
+   ]
   }
  ]
 }

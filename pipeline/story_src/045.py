@@ -6,7 +6,7 @@ st = Story('045', 'blue-moon-swap', 'Blue Moon Swap', 'funny', 'Supernatural',
     "Milo wished he was a dog so he could skip school. His dog Biscuit wished for... a sandwich. The blue moon got confused. Now Biscuit has a spelling test and Milo has a bath. 🐶\n\nWho would you swap with?",
     "#shorts #blockhaven #supernatural #bodyswap #funny #dog #animation #animatedstory")
 
-def milo(x, z, anim='idle', face='smile', swapped=False, **kw): return A('milo', x, z, anim, face, id='milo', look={'tag': 'BISCUIT'} if swapped else {}, **kw)
+def milo(x, z, anim='idle', face='smile', swapped=False, **kw): return A('milo', x, z, anim, face, id='milo', look={'tag': 'BISCUIT', 'badge': None} if swapped else {}, **kw)
 def dtag(x, z, s=1.0): return P('nametag', x, 2.75 * s, z + 0.75 * s, text='MILO', s=0.42 * s)
 def dog(x, z, rot=0, y=0, **kw): return P('dog', x, y, z, rot=[0, rot - 1.57, 0], tongue=True, **kw)
 def think(at, text, x, y, z, size=36): return FX('bubble', at, pos=[x, y, z], text=text, size=size)
@@ -17,11 +17,12 @@ SWAP = {1: H("HOURS SWAPPED:", "0", bg='#7a4cff', pos='top2')}
 
 # ---------- ACT 1: the wish ----------
 st.sc('street', "I wished I was a dog so I could skip a spelling test. My dog wished for a *sandwich.* And the moon got... *confused.*",
-      A('gus', 0, 1, 'point', 'smile', ry=0), o={'time': 'night', 'shops': shops('BOOKS')}, cards=[CARD('BLUE MOON', 0.3, sub='TONIGHT ONLY', dur=1.8, color='#7fd4ff')],
+      milo(-1.2, 1, 'point', 'smug', ry=0.3), dog(1.4, 1.4, rot=-0.5, wag=16), o={'time': 'night', 'shops': shops('BOOKS')}, cards=[CARD('BLUE MOON', 2.6, sub='TONIGHT ONLY', dur=1.8, color='#7fd4ff', y=.14)],
+      cam=cam((0, 4.6, 10.4), (0, 3.2, 1), to=(0, 4.4, 9.2), fov=44), autoShots=False,
       fx=[FX('tint', 0, color='rgba(60,120,255,.18)'), FX('sparkle', 1, x=.5, y=.2, r=160)])
 st.sc('street', "Grandpa Gus says anything you wish under a blue moon *really* *happens.* I hadn't studied all year. So I looked up and said: I wish I was a *dog.*",
-      milo(-1.4, 1, 'idle', 'smug', ry=0.4), dog(1.6, 1.4, rot=-0.6, wag=16), o={'time': 'night', 'shops': shops('BOOKS')},
-      fx=[FX('tint', 0, color='rgba(60,120,255,.18)'), FX('bubble', 2.2, pos='milo', text='I wish I was a dog!', size=36)])
+      A('gus', -1.6, 0.6, 'point', 'smile', ry=0.5), milo(1.6, 1, 'idle', 'smug', ry=-0.4), o={'time': 'night', 'shops': shops('BOOKS')},
+      fx=[FX('tint', 0, color='rgba(60,120,255,.18)'), FX('bubble', 4.6, pos='milo', text='I wish I was a dog!', size=36)])
 st.sc('street', "Next to me, my dog Biscuit stared at the moon too. And what Biscuit wished for was... a *sandwich.*",
       dog(0, 1.4, wag=24, s=1.4), o={'time': 'night', 'shops': shops('BOOKS')}, cam=cam((0.4, 3, 9), (0, 2, 1.4), to=(0.3, 2.9, 8), fov=40), autoShots=False,
       fx=[FX('tint', 0, color='rgba(60,120,255,.18)'), think(1.4, '🥪 ?', 0, 3.8, 1.4, 44)])
@@ -66,8 +67,8 @@ st.sc('street', "So I did something no dog has ever done. I opened the back door
       dog(-3, 1, rot=RIGHT, walk=1, wag=24, to=[6, 0, 1], toAt=0.05, toEnd=0.9, s=1.2), o={'time': 'afternoon', 'shops': shops('TOY SHOP')},
       cam=cam((1, 4.4, 17), (1, 2, 1), to=(1, 4.2, 15.6), fov=46), autoShots=False, fx=[FX('speed', 0.2, 3, dir='h')])
 st.sc('room', "I hid under the teacher's desk and tapped my paw for every letter. One tap, A. Two taps, B. For the first time all year... I *actually* *had* *to* *know* *them.*",
-      milo(1.6, -2, 'talk', 'worried', ry=-0.3, swapped=True), dog(-1.6, -3.4, rot=1.9, s=0.9), dtag(-1.6, -3.4, 0.9), o=CLASS(), crowd=CR(12, [-6, 6, 1, 5], 'idle', exprs=['neutral'], ry=BACK),
-      cam=cam((-3.6, 2.2, -4.6), (1.2, 3.4, -1.6), to=(-3.2, 2.4, -4.2), fov=46), autoShots=False, fx=[think(1.8, 'TAP TAP TAP', -1.6, 3, -3.4, 34)])
+      milo(1.4, -2.2, 'talk', 'worried', ry=-0.5, swapped=True), dog(-1.4, -3.2, rot=1.9, s=0.9), P('box', -1.4, 2.4, -3.6, w=3.2, h=.3, d=2, color='#a0703a'), o=CLASS(furniture=['board', 'clock', 'banner']),
+      cam=cam((-1, 3.4, 9.6), (0, 2.8, -2.6), to=(-0.8, 3.3, 8.8), fov=44), autoShots=False, fx=[think(1.8, 'TAP TAP TAP', -1.6, 3, -3.4, 34)])
 st.sc('room', "Last word. *FRIENDSHIP.* Ten letters. I tapped every single one. Biscuit barked them out. *Perfect.*",
       milo(0, -2, 'cheer', 'joy', swapped=True), o=CLASS(), crowd=CR(12, [-6, 6, 1, 5], 'cheer', exprs=['joy'], ry=BACK), hud={0: H("SPELLING BEE:", "WINNER! 🏆", bg='#3ecf6e')},
       fx=[FX('confetti', 0.6), FX('burst', 0.8, color='#ffcd1f'), FX('bubble', 0.2, pos='milo', text='F-R-I-E-N-D-S-H-I-P', size=30)])

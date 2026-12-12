@@ -21,7 +21,7 @@ for sc in st["scenes"]:
             buf.append((a,b,w,emph));end=w[-1:] in '.,?!;:' or len(buf)>=3 or i==n-1
             if end:
                 cw=lambda x:x[2].lower().rstrip('.,;:"').lstrip('"');txt=" ".join((f"{{\\c&H4AE1FF&}}{cw(x)}{{\\c&HFFFFFF&}}" if x[3] else cw(x)) for x in buf)
-                ass.append(f"Dialogue: 0,{ts(buf[0][0])},{ts(b)},T,,0,0,0,,{{\\pos(540,300)\\fad(40,0)}}{txt}");buf=[]
+                ass.append(f"Dialogue: 0,{ts(buf[0][0])},{ts(b)},T,,0,0,0,,{{\\pos(540,480)\\fad(40,0)}}{txt}");buf=[]
         else: ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},{'E' if emph else 'W'},,0,0,0,,{{\\pos(540,1180)\\fscx70\\fscy70\\t(0,90,\\fscx100\\fscy100)}}{w}")
     cuts.append(acc);acc+=sc["dur"]
 open(f"{out}/caps.ass","w").write("\n".join(ass)+"\n")

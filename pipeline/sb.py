@@ -131,7 +131,7 @@ class Story:
     def save(self):
         name = f'{self.num}-{self.slug}'
         path = os.path.join(ROOT, 'stories', name + '.json')
-        st = {'title': self.title, 'mood': self.mood, 'v': 3, 'voice': self.voice, 'speed': self.speed, 'scenes': self.scenes}
+        st = {'title': self.title, 'mood': self.mood, 'v': getattr(self, 'v', 3), 'voice': self.voice, 'speed': self.speed, 'scenes': self.scenes}
         # keep tts timing if the text did not change
         if os.path.exists(path):
             old = json.load(open(path))

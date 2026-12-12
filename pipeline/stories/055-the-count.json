@@ -1,0 +1,2657 @@
+{
+ "title": "The Water Tower Counts Us",
+ "mood": "spooky",
+ "v": 6,
+ "voice": "am_echo*0.6+bm_fable*0.4",
+ "speed": 1.08,
+ "scenes": [
+  {
+   "set": "lane",
+   "text": "Every night at exactly 3 a.m., the water tower in my town says a number out loud.",
+   "actors": [],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "wtower",
+     "pos": [
+      9,
+      0,
+      -24
+     ],
+     "on": false,
+     "h": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -2,
+       1.4,
+       13
+      ],
+      "look": [
+       8,
+       18,
+       -24
+      ],
+      "fov": 50,
+      "to": [
+       -2,
+       1.5,
+       10.5
+      ],
+      "lookTo": [
+       9,
+       20,
+       -24
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "bong",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0
+    }
+   ],
+   "vo": 4.835,
+   "dur": 5.15
+  },
+  {
+   "set": "field",
+   "text": "Four hundred and twelve. That's how many people live in Ashby.",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "houses": false,
+    "trees": [
+     [
+      -10,
+      -14,
+      1.4
+     ],
+     [
+      9,
+      -16,
+      1.6
+     ]
+    ]
+   },
+   "props": [
+    {
+     "type": "wtower",
+     "pos": [
+      0,
+      0,
+      -26
+     ],
+     "on": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0,
+       3,
+       14
+      ],
+      "look": [
+       0,
+       20,
+       -26
+      ],
+      "fov": 50,
+      "to": [
+       0,
+       5,
+       8
+      ],
+      "lookTo": [
+       0,
+       21,
+       -26
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.315,
+   "dur": 3.64
+  },
+  {
+   "set": "lane",
+   "text": "When a baby is born, it goes up by one. When someone dies, it goes down. It has *never* been wrong.",
+   "actors": [
+    {
+     "char": "npc",
+     "pos": [
+      -2,
+      0,
+      0.2
+     ],
+     "anim": "walk",
+     "ry": 1.57,
+     "face": {
+      "expr": "smile"
+     },
+     "to": [
+      1.5,
+      0,
+      0.2
+     ]
+    },
+    {
+     "char": "npc",
+     "pos": [
+      2.6,
+      0,
+      -0.4
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "smile"
+     },
+     "look": {
+      "hairType": "long",
+      "hair": "#c88a3a",
+      "shirt": "#e8a0b0"
+     }
+    },
+    {
+     "char": "npc",
+     "pos": [
+      -4.2,
+      0,
+      -1
+     ],
+     "anim": "sad",
+     "face": {
+      "expr": "sad"
+     },
+     "look": {
+      "shirt": "#2a2a30",
+      "pants": "#2a2a30",
+      "hairType": "short",
+      "hair": "#3a3a3a"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "afternoon"
+   },
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0
+    }
+   ],
+   "vo": 5.261,
+   "dur": 5.58
+  },
+  {
+   "set": "room",
+   "text": "There's only one rule. If it ever says one *more* than it should...",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0.6,
+      0,
+      -4.0
+     ],
+     "anim": "hold",
+     "ry": 1.0,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "dad",
+     "look": {
+      "hairType": "short",
+      "hair": "#241812",
+      "shirt": "#4f6a4f",
+      "pants": "#3a3a3e",
+      "skin": "#e2b083"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a7a6a",
+    "floor": "#6a4a30",
+    "bare": true
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      2.2,
+      -5.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       5.2,
+       4.8,
+       0.6
+      ],
+      "look": [
+       0.3,
+       4.1,
+       -4.6
+      ],
+      "fov": 40,
+      "to": [
+       4.4,
+       4.7,
+       -0.2
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.956,
+   "dur": 3.28
+  },
+  {
+   "set": "room",
+   "text": "...you lock your door, and you don't open it for anyone. *Not* even family.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0.3,
+      0,
+      -3.8
+     ],
+     "anim": "idle",
+     "ry": 0.2,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "dad",
+     "look": {
+      "hairType": "short",
+      "hair": "#241812",
+      "shirt": "#4f6a4f",
+      "pants": "#3a3a3e",
+      "skin": "#e2b083"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -2.4,
+      0,
+      -2.6
+     ],
+     "anim": "scared",
+     "ry": 0.6,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "mom",
+     "look": {
+      "hairType": "long",
+      "hair": "#4a2416",
+      "shirt": "#6a86b8",
+      "pants": "#2a3040",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a7a6a",
+    "floor": "#6a4a30",
+    "bare": true
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      2.2,
+      -5.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -1,
+       4.8,
+       9
+      ],
+      "look": [
+       -1,
+       4.2,
+       -3
+      ],
+      "fov": 45,
+      "to": [
+       -1,
+       4.7,
+       7.5
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     0.6,
+     "boom",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.526,
+   "dur": 3.85
+  },
+  {
+   "set": "lane",
+   "text": "Thirty years ago, it said four hundred and *thirteen.* Mrs. Pike's husband knocked after his night shift. She didn't open.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "neutral",
+      "mustache": false
+     },
+     "id": "pk1",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a5a60",
+      "shirt": "#5a6a7a",
+      "shirtStyle": "jacket",
+      "jacket": "#2e3a46",
+      "pants": "#2a2a30",
+      "skin": "#e8bc90"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      1.3,
+      3.6,
+      -5.2
+     ],
+     "scale": 2.4,
+     "light": true,
+     "power": 16,
+     "range": 9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.7,
+       4.4,
+       -5.3
+      ],
+      "look": [
+       0,
+       3.9,
+       -0.4
+      ],
+      "fov": 54,
+      "to": [
+       0.5,
+       4.35,
+       -5.0
+      ],
+      "lookTo": [
+       0,
+       3.95,
+       -0.4
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     1.6,
+     "scratch",
+     0.3
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "413",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0
+    }
+   ],
+   "vo": 6.448,
+   "dur": 6.77
+  },
+  {
+   "set": "lane",
+   "text": "In the morning, there were *two* of him on the porch. Both smiling.",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      -0.8,
+      0,
+      -4.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "mustache": false
+     },
+     "id": "pk1",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a5a60",
+      "shirt": "#5a6a7a",
+      "shirtStyle": "jacket",
+      "jacket": "#2e3a46",
+      "pants": "#2a2a30",
+      "skin": "#e8bc90"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.3,
+      0,
+      -4.4
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile",
+      "mustache": false
+     },
+     "id": "pk2",
+     "look": {
+      "hairType": "short",
+      "hair": "#5a5a60",
+      "shirt": "#5a6a7a",
+      "shirtStyle": "jacket",
+      "jacket": "#2e3a46",
+      "pants": "#2a2a30",
+      "skin": "#e8bc90"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "morning"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.3,
+       4.2,
+       6
+      ],
+      "look": [
+       0.3,
+       4.4,
+       -4.4
+      ],
+      "fov": 45,
+      "to": [
+       0.3,
+       4.6,
+       3.4
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     1.0,
+     "boom",
+     0.6
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "413",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.044,
+   "dur": 3.36
+  },
+  {
+   "set": "room",
+   "text": "I'm Theo. Every night at three, my little sister June and I count along at the window.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      -2.8
+     ],
+     "anim": "talk",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.9,
+      0,
+      -2.6
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "rug"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "413",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.522,
+   "dur": 4.84
+  },
+  {
+   "set": "room",
+   "text": "June is six. She's terrified of the number seven, so she always skips it. Five, six, eight!",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "anim": "talk",
+     "ry": -0.3,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -1.6,
+      0,
+      -0.4
+     ],
+     "anim": "think",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "rug"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "sfx": [
+    [
+     3.6,
+     "pop",
+     0.5
+    ]
+   ],
+   "vparts": [
+    [
+     null,
+     "June is six. She's terrified of the number seven, so she always skips it."
+    ],
+    [
+     "af_nicole",
+     "Five, six, eight!"
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "413",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SEVEN:",
+     "at": 0,
+     "bg": "#8a2a3a",
+     "val": "SKIPPED",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.965,
+   "dur": 5.29
+  },
+  {
+   "set": "room",
+   "text": "Every night I promised I'd teach her. Every night she said, tomorrow.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.5,
+      1.95,
+      -1.6
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "sleep"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.9,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": -0.9,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -4.5,
+       6.5,
+       6.5
+      ],
+      "look": [
+       0,
+       2.5,
+       -3
+      ],
+      "fov": 45,
+      "to": [
+       -3.8,
+       6.2,
+       5.4
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Every night I promised I'd teach her. Every night she said,"
+    ],
+    [
+     "af_nicole",
+     "tomorrow."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "413",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.906,
+   "dur": 4.23
+  },
+  {
+   "set": "field",
+   "text": "That afternoon, on her swing, I finally did it. Seven! She said it twenty times. She was so proud.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0.95,
+      -2.5
+     ],
+     "anim": "sit",
+     "face": {
+      "expr": "joy"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -4.4,
+      0,
+      -1.2
+     ],
+     "anim": "cheer",
+     "ry": 0.6,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "golden",
+    "houses": true,
+    "tall": 0.5
+   },
+   "props": [
+    {
+     "type": "swing",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "swingAmp": 0
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": 0.4,
+     "on": "june",
+     "r": 120
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       3,
+       4,
+       11
+      ],
+      "look": [
+       -1,
+       3.4,
+       -1.5
+      ],
+      "fov": 45,
+      "to": [
+       2.4,
+       4,
+       9.5
+      ]
+     }
+    },
+    {
+     "at": 0.55,
+     "cam": {
+      "from": [
+       1.6,
+       3.4,
+       3.2
+      ],
+      "look": [
+       0,
+       3.5,
+       -2.2
+      ],
+      "fov": 45,
+      "to": [
+       1.3,
+       3.4,
+       2.6
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     3.0,
+     "ding",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "That afternoon, on her swing, I finally did it."
+    ],
+    [
+     "af_nicole",
+     "Seven!"
+    ],
+    [
+     null,
+     "She said it twenty times. She was so proud."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "413",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SEVEN:",
+     "at": 0,
+     "bg": "#2a8a4a",
+     "val": "LEARNED",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 5.76,
+   "dur": 6.08
+  },
+  {
+   "set": "field",
+   "text": "That night, at three a.m., the tower spoke. Four hundred and thirteen.",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "houses": false
+   },
+   "props": [
+    {
+     "type": "wtower",
+     "pos": [
+      0,
+      0,
+      -26
+     ],
+     "on": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0,
+       2.2,
+       10
+      ],
+      "look": [
+       0,
+       20,
+       -26
+      ],
+      "fov": 55,
+      "to": [
+       0,
+       3.4,
+       5
+      ],
+      "lookTo": [
+       0,
+       21.5,
+       -26
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     2.6,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "That night, at three a.m., the tower spoke."
+    ],
+    [
+     "am_onyx",
+     "Four hundred and thirteen."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0
+    }
+   ],
+   "vo": 4.123,
+   "dur": 4.44
+  },
+  {
+   "set": "lane",
+   "text": "Every light in Ashby turned on at once.",
+   "actors": [],
+   "setOpts": {
+    "time": "night",
+    "lampsOn": true
+   },
+   "props": [
+    {
+     "type": "wtower",
+     "pos": [
+      9,
+      0,
+      -24
+     ],
+     "on": false,
+     "h": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -6,
+       6,
+       14
+      ],
+      "look": [
+       3,
+       5,
+       -6
+      ],
+      "fov": 45,
+      "to": [
+       -4,
+       6.4,
+       12
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.359,
+   "dur": 2.68
+  },
+  {
+   "set": "room",
+   "text": "Dad counted us. Mom. Dad. Me. June, asleep upstairs. *Four.*",
+   "actors": [
+    {
+     "char": "dad",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "anim": "point",
+     "ry": 0.2,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "dad",
+     "look": {
+      "hairType": "short",
+      "hair": "#241812",
+      "shirt": "#4f6a4f",
+      "pants": "#3a3a3e",
+      "skin": "#e2b083"
+     }
+    },
+    {
+     "char": "mom",
+     "pos": [
+      -2.8,
+      0,
+      -2.2
+     ],
+     "anim": "idle",
+     "ry": 0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "mom",
+     "look": {
+      "hairType": "long",
+      "hair": "#4a2416",
+      "shirt": "#6a86b8",
+      "pants": "#2a3040",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      2.8,
+      0,
+      -1.6
+     ],
+     "anim": "idle",
+     "ry": -0.4,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a7a6a",
+    "floor": "#6a4a30",
+    "furniture": [
+     "sofa",
+     "lamp"
+    ]
+   },
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.591,
+   "dur": 3.91
+  },
+  {
+   "set": "room",
+   "text": "Then someone *knocked.*",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a7a6a",
+    "floor": "#6a4a30",
+    "bare": true
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      2.2,
+      -5.8
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -1.4,
+       3.6,
+       4
+      ],
+      "look": [
+       0.3,
+       3.4,
+       -5.8
+      ],
+      "fov": 45,
+      "to": [
+       -0.6,
+       3.5,
+       1.2
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     0.4,
+     "boom",
+     0.8
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 1.369,
+   "dur": 1.69
+  },
+  {
+   "set": "lane",
+   "text": "Theo? It's so cold out here. Please let me in. It was June's voice.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "anim": "idle",
+     "ry": 3.14,
+     "face": {
+      "expr": "sad"
+     },
+     "id": "june2",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "lampsOn": true
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      1.3,
+      3.6,
+      -5.2
+     ],
+     "scale": 2.4,
+     "light": true,
+     "power": 16,
+     "range": 9
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.6,
+       3.4,
+       -5.3
+      ],
+      "look": [
+       0,
+       2.8,
+       -1.2
+      ],
+      "fov": 44,
+      "to": [
+       0.45,
+       3.3,
+       -5.0
+      ],
+      "lookTo": [
+       0,
+       2.85,
+       -1.2
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     "af_nicole",
+     "Theo? It's so cold out here. Please let me in."
+    ],
+    [
+     null,
+     "It was June's voice."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 5.338,
+   "dur": 5.66
+  },
+  {
+   "set": "room",
+   "text": "I ran upstairs. June was in her bed. Eyes open. Smiling at me.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.5,
+      1.95,
+      -1.6
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      3.9,
+      0,
+      0.4
+     ],
+     "anim": "idle",
+     "ry": -0.9,
+     "face": {
+      "expr": "shock"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -4.5,
+       6.5,
+       6.5
+      ],
+      "look": [
+       0,
+       2.5,
+       -2.4
+      ],
+      "fov": 45,
+      "to": [
+       -3.8,
+       6.2,
+       5.4
+      ]
+     }
+    },
+    {
+     "at": 0.5,
+     "cam": {
+      "from": [
+       0.5,
+       7.2,
+       -2.2
+      ],
+      "look": [
+       0.5,
+       1.9,
+       -4.9
+      ],
+      "fov": 50,
+      "to": [
+       0.5,
+       6.6,
+       -2.6
+      ],
+      "lookTo": [
+       0.5,
+       1.9,
+       -4.9
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     2.4,
+     "gasp",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.765,
+   "dur": 4.09
+  },
+  {
+   "set": "room",
+   "text": "Two Junes. And only one of them was my sister.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.5,
+      1.95,
+      -1.6
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      1.6
+     ],
+     "anim": "scared",
+     "ry": 0.5,
+     "face": {
+      "expr": "scared"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -1.4,
+       5.4,
+       7.6
+      ],
+      "look": [
+       -2.6,
+       4.6,
+       1.6
+      ],
+      "fov": 45,
+      "to": [
+       -1.8,
+       5.2,
+       6.2
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "JUNES:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 2.652,
+   "dur": 2.97
+  },
+  {
+   "set": "room",
+   "text": "So I did the only test I could think of. Count to ten.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -2.6,
+      0,
+      1.4
+     ],
+     "anim": "point",
+     "ry": 1.0,
+     "face": {
+      "expr": "worried"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.5,
+      1.95,
+      -1.6
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -1.2,
+       5.2,
+       7.8
+      ],
+      "look": [
+       -2.6,
+       4.6,
+       1.4
+      ],
+      "fov": 45,
+      "to": [
+       -1.6,
+       5.1,
+       6.4
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "So I did the only test I could think of."
+    ],
+    [
+     "am_echo",
+     "Count to ten."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "JUNES:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "2",
+     "pos": "top2",
+     "slot": 1,
+     "carry": true
+    }
+   ],
+   "vo": 3.277,
+   "dur": 3.6
+  },
+  {
+   "set": "room",
+   "text": "The June in bed counted perfectly. One, two, three, four, five, six, seven, eight, nine, ten.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.5,
+      1.95,
+      -1.6
+     ],
+     "anim": "sleep",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.5,
+       7.4,
+       -1.6
+      ],
+      "look": [
+       0.5,
+       1.9,
+       -4.9
+      ],
+      "fov": 50,
+      "to": [
+       0.5,
+       6.6,
+       -2.4
+      ],
+      "lookTo": [
+       0.5,
+       1.9,
+       -4.9
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     6.0,
+     "boom",
+     0.5
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "The June in bed counted perfectly."
+    ],
+    [
+     "af_nicole",
+     "One, two, three, four, five, six, seven, eight, nine, ten."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SEVEN:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "SAID IT",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 6.195,
+   "dur": 6.51
+  },
+  {
+   "set": "lane",
+   "text": "Through the front door: One, two, three, four, five, six... eight.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "anim": "talk",
+     "ry": 3.14,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june2",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night",
+    "lampsOn": true
+   },
+   "props": [
+    {
+     "type": "lantern",
+     "pos": [
+      1.3,
+      3.6,
+      -5.2
+     ],
+     "scale": 2.4,
+     "light": true,
+     "power": 16,
+     "range": 9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.6,
+       3.4,
+       -5.3
+      ],
+      "look": [
+       0,
+       2.8,
+       -1.2
+      ],
+      "fov": 44,
+      "to": [
+       0.45,
+       3.3,
+       -5.0
+      ],
+      "lookTo": [
+       0,
+       2.85,
+       -1.2
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "Through the front door:"
+    ],
+    [
+     "af_nicole",
+     "One, two, three, four, five, six... eight."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    },
+    {
+     "text": "SEVEN:",
+     "at": 0,
+     "bg": "#2a8a4a",
+     "val": "SKIPPED",
+     "pos": "top2",
+     "slot": 1
+    }
+   ],
+   "vo": 4.44,
+   "dur": 4.76
+  },
+  {
+   "set": "room",
+   "text": "She skipped seven. June *always* skips seven.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      1.6,
+      0,
+      -3.4
+     ],
+     "anim": "idle",
+     "ry": -0.3,
+     "face": {
+      "expr": "happy"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a7a6a",
+    "floor": "#6a4a30",
+    "bare": true
+   },
+   "props": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      2.2,
+      -5.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       2.6,
+       4.8,
+       5.6
+      ],
+      "look": [
+       1,
+       4.2,
+       -3.6
+      ],
+      "fov": 45,
+      "to": [
+       2.3,
+       4.8,
+       4.2
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.476,
+   "dur": 2.8
+  },
+  {
+   "set": "lane",
+   "text": "I unlocked the door and pulled her inside. She hugged me so tight.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "anim": "hug",
+     "face": {
+      "expr": "cry"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "anim": "hug",
+     "ry": 3.14,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june2",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "time": "night"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       2.6,
+       4,
+       4
+      ],
+      "look": [
+       0,
+       3.8,
+       -3.2
+      ],
+      "fov": 45,
+      "to": [
+       2,
+       4,
+       2.8
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     0.4,
+     "whoosh",
+     0.4
+    ]
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#7a1a24",
+     "val": "413",
+     "border": "#ff4a4a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.503,
+   "dur": 3.82
+  },
+  {
+   "set": "room",
+   "text": "When I ran back upstairs, her bed was empty. Her nightlight was still on.",
+   "actors": [],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "bed",
+     "desk"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5,
+    "deskX": 4.6
+   },
+   "props": [
+    {
+     "type": "candle",
+     "pos": [
+      4.6,
+      2.65,
+      -4.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       -1.5,
+       6,
+       8
+      ],
+      "look": [
+       1.8,
+       2.2,
+       -2.6
+      ],
+      "fov": 45,
+      "to": [
+       -1.1,
+       5.6,
+       6.6
+      ]
+     }
+    }
+   ],
+   "autoShots": false,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0
+    }
+   ],
+   "vo": 3.703,
+   "dur": 4.02
+  },
+  {
+   "set": "room",
+   "text": "The next night, the tower said four hundred and twelve. Mom cried. Dad laughed.",
+   "actors": [
+    {
+     "char": "mom",
+     "pos": [
+      -1.6,
+      0,
+      -1
+     ],
+     "anim": "idle",
+     "ry": 0.3,
+     "face": {
+      "expr": "laughcry"
+     },
+     "id": "mom",
+     "look": {
+      "hairType": "long",
+      "hair": "#4a2416",
+      "shirt": "#6a86b8",
+      "pants": "#2a3040",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "dad",
+     "pos": [
+      1.4,
+      0,
+      -1
+     ],
+     "anim": "laugh",
+     "ry": -0.3,
+     "face": {
+      "expr": "joy"
+     },
+     "id": "dad",
+     "look": {
+      "hairType": "short",
+      "hair": "#241812",
+      "shirt": "#4f6a4f",
+      "pants": "#3a3a3e",
+      "skin": "#e2b083"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "wall": "#8a7a6a",
+    "floor": "#6a4a30",
+    "furniture": [
+     "sofa",
+     "lamp"
+    ]
+   },
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 4.285,
+   "dur": 4.61
+  },
+  {
+   "set": "room",
+   "text": "June held my hand at the window, and we counted along. Five, six...",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      -1.2,
+      0,
+      -2.8
+     ],
+     "anim": "idle",
+     "ry": 0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    },
+    {
+     "char": "kid",
+     "pos": [
+      0.9,
+      0,
+      -2.6
+     ],
+     "anim": "talk",
+     "ry": -0.5,
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june2",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "rug"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "vparts": [
+    [
+     null,
+     "June held my hand at the window, and we counted along."
+    ],
+    [
+     "af_nicole",
+     "Five, six..."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.826,
+   "dur": 4.15
+  },
+  {
+   "set": "room",
+   "text": "She looked up at me and smiled. Eight.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0.4,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "smile"
+     },
+     "id": "june2",
+     "scale": 0.74,
+     "look": {
+      "hairType": "buns",
+      "hair": "#5a2e1a",
+      "shirt": "#f2d36b",
+      "shirtStyle": "dots",
+      "stripe": "#ffffff",
+      "pants": "#f2d36b",
+      "shoes": "#f4f4f4",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "rug"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0.4,
+       3.4,
+       2.6
+      ],
+      "look": [
+       0.4,
+       3.4,
+       -2
+      ],
+      "fov": 45,
+      "to": [
+       0.4,
+       3.45,
+       1.6
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     1.6,
+     "boom",
+     0.7
+    ]
+   ],
+   "autoShots": false,
+   "vparts": [
+    [
+     null,
+     "She looked up at me and smiled."
+    ],
+    [
+     "af_nicole",
+     "Eight."
+    ]
+   ],
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 2.477,
+   "dur": 2.8
+  },
+  {
+   "set": "room",
+   "text": "That's when I remembered. That afternoon... I *taught* her to say seven.",
+   "actors": [
+    {
+     "char": "kid",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "anim": "idle",
+     "face": {
+      "expr": "scared"
+     },
+     "id": "theo",
+     "look": {
+      "hairType": "messy",
+      "hair": "#18161c",
+      "shirt": "#b8283a",
+      "hood": "#8e1f2d",
+      "pants": "#1c1c22",
+      "skin": "#f0c597"
+     }
+    }
+   ],
+   "setOpts": {
+    "night": true,
+    "furniture": [
+     "rug"
+    ],
+    "wall": "#5a6a8a",
+    "floor": "#7a5a3a",
+    "blanket": "#c9a24a",
+    "bedX": 0.5
+   },
+   "fx": [
+    {
+     "type": "vignette",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "cam": {
+      "from": [
+       0,
+       4.6,
+       3.6
+      ],
+      "look": [
+       0,
+       4.65,
+       -2
+      ],
+      "fov": 45,
+      "to": [
+       0,
+       4.65,
+       1.8
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     3.2,
+     "boom",
+     0.9
+    ]
+   ],
+   "autoShots": false,
+   "minDur": 5.2,
+   "hud": [
+    {
+     "text": "ASHBY:",
+     "at": 0,
+     "bg": "#1d2230",
+     "val": "412",
+     "border": "#5a6a8a",
+     "vcolor": "#ffffff",
+     "slot": 0,
+     "carry": true
+    }
+   ],
+   "vo": 3.404,
+   "dur": 5.2
+  }
+ ]
+}

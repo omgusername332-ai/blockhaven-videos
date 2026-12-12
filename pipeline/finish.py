@@ -7,15 +7,22 @@ ass=["[Script Info]","ScriptType: v4.00+","PlayResX: 1080","PlayResY: 1920","","
 "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
 "Style: W,Comic Neue,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1",
 "Style: E,Comic Neue,142,&H004AE1FF,&H004AE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,10,5,5,60,60,0,1",
+"Style: T,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1",
 "","[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-acc=0;cuts=[]
+acc=0;cuts=[];buf=[]
+TOP=st.get("caps","top" if st.get("v",0)>=6 else "word")=="top"
 for sc in st["scenes"]:
     words=sc["text"].split();n=len(words);vo=sc.get("vo");t0=acc+(.12 if vo else .25);t1=(t0+vo-.05) if vo else acc+sc["dur"]-.15
     wts=[len(w.strip('*'))+2.5+(4 if w.rstrip('*')[-1:] in '.,?!' else 0) for w in words];tot=sum(wts);cum=0
     for i,w in enumerate(words):
         emph=w.startswith("*");w=w.strip("*").replace("*","")
         a=t0+(t1-t0)*cum/tot;cum+=wts[i];b=t0+(t1-t0)*cum/tot if i<n-1 else acc+sc["dur"]-.05
-        ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},{'E' if emph else 'W'},,0,0,0,,{{\\pos(540,1180)\\fscx70\\fscy70\\t(0,90,\\fscx100\\fscy100)}}{w}")
+        if TOP:
+            buf.append((a,b,w,emph));end=w[-1:] in '.,?!;:' or len(buf)>=3 or i==n-1
+            if end:
+                cw=lambda x:x[2].lower().rstrip('.,;:"').lstrip('"');txt=" ".join((f"{{\\c&H4AE1FF&}}{cw(x)}{{\\c&HFFFFFF&}}" if x[3] else cw(x)) for x in buf)
+                ass.append(f"Dialogue: 0,{ts(buf[0][0])},{ts(b)},T,,0,0,0,,{{\\pos(540,300)\\fad(40,0)}}{txt}");buf=[]
+        else: ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},{'E' if emph else 'W'},,0,0,0,,{{\\pos(540,1180)\\fscx70\\fscy70\\t(0,90,\\fscx100\\fscy100)}}{w}")
     cuts.append(acc);acc+=sc["dur"]
 open(f"{out}/caps.ass","w").write("\n".join(ass)+"\n")
 # ---- music: simple original loop, mood-based

@@ -136,7 +136,7 @@ class Story:
         if os.path.exists(path):
             old = json.load(open(path))
             for a, b in zip(st['scenes'], old.get('scenes', [])):
-                if a['text'] == b['text'] and a.get('vparts') == b.get('vparts') and 'vo' in b: a['vo'] = b['vo']; a['dur'] = b['dur']
+                if a['text'] == b['text'] and a.get('vparts') == b.get('vparts') and 'vo' in b: a['vo'] = b['vo']; a['dur'] = b['dur']; a['speech'] = b.get('speech', [])
         json.dump(st, open(path, 'w'), indent=1)
         mp = os.path.join(ROOT, 'meta.json')
         m = json.load(open(mp)); m[self.num] = self.meta

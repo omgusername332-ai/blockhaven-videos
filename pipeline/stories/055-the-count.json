@@ -1,9 +1,9 @@
 {
  "title": "The Water Tower Counts Us",
  "mood": "spooky",
- "v": 6,
- "voice": "am_echo*0.6+bm_fable*0.4",
- "speed": 1.08,
+ "v": 8,
+ "voice": "af_heart",
+ "speed": 1.1,
  "scenes": [
   {
    "set": "lane",
@@ -71,8 +71,9 @@
      "slot": 0
     }
    ],
-   "vo": 4.835,
-   "dur": 5.15
+   "vo": 4.751,
+   "dur": 5.01,
+   "speech": []
   },
   {
    "set": "field",
@@ -146,8 +147,9 @@
      "carry": true
     }
    ],
-   "vo": 3.315,
-   "dur": 3.64
+   "vo": 3.159,
+   "dur": 3.42,
+   "speech": []
   },
   {
    "set": "lane",
@@ -222,8 +224,9 @@
      "slot": 0
     }
    ],
-   "vo": 5.261,
-   "dur": 5.58
+   "vo": 5.264,
+   "dur": 5.52,
+   "speech": []
   },
   {
    "set": "room",
@@ -236,24 +239,25 @@
       0,
       -4.0
      ],
-     "anim": "hold",
+     "anim": "lookaround",
      "ry": 1.0,
      "face": {
       "expr": "worried"
      },
      "id": "dad",
      "look": {
-      "hairType": "short",
+      "hairType": "spiky",
       "hair": "#241812",
       "shirt": "#4f6a4f",
+      "shirtStyle": "sweater",
       "pants": "#3a3a3e",
-      "skin": "#e2b083"
+      "skin": "#cc8e69"
      }
     }
    ],
    "setOpts": {
     "night": true,
-    "wall": "#8a7a6a",
+    "wall": "#d8c8b0",
     "floor": "#6a4a30",
     "bare": true
    },
@@ -303,8 +307,9 @@
      "carry": true
     }
    ],
-   "vo": 2.956,
-   "dur": 3.28
+   "vo": 2.876,
+   "dur": 3.14,
+   "speech": []
   },
   {
    "set": "room",
@@ -317,18 +322,19 @@
       0,
       -3.8
      ],
-     "anim": "idle",
+     "anim": "stop",
      "ry": 0.2,
      "face": {
       "expr": "scared"
      },
      "id": "dad",
      "look": {
-      "hairType": "short",
+      "hairType": "spiky",
       "hair": "#241812",
       "shirt": "#4f6a4f",
+      "shirtStyle": "sweater",
       "pants": "#3a3a3e",
-      "skin": "#e2b083"
+      "skin": "#cc8e69"
      }
     },
     {
@@ -338,7 +344,7 @@
       0,
       -2.6
      ],
-     "anim": "scared",
+     "anim": "nervous",
      "ry": 0.6,
      "face": {
       "expr": "scared"
@@ -348,14 +354,16 @@
       "hairType": "long",
       "hair": "#4a2416",
       "shirt": "#6a86b8",
-      "pants": "#2a3040",
-      "skin": "#f0c597"
+      "shirtStyle": "sweater",
+      "pants": "#4a6a9a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
    "setOpts": {
     "night": true,
-    "wall": "#8a7a6a",
+    "wall": "#d8c8b0",
     "floor": "#6a4a30",
     "bare": true
    },
@@ -412,12 +420,13 @@
      "carry": true
     }
    ],
-   "vo": 3.526,
-   "dur": 3.85
+   "vo": 3.423,
+   "dur": 3.68,
+   "speech": []
   },
   {
    "set": "lane",
-   "text": "Thirty years ago, it said four hundred and *thirteen.* Mrs. Pike's husband knocked after his night shift. She didn't open.",
+   "text": "Thirty years ago, it said four hundred and *thirteen.* Old Mister Pike knocked after his night shift. His wife didn't open.",
    "actors": [
     {
      "char": "dad",
@@ -426,7 +435,7 @@
       0,
       -0.4
      ],
-     "anim": "idle",
+     "anim": "knock",
      "ry": 3.14,
      "face": {
       "expr": "neutral",
@@ -440,7 +449,7 @@
       "shirtStyle": "jacket",
       "jacket": "#2e3a46",
       "pants": "#2a2a30",
-      "skin": "#e8bc90"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -508,8 +517,9 @@
      "slot": 0
     }
    ],
-   "vo": 6.448,
-   "dur": 6.77
+   "vo": 6.273,
+   "dur": 6.53,
+   "speech": []
   },
   {
    "set": "lane",
@@ -535,7 +545,7 @@
       "shirtStyle": "jacket",
       "jacket": "#2e3a46",
       "pants": "#2a2a30",
-      "skin": "#e8bc90"
+      "skin": "#f5c99b"
      }
     },
     {
@@ -558,7 +568,7 @@
       "shirtStyle": "jacket",
       "jacket": "#2e3a46",
       "pants": "#2a2a30",
-      "skin": "#e8bc90"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -608,12 +618,13 @@
      "carry": true
     }
    ],
-   "vo": 3.044,
-   "dur": 3.36
+   "vo": 2.961,
+   "dur": 3.22,
+   "speech": []
   },
   {
    "set": "room",
-   "text": "I'm Theo. Every night at three, my little sister June and I count along at the window.",
+   "text": "I'm Tess. Every night at three, my little sister June and I count along at the window.",
    "actors": [
     {
      "char": "kid",
@@ -622,19 +633,21 @@
       0,
       -2.8
      ],
-     "anim": "talk",
+     "anim": "hips",
      "ry": 0.5,
      "face": {
       "expr": "smile"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     },
     {
@@ -644,7 +657,7 @@
       0,
       -2.6
      ],
-     "anim": "talk",
+     "anim": "clap",
      "ry": -0.5,
      "face": {
       "expr": "smile"
@@ -659,7 +672,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -668,7 +681,7 @@
     "furniture": [
      "rug"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -685,8 +698,9 @@
      "carry": true
     }
    ],
-   "vo": 4.522,
-   "dur": 4.84
+   "vo": 4.398,
+   "dur": 4.66,
+   "speech": []
   },
   {
    "set": "room",
@@ -714,7 +728,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     },
     {
@@ -724,19 +738,21 @@
       0,
       -0.4
      ],
-     "anim": "think",
+     "anim": "crossarms",
      "ry": 0.5,
      "face": {
       "expr": "smile"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -745,7 +761,7 @@
     "furniture": [
      "rug"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -763,7 +779,7 @@
      "June is six. She's terrified of the number seven, so she always skips it."
     ],
     [
-     "af_nicole",
+     "af_nicole~2.5@june",
      "Five, six, eight!"
     ]
    ],
@@ -787,8 +803,16 @@
      "slot": 1
     }
    ],
-   "vo": 4.965,
-   "dur": 5.29
+   "vo": 5.164,
+   "dur": 5.42,
+   "speech": [
+    [
+     3.982,
+     5.164,
+     "june",
+     "00386945677773113322224895100122111100001369874210000022100"
+    ]
+   ]
   },
   {
    "set": "room",
@@ -815,8 +839,9 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
-     }
+      "skin": "#f5c99b"
+     },
+     "keep": true
     },
     {
      "char": "kid",
@@ -825,19 +850,21 @@
       0,
       0.4
      ],
-     "anim": "idle",
+     "anim": "shrug",
      "ry": -0.9,
      "face": {
       "expr": "smile"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -846,7 +873,7 @@
     "furniture": [
      "bed"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -881,7 +908,7 @@
      "Every night I promised I'd teach her. Every night she said,"
     ],
     [
-     "af_nicole",
+     "af_nicole~2.5@june",
      "tomorrow."
     ]
    ],
@@ -897,8 +924,16 @@
      "carry": true
     }
    ],
-   "vo": 3.906,
-   "dur": 4.23
+   "vo": 3.647,
+   "dur": 3.91,
+   "speech": [
+    [
+     2.9,
+     3.647,
+     "june",
+     "0046422355798898632111321311100000000"
+    ]
+   ]
   },
   {
    "set": "field",
@@ -925,7 +960,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     },
     {
@@ -940,14 +975,16 @@
      "face": {
       "expr": "joy"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -1033,7 +1070,7 @@
      "That afternoon, on her swing, I finally did it."
     ],
     [
-     "af_nicole",
+     "af_nicole~2.5@june",
      "Seven!"
     ],
     [
@@ -1061,8 +1098,16 @@
      "slot": 1
     }
    ],
-   "vo": 5.76,
-   "dur": 6.08
+   "vo": 5.666,
+   "dur": 5.93,
+   "speech": [
+    [
+     2.63,
+     3.243,
+     "june",
+     "001222238899303366553210000000"
+    ]
+   ]
   },
   {
    "set": "field",
@@ -1146,8 +1191,9 @@
      "slot": 0
     }
    ],
-   "vo": 4.123,
-   "dur": 4.44
+   "vo": 4.006,
+   "dur": 4.27,
+   "speech": []
   },
   {
    "set": "lane",
@@ -1205,8 +1251,9 @@
      "carry": true
     }
    ],
-   "vo": 2.359,
-   "dur": 2.68
+   "vo": 1.837,
+   "dur": 2.1,
+   "speech": []
   },
   {
    "set": "room",
@@ -1226,11 +1273,12 @@
      },
      "id": "dad",
      "look": {
-      "hairType": "short",
+      "hairType": "spiky",
       "hair": "#241812",
       "shirt": "#4f6a4f",
+      "shirtStyle": "sweater",
       "pants": "#3a3a3e",
-      "skin": "#e2b083"
+      "skin": "#cc8e69"
      }
     },
     {
@@ -1240,7 +1288,7 @@
       0,
       -2.2
      ],
-     "anim": "idle",
+     "anim": "nervous",
      "ry": 0.4,
      "face": {
       "expr": "worried"
@@ -1250,8 +1298,10 @@
       "hairType": "long",
       "hair": "#4a2416",
       "shirt": "#6a86b8",
-      "pants": "#2a3040",
-      "skin": "#f0c597"
+      "shirtStyle": "sweater",
+      "pants": "#4a6a9a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     },
     {
@@ -1261,25 +1311,27 @@
       0,
       -1.6
      ],
-     "anim": "idle",
+     "anim": "scared",
      "ry": -0.4,
      "face": {
       "expr": "worried"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
    "setOpts": {
     "night": true,
-    "wall": "#8a7a6a",
+    "wall": "#d8c8b0",
     "floor": "#6a4a30",
     "furniture": [
      "sofa",
@@ -1298,8 +1350,9 @@
      "carry": true
     }
    ],
-   "vo": 3.591,
-   "dur": 3.91
+   "vo": 3.686,
+   "dur": 3.95,
+   "speech": []
   },
   {
    "set": "room",
@@ -1307,7 +1360,7 @@
    "actors": [],
    "setOpts": {
     "night": true,
-    "wall": "#8a7a6a",
+    "wall": "#d8c8b0",
     "floor": "#6a4a30",
     "bare": true
    },
@@ -1370,12 +1423,13 @@
      "carry": true
     }
    ],
-   "vo": 1.369,
-   "dur": 1.69
+   "vo": 1.031,
+   "dur": 1.29,
+   "speech": []
   },
   {
    "set": "lane",
-   "text": "Theo? It's so cold out here. Please let me in. It was June's voice.",
+   "text": "Tess? It's so cold out here. Please let me in. It was June's voice.",
    "actors": [
     {
      "char": "kid",
@@ -1384,7 +1438,7 @@
       0,
       -1.2
      ],
-     "anim": "idle",
+     "anim": "shiver",
      "ry": 3.14,
      "face": {
       "expr": "sad"
@@ -1399,7 +1453,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -1458,8 +1512,8 @@
    "autoShots": false,
    "vparts": [
     [
-     "af_nicole",
-     "Theo? It's so cold out here. Please let me in."
+     "af_nicole~2.5@june2",
+     "Tess? It's so cold out here. Please let me in."
     ],
     [
      null,
@@ -1478,8 +1532,16 @@
      "carry": true
     }
    ],
-   "vo": 5.338,
-   "dur": 5.66
+   "vo": 4.355,
+   "dur": 4.61,
+   "speech": [
+    [
+     0.0,
+     3.154,
+     "june2",
+     "0002325898531012222110000000014374123333323689996200242112466678755533345432210121111223211211000000000000000122259999756432321013443100457756543321000000000"
+    ]
+   ]
   },
   {
    "set": "room",
@@ -1506,30 +1568,56 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
-     }
+      "skin": "#f5c99b"
+     },
+     "keep": true
     },
     {
      "char": "kid",
      "pos": [
+      6.4,
+      0,
+      1.8
+     ],
+     "anim": "walk",
+     "ry": -2.05,
+     "face": {
+      "expr": "worried"
+     },
+     "to": [
       3.9,
       0,
       0.4
      ],
-     "anim": "idle",
-     "ry": -0.9,
-     "face": {
-      "expr": "shock"
-     },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
-     }
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
+     },
+     "toAt": [
+      0,
+      0.35
+     ],
+     "animAt": [
+      [
+       1.4,
+       "gasp",
+       {
+        "expr": "shock"
+       }
+      ]
+     ],
+     "ryTo": -0.9,
+     "turnAt": [
+      0.33,
+      0.45
+     ]
     }
    ],
    "setOpts": {
@@ -1537,7 +1625,7 @@
     "furniture": [
      "bed"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -1611,8 +1699,9 @@
      "carry": true
     }
    ],
-   "vo": 3.765,
-   "dur": 4.09
+   "vo": 3.87,
+   "dur": 4.13,
+   "speech": []
   },
   {
    "set": "room",
@@ -1639,8 +1728,9 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
-     }
+      "skin": "#f5c99b"
+     },
+     "keep": true
     },
     {
      "char": "kid",
@@ -1654,14 +1744,16 @@
      "face": {
       "expr": "scared"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -1670,7 +1762,7 @@
     "furniture": [
      "bed"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -1725,8 +1817,9 @@
      "slot": 1
     }
    ],
-   "vo": 2.652,
-   "dur": 2.97
+   "vo": 2.595,
+   "dur": 2.85,
+   "speech": []
   },
   {
    "set": "room",
@@ -1744,14 +1837,16 @@
      "face": {
       "expr": "worried"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     },
     {
@@ -1775,8 +1870,9 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
-     }
+      "skin": "#f5c99b"
+     },
+     "keep": true
     }
    ],
    "setOpts": {
@@ -1784,7 +1880,7 @@
     "furniture": [
      "bed"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -1819,7 +1915,7 @@
      "So I did the only test I could think of."
     ],
     [
-     "am_echo",
+     "af_heart@tess",
      "Count to ten."
     ]
    ],
@@ -1844,8 +1940,16 @@
      "carry": true
     }
    ],
-   "vo": 3.277,
-   "dur": 3.6
+   "vo": 2.895,
+   "dur": 3.16,
+   "speech": [
+    [
+     2.187,
+     2.895,
+     "tess",
+     "00158997550033641041155433322222200"
+    ]
+   ]
   },
   {
    "set": "room",
@@ -1872,8 +1976,9 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
-     }
+      "skin": "#f5c99b"
+     },
+     "keep": true
     }
    ],
    "setOpts": {
@@ -1881,7 +1986,7 @@
     "furniture": [
      "bed"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -1928,7 +2033,7 @@
      "The June in bed counted perfectly."
     ],
     [
-     "af_nicole",
+     "af_nicole~2.5@june",
      "One, two, three, four, five, six, seven, eight, nine, ten."
     ]
    ],
@@ -1952,12 +2057,20 @@
      "slot": 1
     }
    ],
-   "vo": 6.195,
-   "dur": 6.51
+   "vo": 5.915,
+   "dur": 6.17,
+   "speech": [
+    [
+     2.01,
+     5.915,
+     "june",
+     "002347984110002574249898753100000243359999997411101114787889641100001244685643211101244433222100122221100123333558686213522110000000000000235741000000000000000000000036654444433332101342211111000"
+    ]
+   ]
   },
   {
    "set": "lane",
-   "text": "Through the front door: One, two, three, four, five, six... eight.",
+   "text": "Through the front door: One, two, three, four, five, six, eight.",
    "actors": [
     {
      "char": "kid",
@@ -1966,7 +2079,7 @@
       0,
       -1.2
      ],
-     "anim": "talk",
+     "anim": "idle",
      "ry": 3.14,
      "face": {
       "expr": "smile"
@@ -1981,7 +2094,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -2038,8 +2151,8 @@
      "Through the front door:"
     ],
     [
-     "af_nicole",
-     "One, two, three, four, five, six... eight."
+     "af_nicole~2.5@june2",
+     "One, two, three, four, five, six, eight."
     ]
    ],
    "hud": [
@@ -2062,8 +2175,16 @@
      "slot": 1
     }
    ],
-   "vo": 4.44,
-   "dur": 4.76
+   "vo": 3.62,
+   "dur": 3.88,
+   "speech": [
+    [
+     1.048,
+     3.62,
+     "june2",
+     "01234477431147733998995210000000223349997544310000001256567644321100001257586655322100014544322220000223232100012448731000000110"
+    ]
+   ]
   },
   {
    "set": "room",
@@ -2076,25 +2197,27 @@
       0,
       -3.4
      ],
-     "anim": "idle",
+     "anim": "nod",
      "ry": -0.3,
      "face": {
       "expr": "happy"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
    "setOpts": {
     "night": true,
-    "wall": "#8a7a6a",
+    "wall": "#d8c8b0",
     "floor": "#6a4a30",
     "bare": true
    },
@@ -2144,8 +2267,9 @@
      "carry": true
     }
    ],
-   "vo": 2.476,
-   "dur": 2.8
+   "vo": 2.354,
+   "dur": 2.61,
+   "speech": []
   },
   {
    "set": "lane",
@@ -2162,14 +2286,16 @@
      "face": {
       "expr": "cry"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     },
     {
@@ -2194,7 +2320,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -2244,8 +2370,9 @@
      "carry": true
     }
    ],
-   "vo": 3.503,
-   "dur": 3.82
+   "vo": 3.305,
+   "dur": 3.56,
+   "speech": []
   },
   {
    "set": "room",
@@ -2257,7 +2384,7 @@
      "bed",
      "desk"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5,
@@ -2308,8 +2435,9 @@
      "slot": 0
     }
    ],
-   "vo": 3.703,
-   "dur": 4.02
+   "vo": 3.595,
+   "dur": 3.85,
+   "speech": []
   },
   {
    "set": "room",
@@ -2322,7 +2450,7 @@
       0,
       -1
      ],
-     "anim": "idle",
+     "anim": "cry",
      "ry": 0.3,
      "face": {
       "expr": "laughcry"
@@ -2332,8 +2460,10 @@
       "hairType": "long",
       "hair": "#4a2416",
       "shirt": "#6a86b8",
-      "pants": "#2a3040",
-      "skin": "#f0c597"
+      "shirtStyle": "sweater",
+      "pants": "#4a6a9a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     },
     {
@@ -2350,17 +2480,18 @@
      },
      "id": "dad",
      "look": {
-      "hairType": "short",
+      "hairType": "spiky",
       "hair": "#241812",
       "shirt": "#4f6a4f",
+      "shirtStyle": "sweater",
       "pants": "#3a3a3e",
-      "skin": "#e2b083"
+      "skin": "#cc8e69"
      }
     }
    ],
    "setOpts": {
     "night": true,
-    "wall": "#8a7a6a",
+    "wall": "#d8c8b0",
     "floor": "#6a4a30",
     "furniture": [
      "sofa",
@@ -2379,8 +2510,9 @@
      "carry": true
     }
    ],
-   "vo": 4.285,
-   "dur": 4.61
+   "vo": 4.218,
+   "dur": 4.48,
+   "speech": []
   },
   {
    "set": "room",
@@ -2398,14 +2530,16 @@
      "face": {
       "expr": "smile"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     },
     {
@@ -2415,7 +2549,7 @@
       0,
       -2.6
      ],
-     "anim": "talk",
+     "anim": "idle",
      "ry": -0.5,
      "face": {
       "expr": "smile"
@@ -2430,7 +2564,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -2439,7 +2573,7 @@
     "furniture": [
      "rug"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -2450,7 +2584,7 @@
      "June held my hand at the window, and we counted along."
     ],
     [
-     "af_nicole",
+     "af_nicole~2.5@june2",
      "Five, six..."
     ]
    ],
@@ -2466,8 +2600,16 @@
      "carry": true
     }
    ],
-   "vo": 3.826,
-   "dur": 4.15
+   "vo": 3.771,
+   "dur": 4.03,
+   "speech": [
+    [
+     2.865,
+     3.771,
+     "june2",
+     "001698699655665421112211124565420011221110000"
+    ]
+   ]
   },
   {
    "set": "room",
@@ -2494,7 +2636,7 @@
       "stripe": "#ffffff",
       "pants": "#f2d36b",
       "shoes": "#f4f4f4",
-      "skin": "#f0c597"
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -2503,7 +2645,7 @@
     "furniture": [
      "rug"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -2545,7 +2687,7 @@
      "She looked up at me and smiled."
     ],
     [
-     "af_nicole",
+     "af_nicole~2.5@june2",
      "Eight."
     ]
    ],
@@ -2561,8 +2703,16 @@
      "carry": true
     }
    ],
-   "vo": 2.477,
-   "dur": 2.8
+   "vo": 2.178,
+   "dur": 2.44,
+   "speech": [
+    [
+     1.669,
+     2.178,
+     "june2",
+     "0249975421000012110000000"
+    ]
+   ]
   },
   {
    "set": "room",
@@ -2575,18 +2725,20 @@
       0,
       -2
      ],
-     "anim": "idle",
+     "anim": "gasp",
      "face": {
       "expr": "scared"
      },
-     "id": "theo",
+     "id": "tess",
      "look": {
-      "hairType": "messy",
-      "hair": "#18161c",
+      "hairType": "long",
+      "hair": "#5a3420",
       "shirt": "#b8283a",
+      "shirtStyle": "hoodie",
       "hood": "#8e1f2d",
-      "pants": "#1c1c22",
-      "skin": "#f0c597"
+      "pants": "#3a5a8a",
+      "pantsStyle": "jeans",
+      "skin": "#f5c99b"
      }
     }
    ],
@@ -2595,7 +2747,7 @@
     "furniture": [
      "rug"
     ],
-    "wall": "#5a6a8a",
+    "wall": "#a8b8d8",
     "floor": "#7a5a3a",
     "blanket": "#c9a24a",
     "bedX": 0.5
@@ -2650,8 +2802,9 @@
      "carry": true
     }
    ],
-   "vo": 3.404,
-   "dur": 5.2
+   "vo": 3.322,
+   "dur": 5.2,
+   "speech": []
   }
  ]
 }

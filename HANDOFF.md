@@ -47,20 +47,49 @@ Already posted once: https://www.youtube.com/watch?v=1wASU-SZUuk (old version of
 - Posted: 002 https://www.youtube.com/watch?v=NL1A_lBJiJQ (2026-12-10). 001 remake not posted (old 001 already up).
 - New approved videos: copy master to repo root as NNN.mp4, commit, append NNN to `queue`.
 
-## Owner style feedback (2026-12-10) — APPLY TO ALL NEW STORIES
-Owner shared two viral references (millions of views): an epic "golden scarf scholars" story (great storytelling + animation) and a comedy "town where everyone is named Adrian" story. Owner: "stories should have good animation, attention to detail and good character development."
-What made them work (from frame study):
-- FIRST-PERSON narrator ("I"), a protagonist with a distinctive look that never changes, and a small named cast with distinct designs (rival/mentor, best friend, parent).
-- Character arc: a flaw or habit is set up early (e.g. studying alone at night) and pays off in the climax; the rival shows his true colors; the ending changes how the world treats the hero.
-- One strong premise with a RUNNING VISUAL GAG in almost every shot (name tags, labels, signs, doghouse with the name) and a twist ending that flips the premise.
-- Characters DO things in every shot (carry, throw, build, hide, hug), not just stand and talk; reaction close-ups with big expressions; over-the-shoulder conversation shots.
-- Mood lighting: warm candles/torches at night, glowing accessories, sparkles on magic moments; busy detailed sets with readable signs.
-Engine v4 additions (2026-12-10), use them for detail/character identity:
-- look: hairType 'messy'|'ponytail'|'bob' (plus spiky/buns/bald/short/bun/long); hat 'bucket'|'beanie'|'wizard'|'crown'|'police'|'top' (+hatColor, hatBand); robe:'#color' (long coat); scarf:'#color' + scarfGlow:0..1; tag:'NAME' (HELLO my name is sticker on chest).
-- actor hold={'type':'book', ...prop opts, 'off':[x,y,z], 'rot':[..], 'hand':'left'} attaches a prop to the hand.
-- anims: carry, think, hug, throw, dance, cry, hold, sneak (plus idle talk walk run wave shock scared cheer sad frozen sit sleep fly point facepalm laugh).
-- props: candle (flickering point light), torch (flickering, big light), nametag (text=...).
-- actor flags: flat=True (paper-thin, e.g. a shadow on a wall; use rx=-1.57 and y>=.2 to lay it on the sidewalk), noFace=True, keep=True (never auto-hidden as a camera blocker; npc and shadow chars are otherwise hidden when on the camera line).
+## ROBLOX STYLE — the only style (owner, 2026-12-12: "forget all previous stuff")
+Every older model/look note (v4 chunky toys, v5, v6 avatar, v6.1, v7 hair/street notes, Hero/Grandpa/Shadow designs) is retired.
+Copy the look of the owner's Roblox story reference videos (made in Roblox Studio). Match these points:
+
+**Characters (classic R6 Roblox avatars)**
+- Blocky R6 body: torso 2x2x1, arms and legs 1x2x1 flush against the torso, no elbows/knees, hands are the bottom of the arm.
+- Head: short rounded cylinder (classic Roblox head), a bit narrower than the torso is tall; neck hidden.
+- Skin: classic Roblox tones (light orange #f5c99b, nougat #cc8e69, brown #8a5a3c, pale #f8d9c0, and the bright yellow #f5cd30 for the "noob" look).
+- Faces: classic Roblox face decals, thin black lines and dots: small oval eyes + thin smile, plus frown, open "O" mouth,
+  angry brows, worried brows, grin with teeth, crying, red glowing eyes for creepy. No pupils/highlights, no blush.
+- Clothes: classic shirt/pants templates WITH baked shading: soft dark fold lines and wrinkles, side shadows, ribbed cuffs
+  and hem on sweaters, knit/denim/plaid fabric texture, seams, hoodie strings + pocket, small logos, jeans with highlight
+  and creases, two-tone shoes with white soles. Never flat untextured colour.
+- Hair: Roblox UGC hair meshes: chunky layered anime clumps (spiky blue/brown boy hair, swoopy side fringe, long layered
+  girl hair with strands, buns), strand lines painted in, a glossy highlight band. Hair sits ON the head, never through it.
+- Accessories: scarves, caps, beanies, glasses, backpacks like real avatar items.
+- Material: Roblox SmoothPlastic (smooth, slightly glossy, no metal).
+
+**Animation (Roblox default animation pack, then smoothed)**
+- Walk: legs swing about +-45 deg, arms swing opposite, slight bob; idle: gentle breathing sway; actions are short R6
+  emotes (wave, point, cheer, cross arms, sit, hug, scared, cry). Snappy but eased, never frozen.
+
+**Lighting (Roblox "Future" lighting)**
+- Day: bright saturated blue sky gradient with puffy white clouds, strong white sun, crisp shadows, light bloom, high
+  ambient so nothing is muddy. Night: deep blue moonlit ambient (still readable), warm lamp/window glow pools, stars, moon.
+  Interiors: bright, clean, evenly lit (plain painted walls, white trim, wood floors), even at night.
+
+**Worlds (Brookhaven / Bloxburg-style towns)**
+- Siding houses with white trim, porches with railings, picket fences, cobblestone or asphalt streets with sidewalks,
+  Victorian lampposts, round bright trees, real grass, schools of red brick, simple shops; props are clean low-poly Roblox parts.
+
+**Camera / edit**
+- Wide lens close to the actors (fov ~60-70, low or eye-level, slight handheld drift), a cut every 1.5-2.5 s,
+  frequent face close-ups, over-the-shoulder shots, a few top-down or dramatic low shots.
+- Captions: short lowercase phrases at the top, white bold with black outline.
+
+**Story / voice** (unchanged): first-person suspense recipe, female AI narrator (Kokoro af_heart, speed ~1.1, pitch ~185 Hz
+like the refs), character lines `<<voice~semitones@actorId|line>>` so only the speaker's mouth moves.
+
+**Engine tools for this style** (st.v = 8): anims idle talk walk run sneak wave point cheer clap crossarms hips shrug nod
+headshake knock peek lookaround listen nervous scared shiver flinch gasp hidefce cry hug sit sitbed kneel sleep stop beckon reach.
+Actor timing: `toAt=[u0,u1]` (walk only in that part of the scene), `ryTo` + `turnAt=[u0,u1]` (smooth turn), `animAt=[[sec, anim, face]]`.
+Lip-sync: tts.py writes `speech` per scene from `<<voice~pitch@actorId|line>>`; only that actor's mouth moves.
 
 ## Review step (owner request 2026-12-11): before rendering any story, have a separate Claude agent review it
 Spawn a general-purpose agent that reads the story_src file + out/NNN/preview_s.jpg and HANDOFF style notes, scores it and lists concrete fixes; apply fixes, re-preview, then render. Reviewer's rules:
@@ -73,42 +102,10 @@ Spawn a general-purpose agent that reads the story_src file + out/NNN/preview_s.
 ## No z-fighting (owner request 2026-12-11)
 Engine now uses logarithmicDepthBuffer and camera near .25 / far 400. When placing props, never put two surfaces in the same plane: decals/signs/tags/windows sit >= 0.03 in front of the surface they are on, stacked boxes must not share faces, a prop on a table needs y = table top + half its height (+0.01). Check close-ups in dbg frames for flicker/striping before rendering; the reviewer agent should flag it too.
 
-## v5 style (owner request 2026-12-11, from 2 more viral refs: "insect war swordsman" + "town where everything ALMOST happens")
-Owner: "stories should be detailed and have development, interesting, a good start to hook the viewer; smoother animation; more detail in the surroundings; voice should sound like the refs; pay attention to detail and meme references."
-Story recipe (both refs follow it):
-1. Line 1 = the world rule as fact: "In this town/world, ___." Then a RAPID montage (1-2 s per example) of the rule in action, each with a visible gag + sound.
-2. "I'm NAME." + a quantified history of the flaw ("49 to 50", "minus ten thousand"), then a NAMED rival (Chad-type) who wins effortlessly.
-3. Stakes with a number/deadline (DAY 1/7, one rule that must never be broken), a mentor/best-friend line that sets up the flip.
-4. Escalating attempts (each fails with a sound gag), a low point, then the climax where the flaw flips into the win.
-5. Twist + callback payoff (the rival gets the hero's old embarrassment), a short meme button line at the end.
-- Meme-aware lines in the narrator's voice (e.g. "Bro got rizzed by a bug", "Then parry this", "Chad's face? Priceless", "aura", "NPC", "K."). Keep them short and on a beat; never explain the joke.
-- Character voice lines: write `<<voice|line>>` inside scene text (e.g. `<<am_onyx|Nice weather.>>`, `<<af_kore|Bro.>>`, `<<am_puck|Thanks, Mom.>>`). tts.py voices them separately.
-- Meme SFX: scene `sfx=[[t_seconds, name, vol]]`, names: boom (vine boom), bong, ding, pop, whoosh, slash, scratch (record scratch), sad (trombone), crunch, cheer, gasp. One every 1-2 scenes, on the punchline word.
-Voice: narrator = Kokoro blend `am_echo*0.6+bm_fable*0.4`, speed 1.24 (~220 wpm; ref 235 wpm). Chosen by speaker-embedding similarity to the refs (am_michael scored lowest of the male voices). Set via Story(..., voice=..., speed=...).
-Engine v5: pose crossfade between anims (smooth, 0.32 s; actor `blend` overrides), softer cut punch-in; outdoor backdrop on every outdoor set (snow-capped mountain range, pine hills, close pine ring, grass tufts, flowers; `backdrop:false` to disable); street has 13 houses with chimneys + picket fences + a second row; rooms are taller with ceiling, wallpaper/wainscot, curtains, ceiling lamp, window view, walls extended toward the camera (no more lavender void above walls); auto-shots favour medium/wide (close-up distance 6.6).
-Aura-style floating label: actor `aura=-47000` (number or text like 'NPC'), `auraTo`, `auraAt=[u0,u1]` counts it; crowds take `auras=[...]`.
-Framing rule: portrait 9:16 = narrow horizontal view (~4 units wide at 10 units). Keep foreground actors out of the camera line; check every shot with dbg.js (now writes to $SCR or out/_dbg; DW=360 for bigger frames).
-Gotchas: crowds must be passed as `crowd=CR(...)` (a positional CR breaks the engine); FX `at` <= 1 is a FRACTION of the scene, > 1 is seconds (sfx times are always seconds).
-
-## v5 loop workflow (2026-12-11, owner asleep: "keep making videos until tokens run out")
+## Story workflow (one video at a time, only when the owner asks)
 1. Write `pipeline/story_src/NNN.py` (v5 recipe above). Use the per-story `cam(..., k=1.3)` wrapper (pulls manual cameras back; portrait is narrow) and `scam` (k=1) for stage shots.
 2. `python3 story_src/NNN.py && python3 tts.py NNN-slug && node preview.js NNN-slug`, look at out/NNN/preview_s.jpg, fix, then spawn the reviewer agent (rules in "Review step"), apply fixes, check key beats with `SCR=... node dbg.js NNN-slug t1,t2`.
 3. Queue render: `./rq.sh NNN-slug` (waits for running renders). Chain after a specific one: `until grep -q RENDER_END out/PREV/render.log; do sleep 15; done; ./rq.sh NNN-slug`. Render ~3 fps at 720p (a 2-min Short ~20-25 min).
 4. After RENDER_END: `python3 review.py NNN-slug` (look at review.jpg), then `python3 pub2.py NNN-slug` (720p copy + queue.json in scratchpad pub/, updates pipeline/page2.json), copy final.mp4 to repo root NNN.mp4, append to posting.json queue, publish_files to queue page 2 (PjERLnf72W4UpTHX35j3qN) with NNN.mp4, NNN.jpg, queue.json; commit + push.
 Stage set: keep the audience at z 8.5-12.5 and wide cameras high (y 11-12, z 19) or the audience blocks the stage. Props: dragon, fire, bubbles (animated); actors take show=[u0,u1]; SFX also fanfare, jaws, banjo, elevator, remix.
 
-## v6 style: blocky avatar look (owner request 2026-12-11, from a "Roblox-like characters" reference)
-Owner: "change the style to be like this, kinda like roblox characters, then change the pfp and banner accordingly."
-- Engine default is now `style:'avatar'` (story key `style`, or `?style=classic` URL param for the old chunky look). Characters: R6-like proportions (torso 2x2x1, limbs .98x2x1 touching, small sharp bevel), rounded-CYLINDER head with a simple decal face (small dark oval eyes, thin smile, light blush) wrapped on the front, plastic shading.
-- Clothing is drawn as canvas textures, not extra boxes: shirt with collar/folds, hoodie (pocket + strings) when `hood`, stripes when `stripe`, belt + waistband, sleeves + skin hands on arms, shoes as the bottom of the legs. New look keys: `shirtStyle` tee|hoodie|stripes|dots|plaid|jacket, `jacket:'#c'`, `vest:'#c'` (safety vest), `tie:'#c'`, `print:'TEXT'` + `printColor` (chest print), `sleeveLen` 0..1.
-- Hair/hats/goggles sit in a scaled head group (same hairType/hat options); `spiky` now has real cone spikes.
-- World: blue daytime sky, grey brick pavers on the sidewalk, concrete/glass shop fronts. Captions: white Comic Neue Bold with a black outline (emphasis words yellow), font in pipeline/fonts (setup.sh installs it).
-- Channel art: `node channel_art.js ../channel_art && python3 channel_art.py ../channel_art` renders channel_art/pfp.png (800x800) and banner.png (2560x1440) from stories/_pfp.json and _banner.json with the engine itself.
-
-## v6.1 total revamp (owner request 2026-12-12, 3 Roblox story refs; "forget the old model style")
-Roblox Studio can't run in the cloud container (needs Windows/Mac + login + GUI), so the three.js engine was rebuilt to the Roblox look:
-- Characters: R6 blocky avatars, solid-colour clothes with a faint knit texture (long sleeves by default, `shortSleeves:true` for tees), sneakers with white soles, rounded-cylinder head with a TINY classic face (two small black ovals + thin smile), anime hair meshes (hairAV: spiky cones, messy strands with a fringe, long/bob/ponytail panels, buns). The face is a front decal: never frame a pure profile or the back of a head; turn actors 3/4 to camera (ry ~1.0 toward a camera on the right).
-- World: new sets `lane` (row of 2-storey wood-siding townhouses, shingle roofs, framed windows, flower boxes, mailboxes, Victorian lamp posts `vlamp` with real light, slab sidewalk, asphalt or `cobble:true`, barrels) and `field` (9000 instanced grass blades, `path`, trees, distant houses, `tall`). Props `wtower` (water tower with town name, loudspeaker, `on` red glow, `h`), `swing`, `lantern` (light=True, power, range). Night fog is short: keep far props within ~40 units.
-- Look: UnrealBloom post-processing for avatar style (`?post=0` to disable, `?bloom=` strength), camera handheld micro-drift and Roblox stiff-limb walk for story v>=6, no comedy reaction-pops for v>=6.
-- Captions for v>=6: 2-3 word lowercase phrases at the TOP (Inter Display bold, white, thin black outline), emphasis words yellow (`caps:'word'` for the old style).
-- Story recipe (from the refs, esp. the quiet horror ones): line 1 = a strange town rule as plain first-person fact; hyper-specific numbers and objects; one tiny creepy vignette; a named family member who carries the emotion; a small habit planted early (and a quiet moment that changes it) that flips in the LAST line so the whole story rereads; calm narration (speed ~1.08), short sentences, no meme jokes. First v6 story: 055 The Water Tower Counts Us.

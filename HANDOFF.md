@@ -3,7 +3,7 @@
 Read this first, then read the Hive Notes vault (the project's memory) before doing anything.
 
 ## Owner's standing rules
-- Keep making Blockhaven story Shorts until tokens run out. Never stop to ask questions; pick sensible defaults.
+- 2026-12-12 OWNER: STOP all loops. Do NOT keep making Shorts on your own; make only the videos the owner asks for, then stop. (The old "keep going until tokens run out" rule is cancelled.)
 - Do NOT post anything to YouTube until the owner says "post". Save every finished Short with title, description and hashtags.
 - Genres in rotation: scary, funny, underdog, superpower, heartwarming. Mostly original; inspiration allowed.
 - No two stories the same (similar is fine). Check the Hive note "Story Log" before writing; add every new story to it.

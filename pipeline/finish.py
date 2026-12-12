@@ -9,8 +9,23 @@ ass=["[Script Info]","ScriptType: v4.00+","PlayResX: 1080","PlayResY: 1920","","
 "Style: E,Inter Display Black,136,&H00FFFFFF,&H00FFFFFF,&H00301217,&H00301217,-1,0,0,0,100,100,0,0,1,11,7,5,60,60,0,1",
 "","[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 acc=0;cuts=[]
+V5=st.get('v',0)>=5
+if V5:  # refs style: white lowercase phrase chunks (<=3 words), black outline, timed to the real speech
+    ass[8]="Style: W,Inter Display Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1"
+    ass[9]="Style: E,Inter Display Black,86,&H004FFFE9,&H004FFFE9,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1"
 for sc in st["scenes"]:
-    words=sc["text"].split();n=len(words);vo=sc.get("vo");t0=acc+(.12 if vo else .25);t1=(t0+vo-.05) if vo else acc+sc["dur"]-.15
+    words=sc["text"].split();n=len(words);vo=sc.get("vo");off=sc.get("voOff",.12)
+    if V5 and sc.get("words") and len(sc["words"])==n:
+        wt=sc["words"];chunks=[];cur=[]
+        for i,w in enumerate(words):
+            cur.append(i)
+            if len(cur)>=3 or w.rstrip('*"')[-1:] in '.,?!;:' or i==n-1:chunks.append(cur);cur=[]
+        for ci,ch in enumerate(chunks):
+            a=acc+off+wt[ch[0]][0];b=acc+off+(wt[chunks[ci+1][0]][0] if ci+1<len(chunks) else sc["dur"]-.02)
+            txt=" ".join(("{\\c&H4FFFE9&}"+words[i].strip("*").lower()+"{\\c&HFFFFFF&}") if words[i].startswith("*") else words[i].lower() for i in ch)
+            ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},W,,0,0,0,,{{\\pos(540,560)\\fscx86\\fscy86\\t(0,80,\\fscx100\\fscy100)}}{txt}")
+        cuts.append(acc);acc+=sc["dur"];continue
+    t0=acc+(off if vo else .25);t1=(t0+vo-.05) if vo else acc+sc["dur"]-.15
     wts=[len(w.strip('*'))+2.5+(4 if w.rstrip('*')[-1:] in '.,?!' else 0) for w in words];tot=sum(wts);cum=0
     for i,w in enumerate(words):
         emph=w.startswith("*");w=w.strip("*").replace("*","")
@@ -53,7 +68,7 @@ for i,sc in enumerate(st['scenes']):
     if os.path.exists(vp) and sc.get('vo'):
         v,vsr=_sf.read(vp)
         if vsr!=SR: v=np.interp(np.linspace(0,len(v),int(len(v)*SR/vsr),endpoint=False),np.arange(len(v)),v)
-        s0=int((acc2+.12)*SR);v=v[:max(0,N-s0)];voice[s0:s0+len(v)]+=v
+        s0=int((acc2+sc.get('voOff',.12))*SR);v=v[:max(0,N-s0)];voice[s0:s0+len(v)]+=v
     acc2+=sc['dur']
 if voice.any():
     env=np.convolve(np.abs(voice),np.ones(4410)/4410,'same');duck=1-0.6*np.clip(env*12,0,1)

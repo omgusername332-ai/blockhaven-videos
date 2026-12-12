@@ -1,9 +1,9 @@
 {
  "title": "Our House Is a Ghost Hotel",
  "mood": "funny",
- "v": 3,
- "voice": "am_michael",
- "speed": 1.16,
+ "v": 5,
+ "voice": "am_eric",
+ "speed": 0.9,
  "scenes": [
   {
    "set": "room",
@@ -106,8 +106,8 @@
      "slot": 0
     }
    ],
-   "vo": 6.019,
-   "dur": 6.34
+   "vo": 5.16,
+   "dur": 5.28
   },
   {
    "set": "room",
@@ -177,8 +177,8 @@
      "carry": true
     }
    ],
-   "vo": 8.203,
-   "dur": 8.52
+   "vo": 6.86,
+   "dur": 6.98
   },
   {
    "set": "room",
@@ -307,8 +307,8 @@
      "carry": true
     }
    ],
-   "vo": 8.802,
-   "dur": 9.12
+   "vo": 7.85,
+   "dur": 7.97
   },
   {
    "set": "room",
@@ -407,6 +407,13 @@
     ]
    },
    "autoShots": false,
+   "speakAt": [
+    [
+     0.0,
+     1.0,
+     "me"
+    ]
+   ],
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -417,8 +424,8 @@
      "carry": true
     }
    ],
-   "vo": 5.348,
-   "dur": 5.67
+   "vo": 4.66,
+   "dur": 4.78
   },
   {
    "set": "room",
@@ -509,8 +516,8 @@
      "slot": 0
     }
    ],
-   "vo": 6.913,
-   "dur": 7.23
+   "vo": 5.92,
+   "dur": 6.04
   },
   {
    "set": "room",
@@ -627,8 +634,8 @@
      "slot": 1
     }
    ],
-   "vo": 6.823,
-   "dur": 7.14
+   "vo": 5.93,
+   "dur": 6.05
   },
   {
    "set": "room",
@@ -672,22 +679,31 @@
     {
      "char": "kid",
      "pos": [
-      3.6,
+      6.2,
       0,
-      1.6
+      2.6
      ],
-     "anim": "idle",
+     "anim": "walk",
      "ry": -0.7,
      "face": {
       "expr": "smug"
      },
+     "to": [
+      3.6,
+      0,
+      1.6
+     ],
      "id": "me",
      "look": {
       "hairType": "messy",
       "hair": "#3a2a20",
       "shirt": "#3aa7c9",
       "tag": null
-     }
+     },
+     "toAt": [
+      0,
+      0.35
+     ]
     },
     {
      "char": "npc",
@@ -745,8 +761,8 @@
      "carry": true
     }
    ],
-   "vo": 6.583,
-   "dur": 6.9
+   "vo": 5.54,
+   "dur": 5.66
   },
   {
    "set": "room",
@@ -843,8 +859,8 @@
      "carry": true
     }
    ],
-   "vo": 5.698,
-   "dur": 6.02
+   "vo": 4.87,
+   "dur": 4.99
   },
   {
    "set": "room",
@@ -932,8 +948,8 @@
      "slot": 0
     }
    ],
-   "vo": 3.21,
-   "dur": 3.53
+   "vo": 3.14,
+   "dur": 3.26
   },
   {
    "set": "room",
@@ -1245,8 +1261,8 @@
      "slot": 0
     }
    ],
-   "vo": 7.422,
-   "dur": 7.74
+   "vo": 6.27,
+   "dur": 6.39
   },
   {
    "set": "room",
@@ -1301,6 +1317,13 @@
      "size": 38
     }
    ],
+   "speakAt": [
+    [
+     0.2,
+     1.0,
+     0
+    ]
+   ],
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -1310,8 +1333,8 @@
      "slot": 0
     }
    ],
-   "vo": 4.723,
-   "dur": 5.04
+   "vo": 4.1,
+   "dur": 4.22
   },
   {
    "set": "room",
@@ -1430,8 +1453,8 @@
      "carry": true
     }
    ],
-   "vo": 4.927,
-   "dur": 5.25
+   "vo": 4.3,
+   "dur": 4.42
   },
   {
    "set": "room",
@@ -1440,16 +1463,32 @@
     {
      "char": "mom",
      "pos": [
-      -1.6,
+      -4.4,
       0,
-      1
+      -2.6
      ],
-     "anim": "point",
+     "anim": "walk",
      "ry": 0.5,
      "face": {
       "expr": "angry"
      },
-     "id": "mom"
+     "to": [
+      -1.6,
+      0,
+      1
+     ],
+     "id": "mom",
+     "animAt": [
+      [
+       2.3,
+       "point",
+       null
+      ]
+     ],
+     "toAt": [
+      0,
+      0.32
+     ]
     },
     {
      "char": "npc",
@@ -1520,6 +1559,13 @@
     ]
    },
    "autoShots": false,
+   "speakAt": [
+    [
+     0.64,
+     1.0,
+     "mom"
+    ]
+   ],
    "hud": [
     {
      "text": "GHOSTS I CAN SEE:",
@@ -1530,8 +1576,8 @@
      "carry": true
     }
    ],
-   "vo": 5.704,
-   "dur": 6.02
+   "vo": 4.98,
+   "dur": 5.1
   },
   {
    "set": "room",
@@ -1637,8 +1683,8 @@
      "carry": true
     }
    ],
-   "vo": 5.783,
-   "dur": 6.1
+   "vo": 4.9,
+   "dur": 5.02
   },
   {
    "set": "room",
@@ -1699,8 +1745,8 @@
      "carry": true
     }
    ],
-   "vo": 3.446,
-   "dur": 3.77
+   "vo": 3.05,
+   "dur": 3.17
   },
   {
    "set": "room",
@@ -1709,22 +1755,38 @@
     {
      "char": "kid",
      "pos": [
-      -1.4,
+      -5.5,
       0,
-      1
+      2.6
      ],
-     "anim": "talk",
+     "anim": "walk",
      "ry": 0.5,
      "face": {
       "expr": "sad"
      },
+     "to": [
+      -1.4,
+      0,
+      1
+     ],
      "id": "me",
+     "animAt": [
+      [
+       2.0,
+       "talk",
+       null
+      ]
+     ],
      "look": {
       "hairType": "messy",
       "hair": "#3a2a20",
       "shirt": "#3aa7c9",
       "tag": null
-     }
+     },
+     "toAt": [
+      0,
+      0.3
+     ]
     },
     {
      "char": "pia",
@@ -1733,12 +1795,21 @@
       0,
       1
      ],
-     "anim": "idle",
+     "anim": "armscross",
      "ry": -0.5,
      "face": {
       "expr": "sad"
      },
      "id": "bean",
+     "animAt": [
+      [
+       4.4,
+       "idle",
+       {
+        "expr": "worried"
+       }
+      ]
+     ],
      "scale": 0.72,
      "look": {
       "hairType": "short",
@@ -1760,6 +1831,13 @@
     ],
     "blanket": "#3aa7c9"
    },
+   "speakAt": [
+    [
+     0.3,
+     0.62,
+     "me"
+    ]
+   ],
    "hud": [
     {
      "text": "TIMES I SAID SORRY:",
@@ -1769,8 +1847,8 @@
      "slot": 0
     }
    ],
-   "vo": 6.816,
-   "dur": 7.14
+   "vo": 5.56,
+   "dur": 5.68
   },
   {
    "set": "room",
@@ -1905,8 +1983,8 @@
      "carry": true
     }
    ],
-   "vo": 6.153,
-   "dur": 6.47
+   "vo": 5.03,
+   "dur": 5.15
   },
   {
    "set": "room",
@@ -2084,8 +2162,8 @@
      "slot": 1
     }
    ],
-   "vo": 8.652,
-   "dur": 8.97
+   "vo": 7.36,
+   "dur": 7.48
   },
   {
    "set": "room",
@@ -2200,8 +2278,8 @@
      "carry": true
     }
    ],
-   "vo": 5.973,
-   "dur": 6.29
+   "vo": 5.32,
+   "dur": 5.44
   }
  ]
 }

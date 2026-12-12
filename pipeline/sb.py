@@ -79,10 +79,10 @@ def cam(frm, look, to=None, lookTo=None, fov=42, **kw):
 
 
 class Story:
-    def __init__(self, num, slug, title, mood, genre, yt_title, desc, tags, voice='am_michael', speed=1.16):
+    def __init__(self, num, slug, title, mood, genre, yt_title, desc, tags, voice='am_michael', speed=1.16, v=3):
         self.num, self.slug, self.title, self.mood, self.genre = num, slug, title, mood, genre
         self.meta = {'t': yt_title, 'd': desc, 'h': tags, 'g': genre}
-        self.voice, self.speed = voice, speed
+        self.voice, self.speed, self.v = voice, speed, v
         self.scenes = []
         self.hud = {}  # slot -> badge carried between scenes
 
@@ -123,7 +123,7 @@ class Story:
     def save(self):
         name = f'{self.num}-{self.slug}'
         path = os.path.join(ROOT, 'stories', name + '.json')
-        st = {'title': self.title, 'mood': self.mood, 'v': 3, 'voice': self.voice, 'speed': self.speed, 'scenes': self.scenes}
+        st = {'title': self.title, 'mood': self.mood, 'v': self.v, 'voice': self.voice, 'speed': self.speed, 'scenes': self.scenes}
         # keep tts timing if the text did not change
         if os.path.exists(path):
             old = json.load(open(path))

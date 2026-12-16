@@ -99,3 +99,14 @@ Owner shared 3 reference Roblox story videos and asked for: exact blocky-avatar 
 - Captions v6 (finish.py): refs look = small bold white lowercase words at y=330, thin outline + soft shadow, no colour, no pop.
 - Vertical framing tip: horizontal view is narrow (fov 40 -> ~4.9 studs wide at 10 studs). Two-shots need ~12-13 studs; faces ~3.5-4.5. Story 048 uses helper F(target, dist, yaw, h) for cameras.
 - Story 048 "Grandpa's Clock" is the v6 sample.
+
+## Engine v7 (owner feedback 2026-12-16: "animation still choppy"; "more supernatural/fantasy, interesting start to finish")
+- Set story `v=7`. Motion fixes (all gated on v>=7):
+  - Inertialization replaces the joint low-pass: the Roblox animation plays at full strength; only a discontinuity (anim switch, idle/idle2 switch, loop wrap, speaker change, facing snap, or any joint jump >0.5 rad) leaves an offset that springs away in ~0.3 s.
+  - Walks (`to` with walk/run/sneak/push) use a trapezoid speed profile (0.38 s accel/decel, constant speed between) instead of ease-in-out, stride 3.4 studs per half-cycle, swing amount follows real speed.
+  - Facing turns smoothly into the travel direction and back to `ryEnd`/`ry` (0.34 s), no snapping.
+  - Listeners turn head (and a bit of body) toward whoever is speaking; the speaker glances at the nearest listener. `look2: False` on an actor disables it.
+  - Small weight-shift sway on idle/listen/talk/armscross/hold. No fov "punch" on cuts.
+- New props: crayondoor (open / openAt / openTo / openDur / light / power), drawing (kind dog|cake|rainbow|door|monster|empty|family), fridge, crayons, crayon (col), scribble (boiling black-crayon monster: h, w, reach, crouch, shiver, float, s, shrinkAt/shrinkTo), nightlight, rainbow. Props can define `userData.tick(t,u)` for per-frame animation.
+- New FX `gray` (colour drain): `{'type':'gray','s':.8}` or ramp `s0`->`s1` over `ramp` of the effect's duration.
+- Owner story direction: supernatural/fantasy premises with an exciting first line and escalating danger throughout; keep meaning/depth but avoid purely emotional "attachment" twists. Story 049 "The Crayon Door" is the v7 sample (reviewer fixes applied: fear rule planted early, Mom in danger, payoff from the rule, puppy gag in most scenes).

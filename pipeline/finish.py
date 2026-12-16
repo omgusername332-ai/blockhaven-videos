@@ -13,6 +13,9 @@ V5=st.get('v',0)>=5
 if V5:  # refs style: white lowercase phrase chunks (<=3 words), black outline, timed to the real speech
     ass[8]="Style: W,Inter Display Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1"
     ass[9]="Style: E,Inter Display Black,86,&H004FFFE9,&H004FFFE9,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1"
+V6=st.get('v',0)>=6
+if V6:  # v6 = exactly the refs' caption look: small bold white words high on screen, thin dark outline + soft shadow, no colour, no pop
+    ass[8]="Style: W,Inter Display,66,&H00FFFFFF,&H00FFFFFF,&H00202020,&H78000000,-1,0,0,0,100,100,0,0,1,2.6,2.2,5,60,60,0,1"
 for sc in st["scenes"]:
     words=sc["text"].split();n=len(words);vo=sc.get("vo");off=sc.get("voOff",.12)
     if V5 and sc.get("words") and len(sc["words"])==n:
@@ -23,6 +26,8 @@ for sc in st["scenes"]:
         for ci,ch in enumerate(chunks):
             a=acc+off+wt[ch[0]][0];b=acc+off+(wt[chunks[ci+1][0]][0] if ci+1<len(chunks) else sc["dur"]-.02)
             txt=" ".join(("{\\c&H4FFFE9&}"+words[i].strip("*").lower()+"{\\c&HFFFFFF&}") if words[i].startswith("*") else words[i].lower() for i in ch)
+            if V6:
+                txt=" ".join(words[i].replace("*","").lower().strip('"') for i in ch);ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},W,,0,0,0,,{{\\pos(540,330)}}{txt}");continue
             ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},W,,0,0,0,,{{\\pos(540,560)\\fscx86\\fscy86\\t(0,80,\\fscx100\\fscy100)}}{txt}")
         cuts.append(acc);acc+=sc["dur"];continue
     t0=acc+(off if vo else .25);t1=(t0+vo-.05) if vo else acc+sc["dur"]-.15

@@ -656,7 +656,7 @@ const PROPS={
 const lerp=(a,b,t)=>a+(b-a)*t;const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;const L3=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)];
 let cur=-1,cam=new THREE.PerspectiveCamera(40,W/H,.25,400),built={};
 function build(i){const sc=story.scenes[i];scene=new THREE.Scene();built={actors:[],props:[]};TOD.items=[];TOD.sky=null;ANIM.length=0;
- SETS[sc.set](sc.setOpts||{});
+ SETS[sc.set](sc.setOpts||{});const _setKids=scene.children.slice();
  if(sc.set==='street'&&!sc._amb&&(sc.setOpts||{}).ambient!==false&&!(sc.setOpts||{}).night){sc._amb=true;sc.props=(sc.props||[]).concat([{type:'bird',pos:[-12,11,-6],to:[14,12.5,-8],color:'#4aa3ff'},{type:'bird',pos:[-15,12,-7],to:[11,13,-9],color:'#ff7a1a'}]);if(!sc.crowd)sc.crowd={n:3,area:[-12,12,-5.5,-4.4],anim:'walk',ry:1.57,to:[5,0],clear:false};}
  for(const C of (sc.crowds||(sc.crowd?[sc.crowd]:[]))){const rnd=(i)=>{const x=Math.sin((i+(C.seed||0)*97)*127.1+311.7)*43758.5453;return x-Math.floor(x)};const shirts=['#3aa7c9','#ff5fa2','#ffcd1f','#3ecf6e','#f08a24','#7a4cff','#e0483c','#2b3a7a'],skins=['#ffd2a1','#e8b48a','#9c6a46','#c98e62','#f2c094'],hairs=['#3a2a20','#e8b030','#1f1a1a','#8a4a2a','#c0392b'],hts=['short','spiky','long','bun','buns'];
   const CP=[];for(let i=0;i<(C.n||6);i++){const look={shirt:shirts[Math.floor(rnd(i)*8)],skin:skins[Math.floor(rnd(i+9)*5)],hair:hairs[Math.floor(rnd(i+3)*5)],hairType:hts[Math.floor(rnd(i+5)*5)],pants:['#2f3a5a','#555566','#4a4a8a'][i%3]};if(C.look)Object.assign(look,C.look);const [x0,x1,z0,z1]=C.area||[-8,8,-2,2];const cxm=(x0+x1)/2;let px,pz;
@@ -670,8 +670,37 @@ function build(i){const sc=story.scenes[i];scene=new THREE.Scene();built={actors
    if(C.icon){sc.props=(sc.props||[]).concat([{type:'icon',icon:C.icon,pos:[a.pos[0],6.4*(C.scale||1),a.pos[2]],at:.2+rnd(i+7)*.8,s:.9}]);}}sc.crowd=null;sc.crowds=null;}
  (sc.actors||[]).forEach(a=>{const c=makeChar(a.char,a.look||{});if(a.face)c.setFace(a.face);c.g.position.set(a.pos[0],a.pos[1]||0,a.pos[2]);c.g.rotation.y=a.ry||0;if(a.rz)c.g.rotation.z=a.rz;if(a.rx)c.g.rotation.x=a.rx;if(a.scale)c.g.scale.setScalar(a.scale);if(a.flat)c.g.scale.z*=.05;if(a.noFace)c.face.visible=false;if(a.hold&&PROPS[a.hold.type]){const hp=PROPS[a.hold.type](a.hold);hp.position.set(...(a.hold.off||[0,-2.05,.35]));if(a.hold.rot)hp.rotation.set(...a.hold.rot);if(a.hold.scale)hp.scale.setScalar(a.hold.scale);(a.hold.on==='body'?c.g:c.arms[a.hold.hand==='left'?0:1]).add(hp);}scene.add(c.g);built.actors.push({c,a});});
  (sc.props||[]).forEach(p=>{const m=PROPS[p.type](p);m.position.set(...p.pos);if(p.rot)m.rotation.set(...p.rot);if(p.scale)m.scale.setScalar(p.scale);scene.add(m);built.props.push({m,p});});
+ if(V7&&!sc.noResolve)resolveClips(sc,_setKids);
  if(!sc.cam)sc.cam=autoCam(sc);if(V3&&sc.cam2==='auto')sc.cam2=null;todApply(tval(sc.setOpts||{}));
  cam.fov=sc.cam.fov||40;cam.updateProjectionMatrix();}
+// v7: keep bodies from overlapping. Characters, dogs and furniture get footprints; characters are pushed apart
+// and out of furniture (and inside the room walls) before the scene plays. Sitting/lying on furniture is allowed.
+const SOLID_PROPS=new Set(['table','ctable','sidetable','sofa','rbed','fridge','workbench','bench','cake','radio','toolbox','mower','gclock','crate','box','kiosk','stand','car','truck','trash','hydrant','lamp','shelf','toyshelf','tv','snowman','fountain','bus','boat','robot','trophy','plant','bigtree','dog','scribble']);
+function resolveClips(sc,setKids){const B=[],_b=new THREE.Box3();
+ const addBox=(o,tag)=>{_b.setFromObject(o);if(!isFinite(_b.min.x))return;const sx=_b.max.x-_b.min.x,sz=_b.max.z-_b.min.z,sy=_b.max.y-_b.min.y;
+  if(sy<.3||_b.min.y>1.2||sx<.6||sz<.6||sx>12||sz>12)return;B.push({x0:_b.min.x,x1:_b.max.x,z0:_b.min.z,z1:_b.max.z,tag});};
+ setKids.forEach(o=>{if(o.isLight||o.isCamera)return;addBox(o,'set');});
+ const C=[];const R=(a)=>(a.anim==='sit'?1.4:1.3)*(a.scale||1);
+ built.actors.forEach(({c,a})=>{if(a.noPush||a.char==='npc')return;const up=(a.pos[1]||0)>.5;C.push({a,o:a.pos,o0:a.pos.slice(),r:R(a),up,c,end:a.to?false:null});if(a.to)C.push({a,o:a.to,r:R(a),up:(a.to[1]||0)>.5,c,end:true});});
+ built.props.forEach(({m,p})=>{if(!SOLID_PROPS.has(p.type)||p.on||p.noPush)return;if(p.type==='dog'){const k=(p.s||1);C.push({p,o:p.pos,r:1.05*k,up:(p.pos[1]||0)>.5,m});return;}
+  if(p.type==='scribble'){if(p.to)return;const k=p.s||1;C.push({p,o:p.pos,r:(p.w||3.2)*.42*k,pin:true,up:false,m});return;}if(p.to)return;addBox(m,'prop');});
+ const st=sc.setOpts||{};const room=sc.set==='home'?{W:st.W||18,D:st.D||13}:null;
+ for(let it=0;it<24;it++){let moved=false;
+  for(let i=0;i<C.length;i++)for(let j=i+1;j<C.length;j++){const A1=C[i],A2=C[j];if(A1.a&&A1.a===A2.a)continue;if(A1.up!==A2.up)continue;
+   if((A1.a&&A1.a.anim==='hug')&&(A2.a&&A2.a.anim==='hug'))continue;if(A1.end!=null&&A2.end!=null&&A1.end!==A2.end)continue;
+   let dx=A2.o[0]-A1.o[0],dz=A2.o[2]-A1.o[2],d=Math.hypot(dx,dz);const need=A1.r+A2.r;if(d>=need)continue;if(d<1e-3){dx=1;dz=0;d=1;}
+   const push=(need-d)+.02,w1=A1.pin?0:A2.pin?1:.5,w2=1-w1;A1.o[0]-=dx/d*push*w1;A1.o[2]-=dz/d*push*w1;A2.o[0]+=dx/d*push*w2;A2.o[2]+=dz/d*push*w2;moved=true;}
+  for(const q of C){if(q.up)continue;for(const b of B){const x0=b.x0-q.r,x1=b.x1+q.r,z0=b.z0-q.r,z1=b.z1+q.r;const x=q.o[0],z=q.o[2];if(x<=x0||x>=x1||z<=z0||z>=z1)continue;
+    const m=[[x-x0,-1,0],[x1-x,1,0],[z-z0,0,-1],[z1-z,0,1]].sort((u,v)=>u[0]-v[0])[0];q.o[0]+=m[1]*(m[0]+.02);q.o[2]+=m[2]*(m[0]+.02);moved=true;}
+   if(room){q.o[0]=Math.max(-room.W/2+q.r,Math.min(room.W/2-q.r,q.o[0]));q.o[2]=Math.max(-room.D/2+q.r,q.o[2]);}}
+  if(!moved)break;}
+ if(window.__resLog)C.forEach(q=>console.log('RES',q.a?q.a.id||q.a.char:q.p.type,q.end?'end':'',q.o.map(v=>+v.toFixed(2)).join(',')));
+ // keep the authored framing: each camera follows the actor it was aimed at by that actor's displacement
+ const disp=C.filter(q=>q.a&&!q.end&&q.o0).map(q=>({x0:q.o0[0],z0:q.o0[2],dx:q.o[0]-q.o0[0],dz:q.o[2]-q.o0[2]}));
+ const cams=[sc.cam,...(sc.shots||[]).map(x=>x.cam)].filter(Boolean);
+ cams.forEach(cm=>{if(cm._adj)return;cm._adj=true;let best=null,bd=3.5;const lk=cm.look;disp.forEach(d=>{const dd=Math.hypot(lk[0]-d.x0,lk[2]-d.z0);if(dd<bd){bd=dd;best=d;}});
+  if(!best||Math.hypot(best.dx,best.dz)<.05)return;for(const k of['from','to','look','lookTo'])if(cm[k])cm[k]=[cm[k][0]+best.dx,cm[k][1],cm[k][2]+best.dz];});
+ C.forEach(q=>{if(q.c&&!q.end)q.c.g.position.set(q.o[0],q.o[1]||0,q.o[2]);if(q.m)q.m.position.set(q.o[0],q.o[1]||0,q.o[2]);});}
 function autoCam(sc){const A=(sc.actors||[]).filter(a=>a.char!=='npc');const P=A.length?A.map(a=>a.to?[(a.pos[0]+a.to[0])/2,a.pos[1]||0,(a.pos[2]+a.to[2])/2]:[a.pos[0],a.pos[1]||0,a.pos[2]]):[[0,0,0]];
  let cx=0,cy=0,cz=0;P.forEach(p=>{cx+=p[0];cy+=p[1];cz+=p[2]});cx/=P.length;cy/=P.length;cz/=P.length;let s=0;P.forEach(p=>s=Math.max(s,Math.abs(p[0]-cx)));A.filter(a=>a.to).forEach(a=>s=Math.max(s,Math.abs(a.to[0]-a.pos[0])/2));
  const d=Math.max(10,7.5+4.6*s),side=(((cx*13+cz*7)%3)+3)%3-1;return {from:[cx+side*1.8,cy+5.4,cz+d],to:[cx+side*.8,cy+4.8,cz+d*.86],look:[cx,cy+3.1,cz],lookTo:[cx,cy+3.3,cz],fov:42};}
@@ -942,6 +971,13 @@ window.renderAt=(T)=>{let acc=0,i=0;for(;i<story.scenes.length-1;i++){if(T<acc+s
   if(anim2!=='frozen'&&anim2!=='sleep'){const bt=(t+ph*2.3)%3.6;c.setBlink(bt<.12);}
   if(spk===ai){const lv=sc._lv(t);c.setMouth(lv<0?null:lv<1.6?'closed':lv<3.8?'mid':lv<6.5?'open':'wide');c.head.rotation.x+=Math.max(0,lv)*.012;}else if(c.st.mouth)c.setMouth(null);
   if(a.scaleTo){const k=ease(Math.min(1,Math.max(0,(t-(a.scaleAt||0))/0.6)));c.g.scale.setScalar(lerp(a.scale||1,a.scaleTo,k));}
+  if(V7&&!MOVE){const [AL2,AR2]=c.arms,dtt=Math.max(0,Math.min(.1,T-(window.__lastT??T)));const lvN=spk===ai?Math.max(0,Math.min(1,sc._lv(t)/7)):0;c._gl=(c._gl||0)+(lvN-(c._gl||0))*Math.min(1,dtt*7);const g=c._gl;
+   if(spk===ai){const big=anim2==='talk'?1:.35;AR2.rotation.x+=-.6*g*big;AR2.rotation.z+=.2*g*big;AL2.rotation.x+=-.3*g*big*(.5+.5*Math.sin(t*1.7+ph));c.body.rotation.x+=-.05*g;c.head.rotation.x+=Math.max(-.1,(lvN-g))*.3;c.head.rotation.z+=Math.sin(t*2.3+ph)*.05*g;c.body.rotation.y+=Math.sin(t*1.1+ph)*.06*g;}
+   else if(anim2==='listen'){const b=Math.pow(Math.max(0,Math.sin(2*Math.PI*(t+ph*1.7)/2.9)),10);c.head.rotation.x+=.16*b;}
+   const ex=(c.st.base&&c.st.base.expr)||'';if(['idle','listen','talk','armscross','hold','think'].includes(anim2)){
+    if(ex==='scared'||ex==='worried'){c.body.rotation.z+=Math.sin(t*31+ph)*.008;c.head.rotation.y+=Math.sin(t*.8+ph)*.22*(ex==='scared'?1:.5);c.body.rotation.x+=.04;}
+    else if(ex==='joy'||ex==='happy'){c.body.position.y+=Math.abs(Math.sin(t*3.2+ph))*.06*(ex==='joy'?1:.5);c.head.rotation.z+=Math.sin(t*1.6+ph)*.05;}
+    else if(ex==='sad'||ex==='cry'){c.head.rotation.x+=.18;c.body.rotation.x+=.06;}}}
   if(V7){const key=anim2+'/'+(c._raKey||'')+'/'+spk;const ev=c._key!=null&&key!==c._key;c._key=key;inertia(c,T-(window.__lastT??-9),ev,false);}else blendJoints(c,T-(window.__lastT??-9),false);});
  window.__lastT=T;
  built.props.forEach(({m,p})=>{if(m.userData.tick)m.userData.tick(t,u);if(m.userData.billboard){const at0=(p.at||0)<=1?(p.at||0)*sc.dur:p.at;m.quaternion.copy(cam.quaternion);const pk=Math.min(1,(t-at0)*6);m.scale.setScalar(pk>0?pk*(1+Math.sin(t*5)*.05)*(pk<1?1+Math.sin(pk*Math.PI)*.35:1):0.0001);}if(m.userData.face){m.quaternion.copy(cam.quaternion);m.rotateZ(t*m.userData.spinZ);}if(m.userData.twinkle){m.children.forEach((c,j)=>{c.scale.setScalar(.3+Math.abs(Math.sin(t*3+j*1.7)));c.rotation.y=t*2+j;});}if(p.show)m.visible=u>=p.show[0]&&u<(p.show[1]??1.01);if(m.userData.setLit&&p.litAt!=null){const k=Math.min(1,Math.max(0,(u-p.litAt)/.06));m.userData.setLit(k*(p.lit??1)*(1+Math.sin(t*9)*.03));}if(m.userData.wheel){const w=m.userData.wheel;w.rotation.z=t*(p.wspin??.15);w.children.forEach(c=>{if(c.userData.cab)c.rotation.z=-w.rotation.z;});}if(m.userData.beam){m.userData.beam.rotation.y=t*(p.beamSpin||1.2);}if(m.userData.tail){m.userData.tail.rotation.x=Math.sin(t*(p.wag||14))*.6;m.userData.head.rotation.z=Math.sin(t*2.2)*.08;}if(p.walk){m.position.y=p.pos[1]+Math.abs(Math.sin(t*9))*.12;}if(p.spin)m.rotation.y=t*p.spin;if(p.rotTo){const kk=ease(Math.min(1,Math.max(0,(u-(p.rotAt||0))/((p.rotEnd||1)-(p.rotAt||0)))));m.rotation.set(...L3(p.rot||[0,0,0],p.rotTo,kk));}if(p.hop)m.position.y=p.pos[1]+Math.abs(Math.sin(t*p.hop+(p.pos[0]*3)))*.3;if(p.bob)m.position.y=p.pos[1]+Math.sin(t*3)*p.bob;if(p.to){const k=ease(Math.min(1,Math.max(0,(u-(p.toAt||0))/((p.toEnd||1)-(p.toAt||0)))));m.position.set(...L3(p.pos,p.to,k));if(p.arc)m.position.y+=p.arc*Math.sin(Math.PI*k);}});

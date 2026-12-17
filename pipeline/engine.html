@@ -237,6 +237,25 @@ function makeChar(id,o2={}){let c_scarf=null;
 const nz=(t,s=0)=>(Math.sin(t*1.13+s*3.1)*.5+Math.sin(t*2.31+s*1.7)*.3+Math.sin(t*3.77+s*5.3)*.2);
 const run0=(a)=>a==='run';
 function swingSec(c,anim,t,p){if(c.swing&&c.swing.length){const sw=Math.sin((p._phase??t*3)+.8)*(anim==='run'?.35:anim==='walk'?.18:.06)+c.body.rotation.x*.6;c.swing.forEach(m=>{m.rotation.x=(m.userData.rx0??(m.userData.rx0=m.rotation.x))+Math.abs(sw)*.6+sw*.3;});}}
+// v7 personalities: an additive layer on top of the base animation so every character moves like themself
+function persona(c,anim,t,p){const ps=p.persona;if(!ps)return;const [L,R]=c.legs,[AL,AR]=c.arms;const mv=anim==='walk'||anim==='run'||anim==='sneak'||anim==='push';const f=p._phase??t*6,g=mv?(p._amp??1):0,ph=p.phase||0,s=Math.sin;
+ const armK=(k)=>{for(const A of[AL,AR])A.rotation.x*=k;},legK=(k)=>{for(const l of[L,R])l.rotation.x*=k;};
+ if(ps==='confident'){c.body.rotation.x-=.05;c.head.rotation.x-=.08;if(mv){armK(1.25);c.body.rotation.z+=s(f)*.06*g;c.body.rotation.y+=s(f)*.09*g;}else{AL.rotation.z-=.05;AR.rotation.z+=.05;}}
+ if(ps==='shy'){c.head.rotation.x+=.22;c.body.rotation.x+=.07;AL.rotation.z+=.05;AR.rotation.z-=.05;if(mv){armK(.55);legK(.8);}else c.head.rotation.y+=s(t*.6+ph)*.15;}
+ if(ps==='hyper'){c.body.position.y+=Math.abs(s(mv?f:t*5+ph))*(mv?.14:.07);c.head.rotation.z+=s(t*3+ph)*.08;if(mv)armK(1.3);else{AL.rotation.z-=.08*Math.abs(s(t*2.5));AR.rotation.z+=.08*Math.abs(s(t*2.5+1));}}
+ if(ps==='old'){c.body.rotation.x+=.24;c.head.rotation.x-=.16;if(mv){armK(.5);legK(.7);}AL.rotation.x-=.12;AR.rotation.x-=.12;}
+ if(ps==='tough'){AL.rotation.z-=.2;AR.rotation.z+=.2;c.head.rotation.x-=.07;if(mv){c.body.rotation.y+=s(f)*.14*g;legK(1.1);}else c.body.rotation.z+=s(t*.5+ph)*.03;}
+ if(ps==='cool'){c.head.rotation.z+=.07;if(mv){armK(.45);c.body.rotation.z+=s(f*.5)*.03;}else{AL.rotation.x*=.3;c.body.rotation.z+=.04;}}
+ if(ps==='bubbly'){c.head.rotation.z+=s(t*2+ph)*.1;AL.rotation.z-=.12;AR.rotation.z+=.12;if(mv){c.body.position.y+=Math.abs(s(f))*.1;}else c.body.position.y+=Math.abs(s(t*2.6+ph))*.04;}
+ if(ps==='nervous'){c.body.rotation.z+=s(t*27+ph)*.01;c.head.rotation.y+=s(t*1.3+ph)*.25;AL.rotation.z+=.06;AR.rotation.z-=.06;if(mv)armK(.7);}
+}
+// v7: arms never pass into another character: an arm whose elbow or hand would enter a neighbour's body volume
+// is eased back toward hanging (binary search on the slerp amount), so gestures stop at the other body.
+const _av=new THREE.Vector3(),_aq=new THREE.Quaternion(),_aq0=new THREE.Quaternion();
+function armAvoid(c,a){const near=built.actors.filter(o=>o.c!==c&&o.a.char!=='npc'&&o.c.g.visible!==false&&o.c.g.position.distanceTo(c.g.position)<6);if(!near.length)return;
+ c.g.updateMatrixWorld(true);near.forEach(o=>o.c.g.updateMatrixWorld(true));
+ const hit=(A)=>{A.updateMatrixWorld(true);for(const y of[-.9,-1.4,-1.9]){for(const o of near){_av.set(0,y,0);A.localToWorld(_av);o.c.g.worldToLocal(_av);if(Math.abs(_av.x)<2.05&&_av.y>.2&&_av.y<5.4&&Math.abs(_av.z)<.72)return true;}}return false;};
+ for(const A of c.arms){if(!hit(A))continue;_aq0.copy(A.quaternion);let lo=0,hi=1;for(let k=0;k<7;k++){const m=(lo+hi)/2;A.quaternion.copy(_aq.identity()).slerp(_aq0,m);if(hit(A))hi=m;else lo=m;}A.quaternion.copy(_aq.identity()).slerp(_aq0,lo);}}
 function pose(c,anim,t,p={}){
  const [L,R]=c.legs,[AL,AR]=c.arms;const s=Math.sin,PI=Math.PI;const ph=p.phase||0;
  L.rotation.set(0,0,0);R.rotation.set(0,0,0);AL.rotation.set(0,0,0);AR.rotation.set(0,0,0);c.body.position.set(0,0,0);c.body.rotation.set(0,0,0);c.head.rotation.set(0,0,0);
@@ -244,13 +263,14 @@ function pose(c,anim,t,p={}){
  // real Roblox default animations (baked from Roblox's own R6 Animate assets) as the base layer
  const RBXA={idle:'idle',talk:'idle',listen:'idle',think:'idle',hold:'idle',armscross:'idle',nod:'idle',headshake:'idle',lookaround:'idle',sad:'idle',point:'idle',
   wave:'wave',cheer:'cheer',laugh:'laugh',dance:'dance',dance2:'dance2',dance3:'dance3',fall:'fall',climb:'climb'};
- let usedRA=false;
- if(anim==='walk'||anim==='run'||anim==='push'){const f=p._phase!=null?p._phase/(2*PI)*RA.walk?.len:t*(run0(anim)?1.55:1.1);usedRA=applyRA(c,'walk',f);
+ let usedRA=false;const sty=p.style||'classic',pre=sty==='r15'?'r15_':sty==='rthro'?'rthro_':'';const SN=(n)=>pre&&RA[pre+n]?pre+n:n;
+ if(RA[anim]&&!RBXA[anim]&&!['walk','run','push','sit','jump','fall','climb'].includes(anim)){const A2=RA[anim];applyRA(c,anim,A2.loop?t:Math.min(t,A2.len));c.head.rotation.x+=p.headX||0;c.head.rotation.y+=p.headY||0;persona(c,anim,t,p);swingSec(c,anim,t,p);return;}
+ if(anim==='walk'||anim==='run'||anim==='push'){const wn=anim==='run'&&RA[pre+'run']?pre+'run':SN('walk');const f=p._phase!=null?p._phase/(2*PI)*RA[wn]?.len:t*(run0(anim)?1.55:1.1);usedRA=applyRA(c,wn,f);
   if(usedRA){const amp=p._amp!=null?p._amp:1;if(amp<1){const k=amp;[L,R,AL,AR,c.body,c.head].forEach(o=>{_qa.identity();o.quaternion.slerp(_qa,1-k);});}
-   if(anim==='push'){for(const A2 of[AL,AR]){A2.rotation.set(-1.05,0,0);}AR.position.set(-1.5,3.92,0);AL.position.set(1.5,3.92,0);c.body.rotation.x+=.1;}if(anim==='run'){c.body.rotation.x+=.18;c.body.position.y+=Math.abs(s(p._phase??t*9))*.18;}c.head.rotation.x+=p.headX||0;c.head.rotation.y+=p.headY||0;c.head.rotation.z+=p.headZ||0;swingSec(c,anim,t,p);return;}}
- else if(RBXA[anim]&&RA[RBXA[anim]]){const nm=RBXA[anim];const once=!RA[nm].loop;const nm2=nm==='idle'&&(Math.floor((t+ph*3)/8)%3===2)?'idle2':nm;c._raKey=nm2;usedRA=applyRA(c,nm2,once?Math.min(t,RA[nm].len):t);
-  if(['wave','cheer','laugh','dance','dance2','dance3','fall','climb'].includes(anim)){if(anim==='wave'&&t>RA.wave.len)applyRA(c,'wave',(t%RA.wave.len));if(anim==='cheer'&&t>RA.cheer.len)applyRA(c,'cheer',RA.cheer.len*.55+Math.sin(t*4)*.12);if(anim==='laugh')applyRA(c,'laugh',(t%RA.laugh.len));
-   c.head.rotation.x+=p.headX||0;c.head.rotation.y+=p.headY||0;swingSec(c,anim,t,p);return;}}
+   if(anim==='push'){for(const A2 of[AL,AR]){A2.rotation.set(-1.05,0,0);}AR.position.set(-1.5,3.92,0);AL.position.set(1.5,3.92,0);c.body.rotation.x+=.1;}if(anim==='run'&&!pre){c.body.rotation.x+=.18;c.body.position.y+=Math.abs(s(p._phase??t*9))*.18;}c.head.rotation.x+=p.headX||0;c.head.rotation.y+=p.headY||0;c.head.rotation.z+=p.headZ||0;persona(c,anim,t,p);swingSec(c,anim,t,p);return;}}
+ else if(RBXA[anim]&&RA[RBXA[anim]]){const nm=RBXA[anim];const once=!RA[nm].loop;let nm2=nm==='idle'&&(Math.floor((t+ph*3)/8)%3===2)?'idle2':nm;if(pre){if(nm==='idle')nm2=sty==='rthro'?'rthro_idle':(Math.floor((t+ph*3)/9)%2?'r15_idle2':'r15_idle');else nm2=SN(nm);}c._raKey=nm2;usedRA=applyRA(c,nm2,once?Math.min(t,RA[nm].len):t);
+  if(['wave','cheer','laugh','dance','dance2','dance3','fall','climb'].includes(anim)){const R2=RA[nm2];if(anim==='wave'&&t>R2.len)applyRA(c,nm2,(t%R2.len));if(anim==='cheer'&&t>R2.len)applyRA(c,nm2,R2.len*.55+Math.sin(t*4)*.12);if(anim==='laugh')applyRA(c,nm2,(t%R2.len));
+   c.head.rotation.x+=p.headX||0;c.head.rotation.y+=p.headY||0;persona(c,anim,t,p);swingSec(c,anim,t,p);return;}}
  c.head.rotation.x+=p.headX||0;c.head.rotation.y+=p.headY||0;c.head.rotation.z+=p.headZ||0;
  const sp=p.speed||1;
  // breathing + weight shift shared by most standing poses
@@ -297,6 +317,7 @@ function pose(c,anim,t,p={}){
  if(anim==='lookaround'){breathe();c.head.rotation.y+=s(t*1.6)*.7;c.body.rotation.y=s(t*1.6)*.12;AL.rotation.z=-.15;AR.rotation.z=.15;}
  if(anim==='tinker'){breathe();AR.rotation.x=-1.15+s(t*6.5)*.16;AR.rotation.z=-.15;AL.rotation.x=-.95+s(t*4.1+1)*.1;AL.rotation.z=.2;c.head.rotation.x+=.32+s(t*1.3)*.04;c.body.rotation.x=.1;c.head.rotation.y+=nz(t*.5,ph)*.12;}
  if(anim==='kneel'){L.rotation.x=-PI/2;R.rotation.x=0;c.body.position.y=-.9;c.legs[0].position.y=1.0;AR.rotation.x=-.6;AL.rotation.x=-.3;c.head.rotation.x+=.1;}
+ persona(c,anim,t,p);
  // secondary motion: ponytail / scarf ends lag behind body movement
  if(c.swing&&c.swing.length){const sw=s((p._phase??t*3)+.8)*(anim==='run'?.35:anim==='walk'?.18:.06)+c.body.rotation.x*.6;c.swing.forEach(m=>{m.rotation.x=(m.userData.rx0??(m.userData.rx0=m.rotation.x))+Math.abs(sw)*.6+sw*.3;});}
 }
@@ -944,8 +965,10 @@ Object.assign(PROPS,{
 // @@END_REAL_SETS
 window.renderAt=(T)=>{let acc=0,i=0;for(;i<story.scenes.length-1;i++){if(T<acc+story.scenes[i].dur)break;acc+=story.scenes[i].dur;}
  const sc=story.scenes[i],t=T-acc,u=Math.min(1,t/sc.dur);if(i!==cur){build(i);cur=i;}
- planReactions(sc);planSpeech(sc);const so=sc.setOpts||{};if(so.toTime!=null){const n0=tval(so),n1=tval({time:so.toTime}),a0=so.timeAt??0,a1=so.timeEnd??1;todApply(lerp(n0,n1,ease(Math.min(1,Math.max(0,(u-a0)/(a1-a0))))));}ANIM.forEach(f=>f(t));
- built.actors.forEach(({c,a},ai)=>{let anim=a.anim||'idle';
+ // v7 time freeze: from freezeAt (fraction) until unfreezeAt everything holds its pose except actors/props marked unfrozen
+ const FRZ=sc.freezeAt!=null&&u>=sc.freezeAt&&(sc.unfreezeAt==null||u<sc.unfreezeAt),FRZu=sc.freezeAt??0,FRZt=FRZu*sc.dur,tReal=t,uReal=u;
+ planReactions(sc);planSpeech(sc);const so=sc.setOpts||{};if(so.toTime!=null){const n0=tval(so),n1=tval({time:so.toTime}),a0=so.timeAt??0,a1=so.timeEnd??1;todApply(lerp(n0,n1,ease(Math.min(1,Math.max(0,(u-a0)/(a1-a0))))));}ANIM.forEach(f=>f(FRZ?FRZt:t));
+ built.actors.forEach(({c,a},ai)=>{const fz=FRZ&&!a.unfrozen,t=fz?FRZt:tReal,u=fz?FRZu:uReal;let anim=a.anim||'idle';
   if(a._react){const on=t>=a._react.t;if(on!==!!c._rOn){c._rOn=on;c.setFace(on?{...(a.face||{}),expr:a._react.expr}:(a.face||{}));}const dt=t-a._react.t;c.head.scale.setScalar(dt>0&&dt<.25?1+Math.sin(dt/.25*Math.PI)*.12:1);}if(a.animAt){for(const [tt,an,fc] of a.animAt){if(t>=tt){anim=an;if(fc&&c._fc!==JSON.stringify(fc)){c.setFace(fc);c._fc=JSON.stringify(fc);}}}}
   const ph=a.phase??(ai*1.37+.4);const px={...a,phase:ph};const MOVE=anim==='walk'||anim==='run'||anim==='sneak'||anim==='push';
   // ---- movement: position from eased progress; walk phase from distance so feet plant; face the direction of travel
@@ -978,9 +1001,10 @@ window.renderAt=(T)=>{let acc=0,i=0;for(;i<story.scenes.length-1;i++){if(T<acc+s
     if(ex==='scared'||ex==='worried'){c.body.rotation.z+=Math.sin(t*31+ph)*.008;c.head.rotation.y+=Math.sin(t*.8+ph)*.22*(ex==='scared'?1:.5);c.body.rotation.x+=.04;}
     else if(ex==='joy'||ex==='happy'){c.body.position.y+=Math.abs(Math.sin(t*3.2+ph))*.06*(ex==='joy'?1:.5);c.head.rotation.z+=Math.sin(t*1.6+ph)*.05;}
     else if(ex==='sad'||ex==='cry'){c.head.rotation.x+=.18;c.body.rotation.x+=.06;}}}
+  if(V7&&!a.noArmFix)armAvoid(c,a);
   if(V7){const key=anim2+'/'+(c._raKey||'')+'/'+spk;const ev=c._key!=null&&key!==c._key;c._key=key;inertia(c,T-(window.__lastT??-9),ev,false);}else blendJoints(c,T-(window.__lastT??-9),false);});
  window.__lastT=T;
- built.props.forEach(({m,p})=>{if(m.userData.tick)m.userData.tick(t,u);if(m.userData.billboard){const at0=(p.at||0)<=1?(p.at||0)*sc.dur:p.at;m.quaternion.copy(cam.quaternion);const pk=Math.min(1,(t-at0)*6);m.scale.setScalar(pk>0?pk*(1+Math.sin(t*5)*.05)*(pk<1?1+Math.sin(pk*Math.PI)*.35:1):0.0001);}if(m.userData.face){m.quaternion.copy(cam.quaternion);m.rotateZ(t*m.userData.spinZ);}if(m.userData.twinkle){m.children.forEach((c,j)=>{c.scale.setScalar(.3+Math.abs(Math.sin(t*3+j*1.7)));c.rotation.y=t*2+j;});}if(p.show)m.visible=u>=p.show[0]&&u<(p.show[1]??1.01);if(m.userData.setLit&&p.litAt!=null){const k=Math.min(1,Math.max(0,(u-p.litAt)/.06));m.userData.setLit(k*(p.lit??1)*(1+Math.sin(t*9)*.03));}if(m.userData.wheel){const w=m.userData.wheel;w.rotation.z=t*(p.wspin??.15);w.children.forEach(c=>{if(c.userData.cab)c.rotation.z=-w.rotation.z;});}if(m.userData.beam){m.userData.beam.rotation.y=t*(p.beamSpin||1.2);}if(m.userData.tail){m.userData.tail.rotation.x=Math.sin(t*(p.wag||14))*.6;m.userData.head.rotation.z=Math.sin(t*2.2)*.08;}if(p.walk){m.position.y=p.pos[1]+Math.abs(Math.sin(t*9))*.12;}if(p.spin)m.rotation.y=t*p.spin;if(p.rotTo){const kk=ease(Math.min(1,Math.max(0,(u-(p.rotAt||0))/((p.rotEnd||1)-(p.rotAt||0)))));m.rotation.set(...L3(p.rot||[0,0,0],p.rotTo,kk));}if(p.hop)m.position.y=p.pos[1]+Math.abs(Math.sin(t*p.hop+(p.pos[0]*3)))*.3;if(p.bob)m.position.y=p.pos[1]+Math.sin(t*3)*p.bob;if(p.to){const k=ease(Math.min(1,Math.max(0,(u-(p.toAt||0))/((p.toEnd||1)-(p.toAt||0)))));m.position.set(...L3(p.pos,p.to,k));if(p.arc)m.position.y+=p.arc*Math.sin(Math.PI*k);}});
+ built.props.forEach(({m,p})=>{const fz=FRZ&&!p.unfrozen,t=fz?FRZt:tReal,u=fz?FRZu:uReal;if(m.userData.tick)m.userData.tick(t,u);if(m.userData.billboard){const at0=(p.at||0)<=1?(p.at||0)*sc.dur:p.at;m.quaternion.copy(cam.quaternion);const pk=Math.min(1,(t-at0)*6);m.scale.setScalar(pk>0?pk*(1+Math.sin(t*5)*.05)*(pk<1?1+Math.sin(pk*Math.PI)*.35:1):0.0001);}if(m.userData.face){m.quaternion.copy(cam.quaternion);m.rotateZ(t*m.userData.spinZ);}if(m.userData.twinkle){m.children.forEach((c,j)=>{c.scale.setScalar(.3+Math.abs(Math.sin(t*3+j*1.7)));c.rotation.y=t*2+j;});}if(p.show)m.visible=u>=p.show[0]&&u<(p.show[1]??1.01);if(m.userData.setLit&&p.litAt!=null){const k=Math.min(1,Math.max(0,(u-p.litAt)/.06));m.userData.setLit(k*(p.lit??1)*(1+Math.sin(t*9)*.03));}if(m.userData.wheel){const w=m.userData.wheel;w.rotation.z=t*(p.wspin??.15);w.children.forEach(c=>{if(c.userData.cab)c.rotation.z=-w.rotation.z;});}if(m.userData.beam){m.userData.beam.rotation.y=t*(p.beamSpin||1.2);}if(m.userData.tail){m.userData.tail.rotation.x=Math.sin(t*(p.wag||14))*.6;m.userData.head.rotation.z=Math.sin(t*2.2)*.08;}if(p.walk){m.position.y=p.pos[1]+Math.abs(Math.sin(t*9))*.12;}if(p.spin)m.rotation.y=t*p.spin;if(p.rotTo){const kk=ease(Math.min(1,Math.max(0,(u-(p.rotAt||0))/((p.rotEnd||1)-(p.rotAt||0)))));m.rotation.set(...L3(p.rot||[0,0,0],p.rotTo,kk));}if(p.hop)m.position.y=p.pos[1]+Math.abs(Math.sin(t*p.hop+(p.pos[0]*3)))*.3;if(p.bob)m.position.y=p.pos[1]+Math.sin(t*3)*p.bob;if(p.to){const k=ease(Math.min(1,Math.max(0,(u-(p.toAt||0))/((p.toEnd||1)-(p.toAt||0)))));m.position.set(...L3(p.pos,p.to,k));if(p.arc)m.position.y+=p.arc*Math.sin(Math.PI*k);}});
  if(V3&&!sc.shots&&sc.autoShots!==false&&sc.dur>2.4&&(sc.actors||[]).length)autoShotsV3(sc);
  if(!sc.shots&&sc.autoShots!==false&&sc.dur>2.6&&(sc.actors||[]).length){const a=sc.actors.find(x=>x.char!=='npc'&&x.anim!=='sleep');if(a&&Math.cos(a.ry||0)>-0.3){const ry=a.ry||0,sx=a.scale||1,hy=(a.anim==='sit'?3.8:4.75)*sx+(a.pos[1]||0),ax=(a.to||a.pos)[0],az=(a.to||a.pos)[2],d=5.0*Math.max(sx,.35),fx=Math.sin(ry),fz=Math.cos(ry);
    const close={from:[ax+fx*d+fz*.5,hy+.15,az+fz*d-fx*.5],to:[ax+fx*d*.85+fz*.3,hy+.1,az+fz*d*.85-fx*.3],look:[ax,hy-.25,az],lookTo:[ax,hy-.2,az],fov:40};

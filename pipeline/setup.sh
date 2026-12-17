@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 npm i three@0.170.0 >/dev/null 2>&1
-pip install -q kokoro-onnx soundfile numpy
+pip install -q kokoro-onnx soundfile numpy librosa
 mkdir -p tts && cd tts
 for f in onnx/model.onnx onnx/model_quantized.onnx voices/am_eric.bin voices/am_adam.bin voices/am_liam.bin voices/am_echo.bin voices/am_onyx.bin voices/am_michael.bin voices/af_heart.bin voices/am_puck.bin voices/bm_george.bin voices/af_bella.bin voices/am_fenrir.bin; do
   [ -f "$(basename $f)" ] || curl -sfL -o "$(basename $f)" "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/$f"

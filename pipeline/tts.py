@@ -11,6 +11,15 @@ p = f"{root}/stories/{name}.json"; st = json.load(open(p))
 V5 = st.get('v', 0) >= 5
 hsh = hashlib.md5(json.dumps([[re.sub(r'\*', '', x['text']), x.get('voice'), x.get('speed'), x.get('minDur')] for x in st['scenes']] + [st.get('voice'), st.get('speed'), 'v5' if V5 else 'v2']).encode()).hexdigest()
 hp = f'{out}/vo.hash'
+# the owner's own narration (narrate.py) wins while the text is unchanged: re-apply its timings and stop
+NP = f'{out}/narr.json'
+if os.path.exists(NP):
+    nj = json.load(open(NP))
+    th = hashlib.md5(json.dumps([re.sub(r'\*', '', x['text']) for x in st['scenes']]).encode()).hexdigest()
+    if nj.get('texthash') == th:
+        for sc, v in zip(st['scenes'], nj['scenes']): sc.update(v)
+        json.dump(st, open(p, 'w'), indent=1); print('using owner narration', nj.get('source')); sys.exit(0)
+    print('story text changed since the owner narration was aligned: re-voicing with Kokoro (run narrate.py again with a new recording)')
 if os.path.exists(hp) and open(hp).read() == hsh and all(os.path.exists(f'{out}/vo_{i}.wav') for i in range(len(st['scenes']))):
     print('tts cached'); sys.exit(0)
 model = 'model.onnx' if V5 and os.path.exists(f'{T}/model.onnx') else 'model_quantized.onnx'

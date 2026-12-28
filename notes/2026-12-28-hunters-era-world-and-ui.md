@@ -11,7 +11,8 @@ Cloud session. No game changes were made in it.
 - Later in the session: take notes on this session, and make every session take notes as it goes.
 
 ## Done
-- Wrote the full request and a suggested plan into a Local session card for the owner to start on their PC.
+- Wrote the full request and a suggested plan into a session card. The owner started it, but it opened as a cloud session and stopped, because it had no Studio tools. A second card was withdrawn.
+- Gave the owner a message to paste into a Local session they start themselves.
 - Added `CLAUDE.md` with the note-taking rule, and this note.
 
 ## Decisions and findings
@@ -20,11 +21,13 @@ Cloud session. No game changes were made in it.
 - Roblox's smooth Terrain rounds things off, so the plan uses block parts for the ground and for the small steps.
 - Fourth slot: the first menu script, written in an earlier chat, had a server check that only accepts slots 1 to 3. If the game still uses that check, slot 4 will not work until it is changed. Current scripts not seen.
 - The Hive Notes vault answered `bad_key`: the key is not saved in the Default cloud environment, the only one that exists now.
+- Session cards made from a cloud chat can open in the cloud even when asked to be local. Don't use them for Studio work. The owner has to start the session and pick Local.
 
 ## Not done or not tested
 - Everything in the game itself: trees, ground, slopes, shading, UI, fourth slot.
 - The Calamity reference images were mentioned but never arrived. The owner needs to paste them into the Local session.
 
 ## Next
-1. Owner saves a copy of the place, then starts the Local card with Studio open.
+1. Owner saves a copy of the place, opens it in Studio, starts a new Local session in the Hunters Era folder and pastes the message.
+   That message also adds the note-taking rule to the PC's user-level `CLAUDE.md`, so every local session follows it.
 2. That session looks at the current game first, backs up what it replaces, builds, playtests and shows before and after pictures.

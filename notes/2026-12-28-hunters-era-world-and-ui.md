@@ -14,6 +14,7 @@ Cloud session. No game changes were made in it.
 - Wrote the full request and a suggested plan into a session card. The owner started it, but it opened as a cloud session and stopped, because it had no Studio tools. A second card was withdrawn.
 - Gave the owner a message to paste into a Local session they start themselves.
 - Added `CLAUDE.md` with the note-taking rule, and this note.
+- With the owner's OK, put both on the `main` branch so new cloud sessions pick up the rule.
 
 ## Decisions and findings
 - The game is a Roblox Studio place on the owner's PC. This cloud session had no linked computer folder and no Roblox Studio tools, so it could not see or edit the game.
